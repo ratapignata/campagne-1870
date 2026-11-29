@@ -113,13 +113,13 @@ func _initialize():
  twin.state.units[hidden].cell=[29,19];twin.refresh_intel();world.refresh_intel()
  check(not world.visible_to(0,hidden) and not twin.visible_to(0,hidden),"hidden-world fixture really keeps the opponent unseen")
  check(world.observation(0)==twin.observation(0) and bot().choose(world.observation(0))==bot().choose(twin.observation(0)),"anti-encirclement policy cannot locate an unseen flanking unit")
- # All other policies keep exactly the same orders and relocation state.
+ # French Normal now uses V70 Hard; Prussian orders/relocation stay unchanged.
  for side in [0,1]:
   for mode in ["medium","hard"]:
    if side==0 and mode=="hard":continue
    world=Rules.new(data);world.new_game(1,mode);world.state.side=side;world.state.seed=18704316;world.state.ai_style=0;world.refresh_intel()
    var current=bot();var prior=old_bot();view=world.observation(side)
-   if side==0 and mode=="medium":prior=load("res://war_engine/ai/v4317_ai.gd").new();prior.profiles=profiles
+   if side==0 and mode=="medium":prior=load("res://tests/reference_v70/tactical_ai.gd").new();prior.profiles=profiles
    for step in range(4):
     var reference_view=view.duplicate(true)
     if side==0 and mode=="medium":reference_view.state.ai_difficulty="hard"

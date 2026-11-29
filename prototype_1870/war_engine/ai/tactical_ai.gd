@@ -5,7 +5,7 @@ const FrenchSectorPlan=preload("res://war_engine/ai/french_sector_plan.gd")
 const FrenchFirePlan=preload("res://war_engine/ai/french_fire_plan.gd")
 const FrenchBatteries=preload("res://war_engine/ai/french_batteries.gd")
 const FrenchArtillery=preload("res://war_engine/ai/french_artillery.gd")
-const FrenchNormal4317=preload("res://war_engine/ai/v4317_ai.gd")
+const FrenchNormal70=preload("res://war_engine/ai/v70_normal_ai.gd")
 const FrenchDefence=preload("res://war_engine/ai/french_defence.gd")
 const Normal4311=preload("res://war_engine/ai/v4311_ai.gd")
 const Legacy=preload("res://war_engine/ai/legacy_ai.gd")
@@ -34,11 +34,12 @@ var hard_defensive=false
 var defence
 func choose(view: Dictionary) -> Dictionary:
 	var difficulty=str(view.state.get("ai_difficulty","legacy"))
-	# The French Normal baseline is exactly the approved V43.17 Hard policy.
+	# French Normal is the frozen V70 Hard policy, before V70.1.
 	# Prussian Normal retains its V43.11 policy below. No rule or stat override.
 	if difficulty=="medium" and int(view.state.side)==0 and str(view.pack.id)=="regimental_trial_v43":
-		if french_normal_brain==null:french_normal_brain=FrenchNormal4317.new()
-		french_normal_brain.profiles=profiles
+		if french_normal_brain==null:
+			french_normal_brain=FrenchNormal70.new()
+			french_normal_brain.profiles=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles_v70.json"))
 		french_normal_brain.relocation=relocation.duplicate(true)
 		var french_view=view.duplicate(true);french_view.state.ai_difficulty="hard"
 		var decision=french_normal_brain.choose(french_view)

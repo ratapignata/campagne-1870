@@ -1,3 +1,17 @@
+# V70.3 — Normal français = ancienne IA Difficile V70
+
+Le **Normal français reprend la défense Difficile de V70, avant V70.1**. Scripts et paramètres figés sur la version publiée ; le Difficile français reste V70.2. Les deux IA prussiennes, les règles, Graphisme 12 et BD 2 sont conservés.
+
+- **[Télécharger l’APK V70.3 — environ 97 Mo](https://raw.githubusercontent.com/ratapignata/campagne-1870/v70-3-normal-v70/releases/1870_V70_3_Graphisme12_BD2.apk)**
+- [Sources complètes](releases/1870_V70_3_Graphisme12_BD2_Sources.zip)
+- [Références des modes](releases/MODES_V70_3.md), [version et installation](releases/VERSION_V70_3.md), [tests exécutés](releases/TESTS_V70_3.md).
+
+Installer par-dessus V70.2 **sans désinstaller** (même application/certificat, code 18). Pour essayer cette référence : **nouvelle partie Prussiens / Normal**. Une sauvegarde conserve son mode.
+
+Comparaison des décisions et déplacements à la référence V70 publiée, sauvegardes et règles contrôlées sous Godot 4.5.1. Aucun nouveau test de victoire globale ni essai sur appareil Android. Le Difficile conserve les limites d’évaluation de V70.2. Nouvelle branche séparée `v70-3-normal-v70`, aucune fusion avec main ou les anciennes branches.
+
+---
+
 # V70.2 — essai de défense française et garnison de Wœrth
 
 France **Difficile** : occupation réelle du village par une infanterie affectée, tirs d’infanterie mieux conservés, dégagement des unités coupées et des canons menacés. En crise sur un objectif, un canon peut tirer avec ses munitions faibles plutôt que terminer son activation pour récupérer. Aucun PA, munition ou dégât gratuit.
