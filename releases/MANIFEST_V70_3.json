@@ -1,0 +1,50 @@
+{
+  "version": "0.8.70.3",
+  "branch": "v70-3-normal-v70",
+  "source_commit": "d4803308d9a867a88081762b44e46449677715cd",
+  "base_commit": "c8e78e549ce1a4261ef5508f0fa718df769e33d2",
+  "Normal_France": "Frozen former V70 Hard, before V70.1",
+  "Normal_reference_commit": "bab765567b3932ff48d52b526fac668836ba775d",
+  "Hard_France": "V70.2 unchanged, inherited experimental evaluation limits",
+  "Prussian_both_modes": "V70.2 unchanged",
+  "frozen_Normal_profile_sha256": "40d5aa998ae9f6408718d0392bc193f951b4ed462a4dc00231ae5baa55eb1f67",
+  "status": "Normal_reference_verified; Hard_not_newly_rebalanced",
+  "apk": {
+    "file": "1870_V70_3_Graphisme12_BD2.apk",
+    "bytes": 97559039,
+    "sha256": "21e546852fb58beb1493843e26418ca967143c1c86633d967d595070b8cc4dbb",
+    "package": "org.woerth1870.prototype.graphics2dexp",
+    "version": "0.8.70.3",
+    "code": 18,
+    "same_certificate_as_graphisme12": true,
+    "android_device_tested": false,
+    "emulator_tested": false,
+    "apk_zip_valid": true,
+    "zipalign_valid": true,
+    "certificate_sha256": "57c00efad8c9b822d4a1d63238a4137b9afc97b6e9248076f4f54bb292ae846c"
+  },
+  "sources": {
+    "file": "1870_V70_3_Graphisme12_BD2_Sources.zip",
+    "bytes": 56260774,
+    "sha256": "96ac96000d92381dcd230ae665cc2c8986ff7a9d73ebd4d839bc36b72ec5c392",
+    "crc_valid": true,
+    "every_member_matches_committed_sources": true,
+    "runtime_identical_to_cold_tested_archive": true,
+    "runtime_files_compared": 326
+  },
+  "tests": {
+    "godot": "4.5.1.stable.official.f62fdbde1",
+    "suites": 38,
+    "headless_checks": 6863,
+    "menu_BD_headless_checks": 5,
+    "private_old_save_checks": 1016,
+    "technical_checks": 7884,
+    "cold_repeated_checks": 2834,
+    "new_battle_simulation": false,
+    "full20_actual_scenario": false,
+    "Android_device_tested": false,
+    "Android_emulator_tested": false
+  },
+  "scenario_sha256": "c1b927a7c29e8a63b403df53ea6ecd00c06a0794b7fcaa8c7bd8cd8191a3faa1",
+  "preserved": "Rules, real difficulty/state/save schema, AP, weapons, combat, reactions, reinforcement calendars, logistics, isolation, surrender, objectives, score, Graphisme12, exactBD2, application data and certificate. No main or old branch merge."
+}
