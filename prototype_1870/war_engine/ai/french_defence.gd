@@ -1,8 +1,10 @@
 extends RefCounted
+const Sector=preload("res://war_engine/ai/french_sector_plan.gd")
 const Batteries=preload("res://war_engine/ai/french_batteries.gd")
 const Support=preload("res://war_engine/core/support.gd")
 # Tactical priorities only. Receives the same sanitized planning engine as the AI.
 # No live state, unseen enemy, combat modifier or persistent save field.
+var assault_zones: Dictionary={}
 var battery_screens: Dictionary={}
 var rear_targets: Dictionary={}
 var guards: Dictionary={}
@@ -20,7 +22,7 @@ var threats: Array=[]
 var origin_links: Dictionary={}
 func prepare(e,links: Dictionary={}):
  assignments={};reserves={};priorities={};nearest={};goals=e.objective_definitions();garrisons={}
- networks=links;blockers={};exits={};risks={};threats=[];origin_links={};rear_targets={};guards={};battery_screens={}
+ assault_zones={};networks=links;blockers={};exits={};risks={};threats=[];origin_links={};rear_targets={};guards={};battery_screens={}
  if not networks.is_empty():
   blockers=Support.link_blockers(e,int(e.state.side))
   for n in range(e.state.units.size()):
@@ -94,7 +96,7 @@ func safe_exits(e,n: int,pos: int) -> int:
  for next in e.neighbours(pos):
   if blockers.has(next) or not networks.escape.has(next) or e.step_cost(n,pos,next)<0:continue
   var occupant=e.unit_at(next)
-  if occupant<0 or int(e.state.units[occupant].side)==int(e.state.side):count+=1
+  if occupant<0:count+=1
  exits[key]=count;return count
 
 func encirclement_risk(e,n: int,pos: int) -> float:
@@ -247,6 +249,12 @@ func movement(e,n: int,start: int,dest: int,anchor: int,current_fire: float,next
  # restoration justifies leaving it. Entrenchment is lost by a real move.
  if not withdrawing and not restores_link and current_fire>0 and before<=0.65 and after>=before and next_fire<=current_fire and danger>=current_threat:return -INF
  var score=position_value(e,n,dest,anchor)-position_value(e,n,start,anchor)
+ if not withdrawing and not restores_link and not e.artillery(n) and not e.cavalry(n) and not e.headquarters(n):
+  if current_fire>0 and next_fire<=current_fire and danger>=current_threat:score-=160.0
+  # An assigned garrison must actually reach an empty held objective.
+  if garrisons.has(n) and e.unit_at(anchor)<0 and str(e.objective_at(anchor).get("id",""))=="elsasshausen" and e.objective_owner(e.objective_at(anchor))==int(e.state.side):
+   score+=float(e.distance(start,anchor)-e.distance(dest,anchor))*70.0
+   if dest==anchor:score+=220.0
  score+=escape_value
  if u.get("entrenched",false) and not restores_link and not withdrawing:score-=70.0
  if next_fire>0 and current_fire<=0:score+=40.0
@@ -270,6 +278,7 @@ func target_value(e,n: int,j: int) -> float:
  for objective in goals:
   var d=e.distance(pos,e.objective_cell(objective))
   if d<=3:value=maxf(value,25.0+float(objective.points)*(4-d)*12.0)
+ if rear_targets.has(j):value+=90.0
  if e.artillery(n) and not e.cavalry(j) and e.state.units[j].morale=="shaken":value+=15.0
  return value
 func counterattack_value(e,n: int,j: int) -> float:
@@ -321,4 +330,13 @@ func intercept_penetrations(e):
   if selected>=0:guards[selected]=target;assignments[selected]=target;reserves[selected]=false;assigned_strength+=float(e.state.units[selected].strength)
 
 func battery_exposed(e,n: int,pos: int) -> bool:
- return Batteries.urgent(e,self,n,pos)
+ if Batteries.urgent(e,self,n,pos):return true
+ # A nearby screen is not a wall: infantry can use a different legal road
+ # approach and assault within four PA. Check actual reachable approaches.
+ for j in threats:
+  var foe=e.state.units[j]
+  if e.headquarters(j) or e.artillery(j) or e.cavalry(j) or float(foe.strength)<float(foe.initial_strength)*0.45:continue
+  if e.distance(pos,e.unit_cell(foe))>3:continue
+  if not assault_zones.has(j):assault_zones[j]=Sector.assault_zone(e,j)
+  if assault_zones[j].has(pos):return true
+ return false

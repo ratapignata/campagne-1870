@@ -1,6 +1,7 @@
 extends RefCounted
 # Decisions consume a sanitized observation only. No access to the live engine.
 const Rules=preload("res://war_engine/ai/planning_engine.gd")
+const FrenchSectorPlan=preload("res://war_engine/ai/french_sector_plan.gd")
 const FrenchFirePlan=preload("res://war_engine/ai/french_fire_plan.gd")
 const FrenchBatteries=preload("res://war_engine/ai/french_batteries.gd")
 const FrenchArtillery=preload("res://war_engine/ai/french_artillery.gd")
@@ -69,11 +70,20 @@ func choose(view: Dictionary) -> Dictionary:
 		if int(e.state.units[j].side)!=int(e.state.side) and e.state.units[j].morale!="routed":
 			var pos=e.unit_cell(e.state.units[j])
 			enemy_screen[pos]=6 if e.state.units[j].get("entrenched",false) else 3
+	if hard_defensive:
+		var rescue=FrenchSectorPlan.rescue(e,defence)
+		if not rescue.is_empty():
+			relocation={}
+			return rescue
 	var continuation=continue_relocation(e)
 	if not continuation.is_empty():return continuation
 	if hard_defensive:
 		var battery_order=FrenchArtillery.choose(e,defence)
 		if not battery_order.is_empty():return battery_order
+		var escort=FrenchSectorPlan.cover_battery(e,defence)
+		if not escort.is_empty():return escort
+		var occupation=FrenchSectorPlan.occupy_woerth(e,defence)
+		if not occupation.is_empty():return occupation
 		battery_order=FrenchFirePlan.clear_lane(e,defence)
 		if battery_order.is_empty():battery_order=FrenchFirePlan.relocation(e,defence)
 		if not battery_order.is_empty():
@@ -124,7 +134,9 @@ func choose(view: Dictionary) -> Dictionary:
 				var score=float(settings.fire)+loss*float(settings.damage)-response*float(settings.return_risk)
 				if e.unit_cell(e.state.units[j])==goal:score+=float(settings.objective_target)
 				if hard_offensive:score+=45.0 if not e.artillery(n) else 65.0
-				if hard_defensive:score+=defence.target_value(e,n,j)
+				if hard_defensive:
+					score+=defence.target_value(e,n,j)
+					if not withdrawing and not e.headquarters(n) and (u.get("entrenched",false) or float(e.pack.terrains[e.pack.map.tiles[start]].fire_received)>0.65):score+=90.0
 				score+=float(settings.get("focus_fire",0))*friends_near(e,n,e.unit_cell(e.state.units[j]))
 				if offensive:
 					score+=target_priority(e,j)+operation_target(e,j)
@@ -144,7 +156,9 @@ func choose(view: Dictionary) -> Dictionary:
 					if hard_offensive and int(e.state.turn)>=4 and not e.cavalry(n) and not e.headquarters(n):score+=float(settings.get("assault_commitment",0))
 					if e.unit_cell(e.state.units[j])==goal:score+=float(settings.objective_target)
 					if offensive:score+=target_priority(e,j)+float(bridge_targets.get(j,0.0))+operation_target(e,j)
-					if hard_defensive:score+=defence.counterattack_value(e,n,j)
+					if hard_defensive:
+						var counter=defence.counterattack_value(e,n,j)
+						score+=counter+(150.0 if counter>0 else 0.0)
 					offer({"kind":"assault","unit":u.id,"target":e.state.units[j].id},score)
 		var ready_battery=false
 		if e.artillery(n) and not u.deployed and (int(u.ap)>=int(e.weapon(n).deployment_ap)+int(e.weapon(n).ap) or (hard_planning or offensive) and int(u.ap)>=int(e.weapon(n).deployment_ap)):
@@ -228,6 +242,7 @@ func choose(view: Dictionary) -> Dictionary:
 			var next_fire=best_fire(e,n,true)
 			if next_fire>current_fire:score+=(next_fire-current_fire)*float(settings.firing_lane)
 			var immediate_fire=best_fire(e,n)
+			if hard_defensive and not withdrawing and not e.headquarters(n) and not e.artillery(n) and immediate_fire>0:score+=85.0
 			if immediate_fire>0:score+=float(settings.move_then_fire)
 			if offensive and not e.headquarters(n):
 				if e.artillery(n):

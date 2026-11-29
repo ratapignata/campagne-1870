@@ -141,7 +141,7 @@ static func relocation(e,d) -> Dictionary:
  return best
 
 static func safe(e,d,n: int,pos: int) -> bool:
- if Batteries.urgent(e,d,n,pos):return false
+ if d.battery_exposed(e,n,pos):return false
  var nearby=false
  for ally in d.origin_links:
   if Batteries.infantry(e,ally) and e.distance(pos,int(d.origin_links[ally].pos))<=3:nearby=true;break
