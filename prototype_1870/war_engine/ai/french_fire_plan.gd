@@ -110,6 +110,9 @@ static func relocation(e,d) -> Dictionary:
     for foe in shots:margin=maxi(margin,int(e.weapon(n).range)-e.distance(cell,e.unit_cell(e.state.units[foe])))
     var setup_now=original_ap-limber-int(reach.costs[cell])>=setup
     var score=10000.0+minf(4,shots.size())*50.0-float(reach.costs[cell])*4.0+minf(3,margin)*55.0+(25.0 if setup_now else 0.0)+Batteries.position_value(e,d,n,cell)*0.1
+    # Public height also preserves future overhead lanes as infantry holds
+    # the front; the native LOS still decides whether any shot is legal.
+    score+=clampf(e.elevation(cell),0.0,2.0)*90.0
     if score>best_score:
      best_score=score;best=order(e,n,start,cell,reach,original_deployed)
    e.set_planning_cell(n,[e.cell(start).x,e.cell(start).y]);u.ap=original_ap-limber-reserve;u.deployed=false;u.done=original_done

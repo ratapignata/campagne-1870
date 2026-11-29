@@ -1,7 +1,7 @@
 extends RefCounted
 # Decisions consume a sanitized observation only. No access to the live engine.
 const Rules=preload("res://war_engine/ai/planning_engine.gd")
-const FrenchFirePlan=preload("res://war_engine/ai/french_fire_plan.gd")
+const FrenchFirePlan=preload("res://tests/reference_v701/french_fire_plan.gd")
 const FrenchBatteries=preload("res://war_engine/ai/french_batteries.gd")
 const FrenchArtillery=preload("res://war_engine/ai/french_artillery.gd")
 const FrenchNormal4317=preload("res://war_engine/ai/v4317_ai.gd")

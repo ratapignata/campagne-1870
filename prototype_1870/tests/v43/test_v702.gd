@@ -44,6 +44,13 @@ func _initialize():
  action=brain.choose(observed(escape_world))
  check(action.kind=="move" and action.unit=="art_fr_Raoult0" and dispatch(escape_world,action),"queued gun escape executes as a real legal move")
  check(not zone.has(escape_world.unit_cell(escape_world.state.units[0])) and escape_world.validate(escape_world.state),"battery reaches a cell outside the native road-assault zone")
+ # Exact AI-generated setup: rear height versus exposed forward firing lane.
+ var setup=JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/v702/raoult_setup.json"));e=Rules.new(setup.pack,setup.state);e.normalize()
+ view=e.observation(0);untouched=view.duplicate(true);var old_setup=Reference701.new();old_setup.profiles=profiles
+ var prior_order=old_setup.choose(view);action=bot().choose(view)
+ check(prior_order.kind=="move" and action.kind=="move" and prior_order.unit=="art_fr_Raoult0" and action.unit=="art_fr_Raoult0","same real setup produces native battery positioning orders")
+ check(e.elevation(int(action.path[-1]))>e.elevation(int(prior_order.path[-1])) and view==untouched,"battery chooses the valid higher firing position from the same observed state")
+ check(dispatch(e,action) and e.validate(e.state),"higher gun position is reached through real paid movement")
  # A ready village garrison uses both existing two-PA rifle opportunities.
  e=small(["fr_9","fr_7","fr_14","qg_fr_Pellé","pru_36"],[[13,10],[11,5],[18,6],[11,3],[13,13]])
  e.pack.map.tiles[goal]="village";e.state.units[0].entrenched=true
