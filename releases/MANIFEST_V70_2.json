@@ -1,0 +1,245 @@
+{
+  "version": "0.8.70.2",
+  "name": "V70.2 Graphisme12 + Introduction BD2",
+  "branch": "v70-2-defense-woerth",
+  "source_commit": "b63738b6e0dab5722e0a93e9b5fa4756d4702451",
+  "game_base_commit": "d65334dc3a67e13b70e5b7da70ad6bd348ea8469",
+  "apk": {
+    "file": "1870_V70_2_Graphisme12_BD2.apk",
+    "bytes": 97509031,
+    "sha256": "1b59cd3e6b8d675f83e003755a6d276d966b19e01863e47c4bbbcd139d8df05b",
+    "package": "org.woerth1870.prototype.graphics2dexp",
+    "version": "0.8.70.2",
+    "code": 17,
+    "same_certificate_as_graphisme12": true,
+    "android_device_tested": false,
+    "emulator_tested": false,
+    "apk_zip_valid": true,
+    "zipalign_valid": true,
+    "certificate_sha256": "57c00efad8c9b822d4a1d63238a4137b9afc97b6e9248076f4f54bb292ae846c"
+  },
+  "sources": {
+    "file": "1870_V70_2_Graphisme12_BD2_Sources.zip",
+    "bytes": 56214698,
+    "sha256": "8cb25bc1785c396f4cfa40b675903b742becf6d95d4cf3b5f383148693d14428",
+    "crc_valid": true,
+    "all_members_match_committed_sources": true,
+    "production_identical_to_cold_tested_archive": true,
+    "production_files_compared": 317
+  },
+  "tests": {
+    "godot": "4.5.1.stable.official.f62fdbde1",
+    "suites": 37,
+    "headless_assertions": 6731,
+    "menu_BD_headless_checks": 5,
+    "private_V701_save_checks": 1016,
+    "technical_assertions": 7752,
+    "cold_repeated_assertions": 2744,
+    "simulation_checks": 3344,
+    "full20_battle": false,
+    "Android_physical_or_emulator": false,
+    "new_render_screenshots": false
+  },
+  "comparison": {
+    "sector_215238": {
+      "units": 21,
+      "start_turn": 1,
+      "last_turn": 12,
+      "seed": 215238,
+      "style": 1,
+      "common_start_hash": "9ff7cd3a1e8df4617b2812a86710ff7528eb9218b5d7d94b1a5d6e21d49756b6",
+      "v701": {
+        "rifle": 82,
+        "guns": 17,
+        "rifle_loss": 2370,
+        "gun_loss": 716,
+        "losses": [
+          4124,
+          4261
+        ],
+        "prisoners": [
+          0,
+          0
+        ],
+        "guns_alive": 2,
+        "objectives": {
+          "elsasshausen": 1,
+          "froeschwiller": 0,
+          "niederwald": 0
+        },
+        "woerth_first_capture": 3,
+        "checks": 883,
+        "elapsed_ms": 234836,
+        "infantry_entrench_orders": 27,
+        "french_assaults": 0,
+        "turns": 12,
+        "choose_ms": 86155
+      },
+      "v702": {
+        "rifle": 91,
+        "guns": 13,
+        "rifle_loss": 2264,
+        "gun_loss": 450,
+        "losses": [
+          3819,
+          3550
+        ],
+        "prisoners": [
+          0,
+          0
+        ],
+        "guns_alive": 2,
+        "objectives": {
+          "elsasshausen": 1,
+          "froeschwiller": 1,
+          "niederwald": 0
+        },
+        "woerth_first_capture": 6,
+        "checks": 927,
+        "elapsed_ms": 313102,
+        "infantry_entrench_orders": 18,
+        "french_assaults": 0,
+        "turns": 12,
+        "choose_ms": 108912
+      }
+    },
+    "sector_669381": {
+      "units": 21,
+      "start_turn": 1,
+      "last_turn": 8,
+      "seed": 669381,
+      "style": 0,
+      "common_start_hash": "4436e1556685c87a234de1dba2911f4cea549d2c10a0b6479e97f0971068ccc2",
+      "v701": {
+        "rifle": 46,
+        "guns": 12,
+        "rifle_loss": 1642,
+        "gun_loss": 495,
+        "losses": [
+          3098,
+          3057
+        ],
+        "prisoners": [
+          0,
+          0
+        ],
+        "guns_alive": 2,
+        "objectives": {
+          "elsasshausen": 1,
+          "froeschwiller": 0,
+          "niederwald": 0
+        },
+        "woerth_first_capture": 3,
+        "checks": 629,
+        "elapsed_ms": 333514,
+        "infantry_entrench_orders": 22,
+        "french_assaults": 0,
+        "turns": 8,
+        "choose_ms": 116685
+      },
+      "v702": {
+        "rifle": 56,
+        "guns": 12,
+        "rifle_loss": 1669,
+        "gun_loss": 365,
+        "losses": [
+          2701,
+          2516
+        ],
+        "prisoners": [
+          0,
+          0
+        ],
+        "guns_alive": 2,
+        "objectives": {
+          "elsasshausen": 1,
+          "froeschwiller": 0,
+          "niederwald": 0
+        },
+        "woerth_first_capture": 6,
+        "checks": 643,
+        "elapsed_ms": 232503,
+        "infantry_entrench_orders": 13,
+        "french_assaults": 0,
+        "turns": 8,
+        "choose_ms": 73001
+      }
+    },
+    "actual95_T2": {
+      "units": 95,
+      "start_turn": 2,
+      "last_turn": 2,
+      "seed": 669381,
+      "style": 0,
+      "common_start_hash": "034ce798907c5662a238c30df19867db42038565424622b46ccf7c82a00b381c",
+      "v701": {
+        "rifle": 2,
+        "guns": 1,
+        "rifle_loss": 52,
+        "gun_loss": 90,
+        "losses": [
+          519,
+          171
+        ],
+        "prisoners": [
+          0,
+          0
+        ],
+        "guns_alive": 5,
+        "objectives": {
+          "elsasshausen": 0,
+          "froeschwiller": 0,
+          "niederwald": 0
+        },
+        "woerth_first_capture": null,
+        "checks": 127,
+        "elapsed_ms": 162460,
+        "infantry_entrench_orders": 5,
+        "french_assaults": 0,
+        "turns": 1,
+        "choose_ms": 42421
+      },
+      "v702": {
+        "rifle": 2,
+        "guns": 1,
+        "rifle_loss": 108,
+        "gun_loss": 90,
+        "losses": [
+          709,
+          265
+        ],
+        "prisoners": [
+          0,
+          0
+        ],
+        "guns_alive": 5,
+        "objectives": {
+          "elsasshausen": 0,
+          "froeschwiller": 0,
+          "niederwald": 0
+        },
+        "woerth_first_capture": null,
+        "checks": 135,
+        "elapsed_ms": 71636,
+        "infantry_entrench_orders": 5,
+        "french_assaults": 0,
+        "turns": 1,
+        "choose_ms": 27470
+      }
+    }
+  },
+  "preserved": "FrenchNormal unchanged fromV70.1 (V43.17Hard); PrussianNormal andHard unchanged; Graphisme12 and exactBD2 retained; native combat/AP/range/reactions/command/supply/isolation/surrender/scenario unchanged. No main/old branch merge.",
+  "scenario_sha256": "c1b927a7c29e8a63b403df53ea6ecd00c06a0794b7fcaa8c7bd8cd8191a3faa1",
+  "limits": {
+    "full20_actual95_battle": false,
+    "Android_physical_test": false,
+    "Android_emulator_test": false,
+    "human_exact_replay": false,
+    "universal_fire_volume_gain_guaranteed": false
+  },
+  "status": "experimental",
+  "global_artillery_volume_goal_met": false,
+  "overall_harder_French_defence_validated": false,
+  "main_and_V701_replaced": false,
+  "known_tradeoff": "Woe T6 versus T3 in both21-unit sectors, more French rifle shots; cannon shots13vs17 and12vs12. Froeschwiller lostT11 in firstcandidate vsstillFrenchT12 incontrol. Not validated as globally stronger."
+}
