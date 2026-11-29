@@ -1,0 +1,55 @@
+V70.2 — fichiers ajoutés/modifiés depuis V70.1 d65334d
+
+Comportement : FrenchSectorPlan nouveau ; TacticalAI et FrenchDefence ; FirePlan.safe via danger natif ; FrenchArtillery choix de récupération sous crise (paramètre optionnel faux par défaut pour les témoins).
+Métadonnées : version 0.8.70.2/code17, badge, préfixe des exports et titre.
+Tests, témoins figés, rapports et preuves inclus ci-dessous. Aucun export personnel brut.
+APK/ZIP, manifeste et SHA256SUMS ajoutés dans le commit de livraison suivant.
+
+README.md
+prototype_1870/COMPARAISON_IA_V70_2.md
+prototype_1870/FICHIERS_MODIFIES_V70_2.txt
+prototype_1870/TESTS_V70_2.md
+prototype_1870/VERSION_V70_2.md
+prototype_1870/export_presets.cfg
+prototype_1870/packs/1870/fr.json
+prototype_1870/project.godot
+prototype_1870/tests/reference_v701/french_defence.gd
+prototype_1870/tests/reference_v701/french_defence.gd.uid
+prototype_1870/tests/reference_v701/french_fire_plan.gd
+prototype_1870/tests/reference_v701/french_fire_plan.gd.uid
+prototype_1870/tests/reference_v701/tactical_ai.gd
+prototype_1870/tests/reference_v701/tactical_ai.gd.uid
+prototype_1870/tests/results/v70_2/V701_save_compatibility.json
+prototype_1870/tests/results/v70_2/actual95_T2_v701.json
+prototype_1870/tests/results/v70_2/actual95_T2_v702.json
+prototype_1870/tests/results/v70_2/apk_badging.txt
+prototype_1870/tests/results/v70_2/apk_info.json
+prototype_1870/tests/results/v70_2/apk_signature.txt
+prototype_1870/tests/results/v70_2/checks_summary.json
+prototype_1870/tests/results/v70_2/cold.json
+prototype_1870/tests/results/v70_2/comparison.json
+prototype_1870/tests/results/v70_2/control_reproduction.json
+prototype_1870/tests/results/v70_2/integrity.json
+prototype_1870/tests/results/v70_2/menu_BD_headless.log
+prototype_1870/tests/results/v70_2/regression.json
+prototype_1870/tests/results/v70_2/sector_215238_v701.json
+prototype_1870/tests/results/v70_2/sector_215238_v702.json
+prototype_1870/tests/results/v70_2/sector_669381_v701.json
+prototype_1870/tests/results/v70_2/sector_669381_v702.json
+prototype_1870/tests/results/v70_2/source_hashes.json
+prototype_1870/tests/v43/replay_v70_artillery.gd.uid
+prototype_1870/tests/v43/simulate_v702.gd
+prototype_1870/tests/v43/simulate_v702.gd.uid
+prototype_1870/tests/v43/test_v702.gd
+prototype_1870/tests/v43/test_v702.gd.uid
+prototype_1870/war_engine/ai/french_artillery.gd
+prototype_1870/war_engine/ai/french_defence.gd
+prototype_1870/war_engine/ai/french_fire_plan.gd
+prototype_1870/war_engine/ai/french_sector_plan.gd
+prototype_1870/war_engine/ai/french_sector_plan.gd.uid
+prototype_1870/war_engine/ai/tactical_ai.gd
+prototype_1870/war_engine/presentation/main.gd
+releases/COMPARAISON_IA_V70_2.md
+releases/FICHIERS_MODIFIES_V70_2.txt
+releases/TESTS_V70_2.md
+releases/VERSION_V70_2.md

@@ -1,3 +1,17 @@
+# V70.2 — essai de défense française et garnison de Wœrth
+
+France **Difficile** : occupation réelle du village par une infanterie affectée, tirs d’infanterie mieux conservés, dégagement des unités coupées et des canons menacés. En crise sur un objectif, un canon peut tirer avec ses munitions faibles plutôt que terminer son activation pour récupérer. Aucun PA, munition ou dégât gratuit.
+
+- **[Télécharger l’APK V70.2 — environ 97 Mo](https://raw.githubusercontent.com/ratapignata/campagne-1870/v70-2-defense-woerth/releases/1870_V70_2_Graphisme12_BD2.apk)**
+- [Sources complètes ZIP](releases/1870_V70_2_Graphisme12_BD2_Sources.zip)
+- [Version et installation](releases/VERSION_V70_2.md), [bilan comparatif et limites](releases/COMPARAISON_IA_V70_2.md), [tests réellement exécutés](releases/TESTS_V70_2.md).
+
+**Résultats mixtes :** Wœrth tient jusqu’au T6 contre T3 dans deux secteurs synthétiques, et l’infanterie tire davantage. Les canons totalisent toutefois 13 tirs contre 17 et 12 contre 12 ; Frœschwiller tombe plus tôt dans un essai. La hausse générale des tirs d’artillerie et une défense globalement plus difficile ne sont pas validées. Cette branche reste un essai, sans remplacement de main ou de V70.1.
+
+Normal français, les deux IA prussiennes, les règles, Graphisme 12 et BD 2 conservés. Installer **par-dessus V70.1 sans désinstaller** (même application/certificat, code Android 17). Pour essayer : nouvelle partie Prussiens / Difficile. Sauvegardes conservées. Tests sous Godot 4.5.1 ; aucun essai physique ou émulateur Android, aucune nouvelle bataille complète de 95 unités sur vingt tours.
+
+---
+
 # V70.1 — davantage de tirs d’artillerie française
 
 France **Difficile** : dégagement des lignes de tir et recherche de positions utiles. **Normal français et les deux IA prussiennes conservés**, avec Graphisme 12 et l’introduction BD 2 exacte de V70. Aucun changement des règles de combat, des coûts ou des portées.
