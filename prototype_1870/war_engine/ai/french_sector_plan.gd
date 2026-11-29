@@ -26,6 +26,40 @@ static func rescue(e,d) -> Dictionary:
    if score>value:value=score;best=move_order(e,n,cell,reach)
  return best
 
+# A detected imminent assault must not be overridden by the ordinary fire
+# score. Fall back only if a real reachable, supported firing position exists.
+static func evacuate_gun(e,d) -> Dictionary:
+ var best={};var value=-INF
+ for n in d.origin_links:
+  var u=e.state.units[n];var start=e.unit_cell(u)
+  if not e.can_act(n) or not e.artillery(n) or u.morale=="routed" or not d.battery_exposed(e,n,start):continue
+  var ap=int(u.ap);var deployed=bool(u.deployed);var done=bool(u.done)
+  var limber=int(e.weapon(n).deployment_ap) if deployed else 0
+  if ap<=limber:continue
+  u.deployed=false;u.ap=ap-limber
+  var reach=e.reach(n)
+  for cell in reach.costs:
+   if cell==start or e.unit_at(cell)>=0 or d.battery_exposed(e,n,cell):continue
+   var links=Support.strict_report(e,n,d.networks,cell) if not d.networks.is_empty() else {}
+   if not links.is_empty() and (not links.supply_ok or links.encircled or d.origin_links[n].command_ok and not links.command_ok):continue
+   var supported=false
+   for ally in d.origin_links:
+    if ally!=n and not e.headquarters(ally) and not e.artillery(ally) and e.state.units[ally].morale!="routed" and e.distance(cell,int(d.origin_links[ally].pos))<=3:supported=true;break
+   if not supported:continue
+   var c=e.cell(cell);e.set_planning_cell(n,[c.x,c.y]);u.deployed=true;u.ap=e.max_ap(n);u.done=false
+   var lane=false
+   for j in d.threats:
+    if e.fire_status(n,j)=="ok":lane=true;break
+   var score=(200.0 if lane else 0.0)-float(reach.costs[cell])*16.0-float(e.distance(start,cell))*18.0
+   score+=(1.0-float(e.pack.terrains[e.pack.map.tiles[cell]].fire_received))*35.0
+   if ap-limber-int(reach.costs[cell])>=int(e.weapon(n).deployment_ap):score+=45.0
+   e.set_planning_cell(n,[e.cell(start).x,e.cell(start).y]);u.ap=ap-limber;u.deployed=false;u.done=done
+   if score>value:
+    value=score;best=move_order(e,n,cell,reach)
+    if deployed:best.kind="limber"
+  u.ap=ap;u.deployed=deployed;u.done=done
+ return best
+
 static func occupy_woerth(e,d) -> Dictionary:
  for objective in d.goals:
   # The stable scenario ID remains elsasshausen; its actual location/name is Wœrth.
