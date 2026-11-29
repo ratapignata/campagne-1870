@@ -84,7 +84,7 @@ func choose(view: Dictionary) -> Dictionary:
 				var gun=e.unit_index(battery_order.unit)
 				relocation={"unit":battery_order.unit,"path":battery_order.path.duplicate(),"turn":e.state.turn,"side":e.state.side,"ap":int(e.state.units[gun].ap)-int(e.weapon(gun).deployment_ap)}
 			return battery_order
-		battery_order=FrenchArtillery.choose(e,defence)
+		battery_order=FrenchArtillery.choose(e,defence,true)
 		if not battery_order.is_empty():return battery_order
 		var escort=FrenchSectorPlan.cover_battery(e,defence)
 		if not escort.is_empty():return escort

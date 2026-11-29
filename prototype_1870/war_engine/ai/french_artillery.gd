@@ -1,7 +1,7 @@
 extends RefCounted
 # Priority orders use the sanitized planning engine and the real gun/AP/LOS rules.
 # No extra shots, free deployment, ammunition, hidden target or live-state access.
-static func choose(e,defence) -> Dictionary:
+static func choose(e,defence,urgent_fire: bool=false) -> Dictionary:
  var best={};var value=-INF;var rng=RandomNumberGenerator.new()
  for n in range(e.state.units.size()):
   if not e.can_act(n) or not e.artillery(n):continue
@@ -27,7 +27,15 @@ static func choose(e,defence) -> Dictionary:
    score-=response
    if score>value:
     value=score;best={"kind":"fire" if deployed else "deploy","unit":u.id}
-    if deployed and int(u.get("ammo_level",0))==2 and e.rest_status(n)=="ok":best.kind="rest"
+    if deployed and int(u.get("ammo_level",0))==2 and e.rest_status(n)=="ok":
+     var critical=false
+     if urgent_fire:
+      critical=int(e.state.turn)>=int(e.pack.rules.turns)-2 or defence.rear_targets.has(j)
+      for objective in defence.goals:
+       if e.distance(e.unit_cell(target),e.objective_cell(objective))<=1:critical=true
+     # Recovery ends the entire activation. During an immediate objective
+     # crisis, retain the legal shot and its real depleted-ammunition penalty.
+     if not critical:best.kind="rest"
    if score==value and best.get("unit","")==u.id and deployed and best.kind=="fire":best.target=target.id
   u.ap=ap;u.deployed=deployed;u.done=done
  return best

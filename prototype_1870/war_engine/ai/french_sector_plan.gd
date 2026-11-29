@@ -52,6 +52,8 @@ static func evacuate_gun(e,d) -> Dictionary:
     if e.fire_status(n,j)=="ok":lane=true;break
    var score=(200.0 if lane else 0.0)-float(reach.costs[cell])*16.0-float(e.distance(start,cell))*18.0
    score+=(1.0-float(e.pack.terrains[e.pack.map.tiles[cell]].fire_received))*35.0
+   # During an actual evacuation, favour height for sustained overhead lanes.
+   score+=clampf(e.elevation(cell),0.0,2.0)*90.0
    if ap-limber-int(reach.costs[cell])>=int(e.weapon(n).deployment_ap):score+=45.0
    e.set_planning_cell(n,[e.cell(start).x,e.cell(start).y]);u.ap=ap-limber;u.deployed=false;u.done=done
    if score>value:
