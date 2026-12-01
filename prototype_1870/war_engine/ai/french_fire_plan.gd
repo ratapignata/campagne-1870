@@ -1,6 +1,83 @@
 extends RefCounted
 const Batteries=preload("res://war_engine/ai/french_batteries.gd")
 const Support=preload("res://war_engine/core/support.gd")
+# Deterministic native forecast, including range, cover, formation, strength
+# and ammunition. Only the private planning pack is temporarily touched.
+static func expected_loss(e,n: int,j: int,factor: float=1.0) -> float:
+ var w=e.weapon(n);var variance=float(w.variance);w.variance=0.0
+ var rng=RandomNumberGenerator.new();rng.seed=0
+ var loss=float(e.shot_loss(n,j,rng,factor));w.variance=variance
+ return loss
+
+static func lane_value(e,n: int) -> float:
+ var value=0.0
+ for j in targets(e,n):value=maxf(value,expected_loss(e,n,j))
+ return value
+
+static func incoming_fire(e,n: int) -> float:
+ var pos=e.unit_cell(e.state.units[n]);var value=0.0
+ for j in range(e.state.units.size()):
+  var u=e.state.units[j]
+  if int(u.side)==int(e.state.side) or u.morale=="routed" or not bool(e.weapon(j).get("can_fire",true)) or e.artillery(j) and not u.deployed:continue
+  if e.distance(e.unit_cell(u),pos)<=int(e.weapon(j).range) and e.line_status(e.unit_cell(u),pos)=="ok":value+=expected_loss(e,j,n)
+ return value
+
+# Retarget an already selected rifle volley. This cannot displace a useful
+# entrenchment, counterattack or withdrawal with an inflated firing score.
+static func rifle_target(e,d,n: int,settings: Dictionary) -> String:
+ var best="";var value=-INF
+ for j in targets(e,n):
+  var loss=expected_loss(e,n,j);var response=0.0
+  if e.reaction_status(j,n)=="ok":response=expected_loss(e,j,n,float(e.pack.rules.combat.reaction_factor))
+  var pos=e.unit_cell(e.state.units[j]);var friends=0
+  for ally in range(e.state.units.size()):
+   if ally!=n and int(e.state.units[ally].side)==int(e.state.side) and e.distance(pos,e.unit_cell(e.state.units[ally]))<=2:friends+=1
+  var score=d.target_value(e,n,j)+loss*(float(settings.damage)+1.5)-response*(float(settings.return_risk)+1.5)
+  score+=float(settings.get("focus_fire",0))*friends
+  if pos==d.goal(n):score+=float(settings.objective_target)
+  if score>value:value=score;best=str(e.state.units[j].id)
+ return best
+
+# Open a real lateral rifle lane with a spare formation. Keep the complete
+# native firing budget and do not strip strongpoints or block an existing shot.
+static func infantry_lane(e,d) -> Dictionary:
+ var best={};var value=-INF;var lanes={}
+ for other in d.origin_links:
+  var origin=int(d.origin_links[other].pos);var open=[]
+  for j in d.threats:
+   var target=e.unit_cell(e.state.units[j])
+   if e.distance(origin,target)<=int(e.weapon(other).range) and e.line_status(origin,target)=="ok":open.append(target)
+  if not open.is_empty():lanes[other]=open
+ for n in d.origin_links:
+  var u=e.state.units[n];var start=e.unit_cell(u)
+  if not Batteries.infantry(e,n) or not e.can_act(n) or e.formation(n)=="column" or u.get("entrenched",false) or u.get("river_halt",false):continue
+  if d.garrisons.has(n) or d.guards.has(n) or d.battery_screens.has(n) or d.reserves.get(n,false) or not e.objective_at(start).is_empty():continue
+  if d.needs_withdrawal(e,n,start) or not targets(e,n).is_empty():continue
+  var ap=int(u.ap);var cover=float(e.pack.terrains[e.pack.map.tiles[start]].fire_received);var risk=d.encirclement_risk(e,n,start);var pressure=incoming_fire(e,n)
+  for cell in e.neighbours(start):
+   var cost=e.step_cost(n,start,cell)
+   if cost<=0 or cost+int(e.weapon(n).ap)>ap or e.unit_at(cell)>=0 or e.open_river(start,cell):continue
+   if float(e.pack.terrains[e.pack.map.tiles[cell]].fire_received)>cover or d.enemy_distance(e,cell)<=1:continue
+   var links=Support.strict_report(e,n,d.networks,cell) if not d.networks.is_empty() else {}
+   if not links.is_empty() and (links.encircled or d.origin_links[n].command_ok and not links.command_ok or d.origin_links[n].supply_ok and not links.supply_ok):continue
+   var c=e.cell(cell);e.set_planning_cell(n,[c.x,c.y]);u.ap=ap-cost
+   var clear=true
+   for other in lanes:
+    if other==n:continue
+    for target in lanes[other]:
+     if e.line_status(int(d.origin_links[other].pos),target)!="ok":clear=false;break
+    if not clear:break
+   if clear and d.encirclement_risk(e,n,cell)<=risk and not d.needs_withdrawal(e,n,cell) and incoming_fire(e,n)<=pressure:
+    var gain=0.0
+    for j in targets(e,n):
+     var response=expected_loss(e,j,n,float(e.pack.rules.combat.reaction_factor)) if e.reaction_status(j,n)=="ok" else 0.0
+     gain=maxf(gain,expected_loss(e,n,j)-response)
+    if gain>=20.0:
+     var score=gain*3.0-float(cost)*8.0+(cover-float(e.pack.terrains[e.pack.map.tiles[cell]].fire_received))*50.0
+     if score>value:value=score;best={"kind":"move","unit":u.id,"path":[start,int(cell)]}
+   e.set_planning_cell(n,[e.cell(start).x,e.cell(start).y]);u.ap=ap
+ return best
+
 # French Hard only. Every proposed order is paid and checked by the native
 # engine. Forecasts use observed targets, never unobserved enemy positions.
 static func targets(e,n: int) -> Array:
@@ -106,10 +183,8 @@ static func relocation(e,d) -> Dictionary:
    var shots=targets(e,n)
    if not shots.is_empty() and safe(e,d,n,cell):
     found_lane=true
-    var margin=0
-    for foe in shots:margin=maxi(margin,int(e.weapon(n).range)-e.distance(cell,e.unit_cell(e.state.units[foe])))
     var setup_now=original_ap-limber-int(reach.costs[cell])>=setup
-    var score=10000.0+minf(4,shots.size())*50.0-float(reach.costs[cell])*4.0+minf(3,margin)*55.0+(25.0 if setup_now else 0.0)+Batteries.position_value(e,d,n,cell)*0.1
+    var score=10000.0+lane_value(e,n)*3.0+minf(3,shots.size())*15.0-float(reach.costs[cell])*12.0+(45.0 if setup_now else 0.0)+Batteries.position_value(e,d,n,cell)*0.25
     if score>best_score:
      best_score=score;best=order(e,n,start,cell,reach,original_deployed)
    e.set_planning_cell(n,[e.cell(start).x,e.cell(start).y]);u.ap=original_ap-limber-reserve;u.deployed=false;u.done=original_done

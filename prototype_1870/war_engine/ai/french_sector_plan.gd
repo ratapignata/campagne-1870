@@ -1,5 +1,6 @@
 extends RefCounted
 const Support=preload("res://war_engine/core/support.gd")
+const FirePlan=preload("res://war_engine/ai/french_fire_plan.gd")
 # French Hard only: observed-world orders, paid by the unchanged native engine.
 # A cut formation gets a chance to restore a real liaison before optional work.
 static func rescue(e,d) -> Dictionary:
@@ -47,13 +48,12 @@ static func evacuate_gun(e,d) -> Dictionary:
     if ally!=n and not e.headquarters(ally) and not e.artillery(ally) and e.state.units[ally].morale!="routed" and e.distance(cell,int(d.origin_links[ally].pos))<=3:supported=true;break
    if not supported:continue
    var c=e.cell(cell);e.set_planning_cell(n,[c.x,c.y]);u.deployed=true;u.ap=e.max_ap(n);u.done=false
-   var lane=false
-   for j in d.threats:
-    if e.fire_status(n,j)=="ok":lane=true;break
-   var score=(200.0 if lane else 0.0)-float(reach.costs[cell])*16.0-float(e.distance(start,cell))*18.0
+   var fire_value=FirePlan.lane_value(e,n)
+   var score=(180.0+fire_value*3.0 if fire_value>0 else 0.0)-float(reach.costs[cell])*16.0-float(e.distance(start,cell))*18.0
    score+=(1.0-float(e.pack.terrains[e.pack.map.tiles[cell]].fire_received))*35.0
-   # During an actual evacuation, favour height for sustained overhead lanes.
-   score+=clampf(e.elevation(cell),0.0,2.0)*90.0
+   # Height helps only when it produces a real lane. A safe emergency escape
+   # remains possible when no reachable firing position exists.
+   if fire_value>0:score+=clampf(e.elevation(cell),0.0,2.0)*22.0
    if ap-limber-int(reach.costs[cell])>=int(e.weapon(n).deployment_ap):score+=45.0
    e.set_planning_cell(n,[e.cell(start).x,e.cell(start).y]);u.ap=ap-limber;u.deployed=false;u.done=done
    if score>value:

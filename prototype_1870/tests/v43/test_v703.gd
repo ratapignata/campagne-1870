@@ -38,7 +38,9 @@ func _initialize():
  for style in [0,1]:
   for side in [0,1]:
    for mode in ["medium","hard"]:
-    if side==0 and mode=="medium":continue
+    # French Normal is checked above; French Hard deliberately evolves in
+    # V70.4. Keep exact parity checks for both unchanged Prussian policies.
+    if side==0:continue
     e=small(["art_fr_Pellé0","fr_7","pru_36","pru_37","qg_fr_Pellé","qg_pr_Sandrart"],[[10,5],[11,5],[10,8],[12,8],[9,2],[11,12]])
     e.state.side=side;e.state.ai_difficulty=mode;e.state.ai_style=style;e.state.units[0].deployed=true
     for u in e.state.units:u.done=false
@@ -48,7 +50,7 @@ func _initialize():
      for n in range(e.state.units.size()):
       if int(e.state.units[n].side)!=side:known.append(n)
      var view=e.observation(side,known);var before=view.duplicate(true);var action=current.choose(view);var expected=former.choose(view)
-     check(action==expected and current.relocation==former.relocation and view==before,"French Hard and both Prussian policies are unchanged from V70.2")
+     check(action==expected and current.relocation==former.relocation and view==before,"both Prussian policies are unchanged from V70.2")
      check(dispatch(e,action) and e.validate(e.state),"preserved policy executes native legal orders")
      if action.kind=="end":break
  world=Rules.new(data);world.new_game(1,"medium");var store=Store.new("user://v703.json","v703");var loaded=Rules.new(data)

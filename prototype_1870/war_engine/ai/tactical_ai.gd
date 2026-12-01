@@ -92,6 +92,13 @@ func choose(view: Dictionary) -> Dictionary:
 		var occupation=FrenchSectorPlan.occupy_woerth(e,defence)
 		if not occupation.is_empty():return occupation
 		battery_order=FrenchFirePlan.clear_lane(e,defence)
+		if battery_order.is_empty():
+			var rifle_order=FrenchFirePlan.infantry_lane(e,defence)
+			if not rifle_order.is_empty():
+				var infantry=e.unit_index(rifle_order.unit)
+				var cost=e.step_cost(infantry,int(rifle_order.path[0]),int(rifle_order.path[-1]))
+				relocation={"kind":"rifle_lane","unit":rifle_order.unit,"path":rifle_order.path.duplicate(),"turn":e.state.turn,"side":e.state.side,"ap":int(e.state.units[infantry].ap)-cost}
+				return rifle_order
 		if battery_order.is_empty():battery_order=FrenchFirePlan.relocation(e,defence)
 		if not battery_order.is_empty():
 			if battery_order.kind=="limber":
@@ -283,6 +290,10 @@ func choose(view: Dictionary) -> Dictionary:
 					e.set_planning_cell(n,[e.cell(start).x,e.cell(start).y]);u.ap=move_ap
 					continue
 				score+=defence_score
+				# Keep the PA for an available salvo unless an actual withdrawal,
+				# liaison restoration or empty Wœrth garrison requires the move.
+				var garrison_entry=defence.garrisons.has(n) and dest==goal and e.unit_at(goal)<0
+				if not withdrawing and not restores_link and not garrison_entry and not e.artillery(n) and not e.cavalry(n) and not e.headquarters(n) and current_fire>0 and int(u.ap)<int(e.weapon(n).ap) and cover>=current_cover and danger>=current_threat and next_fire<=current_fire:score-=120.0+current_fire*1.5
 			if hard_planning and offensive and e.artillery(n) and current_bridge<=0 and preserves_links and e.enemy_distance(n,dest)>1 and danger<=current_threat:
 				var next_bridge=bridge_fire(e,n)
 				if next_bridge>0:score+=2.0*float(settings.capture)+next_bridge
@@ -315,6 +326,11 @@ func choose(view: Dictionary) -> Dictionary:
 	if ranked.is_empty():return {"kind":"end"}
 	ranked.sort_custom(func(a,b):return float(a.score)>float(b.score))
 	var action=ranked[0].action
+	if hard_defensive and action.kind=="fire":
+		var shooter=e.unit_index(action.unit)
+		if not e.artillery(shooter) and not e.cavalry(shooter) and not e.headquarters(shooter):
+			var target=FrenchFirePlan.rifle_target(e,defence,shooter,settings)
+			if not target.is_empty():action.target=target
 	if action.kind=="limber" and action.has("path"):
 		var n=e.unit_index(action.unit)
 		relocation={"unit":action.unit,"path":action.path.duplicate(),"turn":e.state.turn,"side":e.state.side,"ap":int(e.state.units[n].ap)-int(e.weapon(n).deployment_ap)}
@@ -335,6 +351,12 @@ func continue_relocation(e) -> Dictionary:
 		if not (hard_offensive or hard_defensive and target>=0 and defence.rear_targets.has(target)) or target<0 or e.unit_cell(u)!=int(plan.path[-1]) or int(u.ap)!=int(plan.ap) or e.assault_status(n,target)!="ok":return {}
 		var forecast=assault_forecast(e,n,target)
 		if float(forecast.ratio)>=float(forecast.minimum):return {"kind":"assault","unit":u.id,"target":e.state.units[target].id}
+		return {}
+	if str(plan.get("kind",""))=="rifle_lane":
+		if not hard_defensive or e.unit_cell(u)!=int(plan.path[-1]) or int(u.ap)!=int(plan.ap) or defence.needs_withdrawal(e,n,e.unit_cell(u)):return {}
+		if defence.garrisons.has(n) or defence.guards.has(n) or defence.battery_screens.has(n):return {}
+		var target=FrenchFirePlan.rifle_target(e,defence,n,settings)
+		if not target.is_empty():return {"kind":"fire","unit":u.id,"target":target}
 		return {}
 	if u.deployed or int(u.ap)!=int(plan.ap) or e.unit_cell(u)!=int(plan.path[0]):return {}
 	# Rebuild through the new observation: a revealed enemy may invalidate the old path.

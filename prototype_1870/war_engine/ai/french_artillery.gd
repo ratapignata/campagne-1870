@@ -1,4 +1,5 @@
 extends RefCounted
+const FirePlan=preload("res://war_engine/ai/french_fire_plan.gd")
 # Priority orders use the sanitized planning engine and the real gun/AP/LOS rules.
 # No extra shots, free deployment, ammunition, hidden target or live-state access.
 static func choose(e,defence,urgent_fire: bool=false) -> Dictionary:
@@ -19,7 +20,9 @@ static func choose(e,defence,urgent_fire: bool=false) -> Dictionary:
     response=e.shot_loss(j,n,rng,float(e.pack.rules.combat.reaction_factor));w.variance=variance
    if response>=float(u.strength)*0.5:continue
    var target=e.state.units[j];var score=defence.target_value(e,n,j)
-   score+=minf(80.0,float(target.strength)/40.0)
+   # A large protected target is not automatically more profitable than an
+   # exposed assault formation. Re-evaluate the real damage after each shot.
+   score+=FirePlan.expected_loss(e,n,j)*3.0
    if e.artillery(j):score+=40.0
    if target.morale=="shaken":score+=20.0
    if deployed:score+=500.0
