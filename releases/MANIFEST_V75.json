@@ -1,0 +1,51 @@
+{
+  "version": "0.8.75",
+  "branch": "v75-french-defence",
+  "source_commit": "ba9bd14201553993c8e6481ceb48909b6e0b4db5",
+  "gameplay_commit": "e250a79",
+  "baseline_commit": "a626ecb",
+  "scope": "French Hard only: headquarters rear shelter and native approach forecasts, first-link-cut corridor withdrawal, useful cover and paid defensive fire. French Normal remains frozen V70.4; both Prussian policies and all native rules unchanged. Graphisme12 and BD2 preserved.",
+  "apk": {
+    "file": "1870_V75_Graphisme12_BD2.apk",
+    "bytes": 89425313,
+    "sha256": "c73302608ab3643e0fbdc77aae4a7e06c2464ec3ddd365071684e8262d7dbe48",
+    "package": "org.woerth1870.prototype.graphics2dexp",
+    "version": "0.8.75",
+    "code": 21,
+    "same_certificate_as_graphisme12": true,
+    "android_device_tested": false,
+    "emulator_tested": false,
+    "apk_zip_valid": true,
+    "zipalign_valid": true
+  },
+  "sources": {
+    "file": "1870_V75_Graphisme12_BD2_Sources.zip",
+    "bytes": 56336536,
+    "sha256": "e55c5354cb78c98e366123b585074d715c810f626e7f7eb746649cd730a19d57",
+    "every_member_matches_committed_sources": true,
+    "runtime_matches_cold_tested_archive": true,
+    "runtime_files_compared": 341,
+    "extracted_folder": "/workspace/v75/Sources_V75/prototype_1870"
+  },
+  "tests": {
+    "godot": "4.5.1.stable.official.f62fdbde1",
+    "headless_suites": 42,
+    "headless_checks": 7130,
+    "V75_checks": 102,
+    "menu_BD2_checks": 5,
+    "private_save_checks": 1070,
+    "technical_checks": 8205,
+    "Android_device_tested": false,
+    "Android_emulator_tested": false,
+    "remote_publication_performed": false,
+    "gameplay_commit": "e250a79",
+    "baseline_commit": "a626ecb",
+    "cold_repeated_checks": 2844
+  },
+  "Normal_reference_commit": "8b2d8a9",
+  "scenario_sha256": "c1b927a7c29e8a63b403df53ea6ecd00c06a0794b7fcaa8c7bd8cd8191a3faa1",
+  "comparison_protocol": "Two complete20-turn synthetic21-unit sectors, styles0/1, same initial states and seed918536 per pair, active fixed Prussian V70.4. Supplement:French-only chronological T8 checkpoint with95 declared units. Not an exact human replay or a complete95-unit battle.",
+  "remote_publication_performed": false,
+  "Android_device_tested": false,
+  "Android_emulator_tested": false
+}
