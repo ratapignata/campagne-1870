@@ -17,7 +17,7 @@ func _initialize():
  else:e.new_game(1,"hard");e.state.seed=seed_value;e.state.ai_style=style
  var initial=e.state.duplicate(true);var french=Reference704.new() if policy=="v704" else bot();french.profiles=profiles;var prussian=Reference704.new();prussian.profiles=profiles
  check(e.validate(e.state),"initial state valid")
- var report={"policy":policy,"scenario":kind,"units":e.state.units.size(),"seed":e.state.seed,"style":e.state.ai_style,"start_turn":e.state.turn,"last_turn":last,"starting_hash":JSON.stringify(initial).sha256_text(),"protocol":"V70.4Hard versus V75Hard, fixed active V70.4PrussianHard, same sanitized information and native rules. Sector: synthetic21 original-stat units on original map with declared changed positions/arrivals. Full_t*: original95-unit chronological simulation checkpoint, one declared turn only. Not a human replay.","phases":[],"actions":[],"complete":false}
+ var report={"policy":policy,"scenario":kind,"units":e.state.units.size(),"seed":e.state.seed,"style":e.state.ai_style,"start_turn":e.state.turn,"last_turn":last,"starting_hash":JSON.stringify(initial).sha256_text(),"protocol":"V70.4Hard versus V75Hard, fixed active V70.4PrussianHard, same sanitized information and native rules. Sector: synthetic21 original-stat units on original map with declared changed positions/arrivals. Full_t8: original95-unit chronological simulation checkpoint, French activation only. Other full_t*: one declared turn. Not a human replay.","phases":[],"actions":[],"complete":false}
  var clock=Time.get_ticks_msec()
  while not e.state.finished and int(e.state.turn)<=last and failures==0:
   var side=int(e.state.side);var turn=int(e.state.turn);var start=e.state.events.size();var orders={};var ended=false;var phase_clock=Time.get_ticks_msec();var chosen_ms=0;var used={};var available=0;var initial_ap=0
@@ -55,6 +55,7 @@ func _initialize():
   report.checks=checks;report.failures=failures
   var f=FileAccess.open(out,FileAccess.WRITE);f.store_string(JSON.stringify(report));f.close()
   print("V75 PHASE ",policy," ",kind," ",JSON.stringify(report.phases[-1]))
- report.complete=failures==0 and (e.state.finished or int(e.state.turn)>last);report.finished=e.state.finished;report.result=e.result_for(1);report.history=e.state.battle_history;report.elapsed_ms=Time.get_ticks_msec()-clock;report.checks=checks;report.failures=failures
+  if kind=="full_t8":break # French-only checkpoint; never a complete 95-unit battle.
+ report.complete=failures==0 and (kind=="full_t8" and report.phases.size()==1 or e.state.finished or int(e.state.turn)>last);report.finished=e.state.finished;report.result=e.result_for(1);report.history=e.state.battle_history;report.elapsed_ms=Time.get_ticks_msec()-clock;report.checks=checks;report.failures=failures
  var f=FileAccess.open(out,FileAccess.WRITE);f.store_string(JSON.stringify(report,"\t"));f.close();f=FileAccess.open(out+".state.json",FileAccess.WRITE);f.store_string(JSON.stringify(e.state));f.close()
  print("V75 COMPARISON ",checks-failures,"/",checks);quit(1 if failures else 0)

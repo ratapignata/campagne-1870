@@ -100,10 +100,6 @@ func choose(view: Dictionary) -> Dictionary:
 		# Free an existing cannon lane before its infantry screen spends AP.
 		battery_order=FrenchFirePlan.clear_lane(e,defence)
 		if not battery_order.is_empty():return battery_order
-		var preparation=FrenchPrepared.fortify(e,defence)
-		if not preparation.is_empty():return preparation
-		var volley=FrenchPrepared.rifle_volley(e,defence,settings)
-		if not volley.is_empty():return volley
 		battery_order={}
 		if battery_order.is_empty():
 			var rifle_order=FrenchFirePlan.infantry_lane(e,defence)
@@ -118,6 +114,10 @@ func choose(view: Dictionary) -> Dictionary:
 				var gun=e.unit_index(battery_order.unit)
 				relocation={"unit":battery_order.unit,"path":battery_order.path.duplicate(),"turn":e.state.turn,"side":e.state.side,"ap":int(e.state.units[gun].ap)-int(e.weapon(gun).deployment_ap)}
 			return battery_order
+		var preparation=FrenchPrepared.fortify(e,defence)
+		if not preparation.is_empty():return preparation
+		var volley=FrenchPrepared.rifle_volley(e,defence,settings)
+		if not volley.is_empty():return volley
 	operation_goals={}
 	if hard_offensive:
 		for k in range(e.state.units.size()):

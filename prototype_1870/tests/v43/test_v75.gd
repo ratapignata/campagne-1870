@@ -14,6 +14,8 @@ func _initialize():
  var view=observed(e);var stamp=view.duplicate(true);var snapshot=e.state.duplicate(true);var brain=bot();var old=former().choose(view);var action=brain.choose(view)
  var p=Planning.new(view.pack,view.state);var d=Defence.new();d.prepare(p,Links.strict_networks(p,0));var planned=p.state.duplicate(true)
  check(Prepared.assault_danger(p,d,e.unit_cell(e.state.units[0])) and p.state==planned,"HQ approach forecast restores public planning state")
+ var cache_before=p.planning_occupants.duplicate(true);Prepared.headquarters_escape(p,d)
+ check(p.planning_occupants==cache_before and p.state==planned,"HQ path forecasts preserve every friendly transit occupant and all planning fields")
  var enemy=Rules.new(e.pack,e.state.duplicate(true));enemy.normalize();enemy.state.side=1
  check(enemy.move(4,[343,344,314])=="moved" and enemy.assault_status(4,0)=="ok","real enemy road movement legally leaves the full infantry assault budget")
  check(view==stamp and e.state==snapshot,"HQ and projected corridor forecasts change neither observation nor live state")
@@ -21,8 +23,11 @@ func _initialize():
  var cost=0
  for k in range(1,action.path.size()):cost+=e.step_cost(0,action.path[k-1],action.path[k])
  check(dispatch(e,action) and e.state.units[0].ap==16-cost and e.validate(e.state),"HQ uses a legal paid path without altering manpower")
- var final=e.unit_cell(e.state.units[0]);check(not Prepared.assault_danger(p,d,final) and e.distance(final,e.unit_cell(e.state.units[5]))<=3,"HQ reaches shelter outside observed assault zones near real infantry")
- check(action.path.size()<old.path.size(),"same threatened HQ retains a closer second line than V70.4 deep fallback")
+ var final=e.unit_cell(e.state.units[0]);var supported=false
+ for ally in [1,2,3,5]:
+  if e.distance(final,e.unit_cell(e.state.units[ally]))<=3:supported=true
+ check(not Prepared.assault_danger(p,d,final) and supported,"HQ reaches shelter outside observed assault zones near real infantry")
+ check(e.state.units[3].command_ok and e.cell(final).y<=e.cell(e.index(Vector2i(14,9))).y,"HQ shelter keeps its assigned troops commanded and does not retreat toward the enemy front")
  # The flank penetration is detected while supply still works. A short
  # reconnection preserves a volley instead of using all PA on deep retreat.
  e=small(["fr_15","fr_17","fr_7","qg_fr_Raoult","pru_37","pru_38"],[[18,6],[19,5],[15,3],[15,2],[18,3],[20,5]])

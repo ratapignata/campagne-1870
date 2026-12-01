@@ -58,6 +58,31 @@ static func assault_danger(e,d,pos: int) -> bool:
   if d.assault_zones[j].has(pos):return true
  return false
 
+# Discovery can stop a real move early. Minimize the initial exposed prefix
+# while escaping, and never re-enter an assault zone once shelter is reached.
+# A hypothetical move also frees the former HQ hex for enemy approaches.
+static func headquarters_exposure(e,d,n: int,path: Array) -> int:
+ var origin=e.unit_cell(e.state.units[n]);var reached_shelter=false;var exposure=0;var spent=0;var valid=true
+ for k in range(1,path.size()):
+  var pos=int(path[k]);spent+=e.step_cost(n,int(path[k-1]),pos)
+  # Friends may be crossed but cannot be stopping points. Do not overwrite
+  # their private occupancy entries while forecasting the HQ route.
+  var occupant=e.unit_at(pos)
+  if occupant>=0 and occupant!=n:continue
+  var c=e.cell(pos);e.set_planning_cell(n,[c.x,c.y]);var danger=false
+  for j in d.threats:
+   if e.headquarters(j) or e.artillery(j) or float(e.state.units[j].strength)<float(e.state.units[j].initial_strength)*0.35:continue
+   if e.distance(pos,e.unit_cell(e.state.units[j]))>5:continue
+   var key="hq:"+str(n)+":"+str(j)+":"+str(pos)
+   if not d.assault_zones.has(key):d.assault_zones[key]=Sector.assault_zone(e,j)
+   if d.assault_zones[key].has(pos):danger=true;break
+  if danger:
+   if reached_shelter:valid=false;break
+   exposure=spent
+  else:reached_shelter=true
+ e.set_planning_cell(n,[e.cell(origin).x,e.cell(origin).y])
+ return exposure if valid and reached_shelter else -1
+
 # An HQ saves its activation for a legal escape before optional pistol fire.
 # Preserve proximity to real troops, rather than running to the map edge.
 static func headquarters_escape(e,d) -> Dictionary:
@@ -76,13 +101,21 @@ static func headquarters_escape(e,d) -> Dictionary:
     var gap=e.distance(cell,int(d.origin_links[ally].pos));escort=mini(escort,gap)
     if str(e.state.units[ally].get("command_group",""))==str(u.get("command_group","")):group=mini(group,gap)
    if escort>3:continue
+   var escape=Sector.move_order(e,n,cell,reach)
+   var exposure=headquarters_exposure(e,d,n,escape.path)
+   if exposure<0:continue
    var c=e.cell(cell);e.set_planning_cell(n,[c.x,c.y])
    var pressure=FirePlan.incoming_fire(e,n)
    e.set_planning_cell(n,[e.cell(start).x,e.cell(start).y])
-   var score=1000.0-float(reach.costs[cell])*10.0-float(group if group<100 else escort)*25.0-pressure*2.0
+   var score=1000.0-float(exposure)*40.0-float(reach.costs[cell])*10.0-float(group if group<100 else escort)*25.0-pressure*2.0
    score+=(1.0-float(e.pack.terrains[e.pack.map.tiles[cell]].fire_received))*60.0
+   # Retreat behind the line instead of following the nearest friend forward.
+   var rear=int(e.pack.rules.support.rear_rows[int(e.state.side)])
+   var back_gain=absi(e.cell(start).y-rear)-absi(e.cell(cell).y-rear)
+   score+=float(back_gain)*60.0
+   if back_gain<0:score+=float(back_gain)*80.0
    if e.distance(cell,start)>4:score-=80.0
-   if score>value:value=score;best=Sector.move_order(e,n,cell,reach)
+   if score>value:value=score;best=escape
  return best
 
 # Keep formations on a shared second line near connected troops. The
