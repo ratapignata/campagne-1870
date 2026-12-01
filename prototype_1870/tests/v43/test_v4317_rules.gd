@@ -1,5 +1,5 @@
 extends "res://tests/test_ai_compat0833.gd"
-const Frozen=preload("res://war_engine/ai/v4317_ai.gd")
+const Frozen=preload("res://tests/reference_v704/tactical_ai.gd")
 func sample(mode: String="hard",human: int=1):
  var p=data.duplicate(true);p.rules.support.enabled=false;p.rules.fog.enabled=false;p.map.tiles.fill("plain");p.map.elevations.fill(0);p.map.river_edges=[];p.units=[]
  for id in ["fr_9","pru_36"]:
@@ -26,13 +26,13 @@ func _initialize():
  e=sample();e.weapon(0).variance=0.0
  var at_four=e.shot_loss(0,1,RandomNumberGenerator.new());e.state.units[1].cell=[10,13];var at_three=e.shot_loss(0,1,RandomNumberGenerator.new())
  check(at_four>0 and at_four<at_three,"fourth distance band remains weaker than third")
- # Policy equality with the exact V43.16 controller, given the shared new rules.
+ # Policy equality with the exact V70.4 controller, given the shared new rules.
  e=sample("medium");e.state.units[1].cell=[10,12]
  var current=bot();var frozen=Frozen.new();frozen.profiles=profiles
  for step in range(6):
   var view=e.observation(int(e.state.side));view.state.ai_difficulty="medium";var old_view=view.duplicate(true);old_view.state.ai_difficulty="hard";var untouched=view.duplicate(true)
   var a=current.choose(view);var b=frozen.choose(old_view)
-  check(a==b and current.relocation==frozen.relocation,"French Normal exactly retains V43.16 decision "+str(step))
+  check(a==b and current.relocation==frozen.relocation,"French Normal exactly retains V70.4 decision "+str(step))
   check(view==untouched and dispatch(e,a) and e.validate(e.state),"normal action legal and observation unchanged")
   if a.kind=="end":break
  var normal=Rules.new(data);normal.new_game(1,"medium");var hard=Rules.new(data);hard.new_game(1,"hard")

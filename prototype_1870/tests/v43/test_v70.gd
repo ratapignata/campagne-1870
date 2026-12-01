@@ -1,6 +1,6 @@
 extends "res://tests/v43/test_v4317_ai.gd"
 const Batteries70=preload("res://war_engine/ai/french_batteries.gd")
-const Previous=preload("res://tests/reference_v70/tactical_ai.gd")
+const Previous=preload("res://tests/reference_v704/tactical_ai.gd")
 func _initialize():
  data=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/regimental_trial_v43.json"));profiles=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles.json"))
  var e=small(["art_fr_Pellé0","pru_36","qg_fr_Pellé"],[[10,5],[10,8],[9,2]])
@@ -36,7 +36,7 @@ func _initialize():
   for step in range(8):
    view=observed(e);view.state.ai_difficulty="medium";var former=view.duplicate(true);former.state.ai_difficulty="hard"
    a=current.choose(view);var expected=previous.choose(former)
-   check(a==expected and current.relocation==previous.relocation,"Normal reproduces the user-selected V70 Hard decision and relocation")
+   check(a==expected and current.relocation==previous.relocation,"Normal reproduces the user-selected V70.4 Hard decision and relocation")
    check(dispatch(e,a) and e.validate(e.state),"normal reference order executes without changing the combat rules")
    if a.kind=="end":break
  check(data.weapons.chassepot.range==4 and data.weapons.chassepot.reaction_range==3 and data.weapons.french_rifled.ap==12 and data.weapons.krupp.ap==8,"weapon ranges, reactions and gun costs preserved")

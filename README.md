@@ -1,3 +1,19 @@
+# V70.5 — Normal français = dernière IA V70.4
+
+Le Normal français reprend exactement la stratégie française de V70.4, avec ses améliorations du feu et des positions d’artillerie. Les six scripts et les paramètres sont figés pour conserver cette référence.
+
+Le Difficile français reste également V70.4 à ce stade ; aucun nouveau renforcement du Difficile n’est annoncé. Les deux IA prussiennes, les règles, Graphisme 12 et BD 2 sont conservés.
+
+- [APK V70.5](releases/1870_V70_5_Graphisme12_BD2.apk)
+- [Sources complètes](releases/1870_V70_5_Graphisme12_BD2_Sources.zip)
+- [Références des modes](releases/MODES_V70_5.md), [version](releases/VERSION_V70_5.md), [tests exécutés](releases/TESTS_V70_5.md).
+
+Installer par-dessus V70.4 sans désinstaller, puis choisir une nouvelle partie **Prussiens / Normal**. Les sauvegardes conservent leur mode. Cette livraison vérifie l’identité de la stratégie ; elle n’exécute pas de nouvelle comparaison de bataille ni de test sur appareil Android.
+
+Les versions précédentes restent préservées sur leurs branches et dans les livrables ci-dessous.
+
+---
+
 # V70.3 — Normal français = ancienne IA Difficile V70
 
 Le **Normal français reprend la défense Difficile de V70, avant V70.1**. Scripts et paramètres figés sur la version publiée ; le Difficile français reste V70.2. Les deux IA prussiennes, les règles, Graphisme 12 et BD 2 sont conservés.

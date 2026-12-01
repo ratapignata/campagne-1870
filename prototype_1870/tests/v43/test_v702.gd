@@ -81,14 +81,14 @@ func _initialize():
  e=small(["fr_9","fr_7","fr_14","qg_fr_Pellé","pru_36","art_fr_Pellé0"],[[13,8],[11,5],[18,6],[11,3],[13,12],[13,10]])
  view=observed(e);planning=Planning.new(view.pack,view.state);defence=Defence.new();defence.prepare(planning,Links.strict_networks(planning,0))
  check(Sector.occupy_woerth(planning,defence).is_empty(),"occupied Wœrth never receives an illegal second unit")
- # French Normal now reproduces V70 Hard; Prussian policies retain V70.1.
+ # French Normal now reproduces V70.4 Hard; Prussian policies retain V70.1.
  for side in [0,1]:
   for mode in ["medium","hard"]:
    if side==0 and mode=="hard":continue
    e=small(["fr_9","fr_7","qg_fr_Pellé","pru_36","pru_37","qg_pr_Sandrart"],[[13,9],[11,5],[11,3],[13,11],[14,11],[13,14]])
    e.state.side=side;e.state.ai_difficulty=mode
    for u in e.state.units:u.done=false
-   var current=bot();var previous=load("res://tests/reference_v70/tactical_ai.gd").new() if side==0 else Reference701.new();previous.profiles=profiles
+   var current=bot();var previous=load("res://tests/reference_v704/tactical_ai.gd").new() if side==0 else Reference701.new();previous.profiles=profiles
    for step in range(8):
     var seen=[]
     for n in range(e.state.units.size()):
@@ -96,7 +96,7 @@ func _initialize():
     view=e.observation(side,seen);var stamp=view.duplicate(true);var reference_view=view.duplicate(true)
     if side==0:reference_view.state.ai_difficulty="hard"
     var expected=previous.choose(reference_view);action=current.choose(view)
-    check(action==expected and current.relocation==previous.relocation and view==stamp,"selected V70 French Normal / preserved Prussian policy and relocation state")
+    check(action==expected and current.relocation==previous.relocation and view==stamp,"selected V70.4 French Normal / preserved Prussian policy and relocation state")
     check(dispatch(e,action) and e.validate(e.state),"preserved policy executes a real legal order")
     if action.kind=="end":break
  var world=Rules.new(data);world.new_game(1,"hard");var twin=Rules.new(data);twin.state=world.state.duplicate(true);twin.state.units[twin.unit_index("pru_55")].cell=[29,19];twin.refresh_intel();world.refresh_intel()

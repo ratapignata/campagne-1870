@@ -67,11 +67,11 @@ func _initialize():
  e=small(["art_fr_Pellé0","pru_36","qg_fr_Pellé"],[[10,2],[11,6],[9,1]])
  e.state.units[0].deployed=true;view=e.observation(0,[]);order=bot().choose(view)
  check(order.kind!="fire","no fire order without an authorized target")
- # The new fire estimates never change the frozen Normal or either Prussian
+ # V70.5 deliberately replaces French Normal; preserve either Prussian
  # policy, including their multi-order relocation state.
  for side in [0,1]:
   for mode in ["medium","hard"]:
-   if side==0 and mode=="hard":continue
+   if side==0:continue
    for style in [0,1]:
     e=small(["art_fr_Pellé0","fr_7","pru_36","pru_37","qg_fr_Pellé","qg_pr_Sandrart"],[[10,5],[11,5],[10,8],[12,8],[9,2],[11,12]])
     e.state.side=side;e.state.ai_difficulty=mode;e.state.ai_style=style;e.state.units[0].deployed=true
@@ -82,7 +82,7 @@ func _initialize():
      for n in range(e.state.units.size()):
       if int(e.state.units[n].side)!=side:known.append(n)
      view=e.observation(side,known);before=view.duplicate(true);order=brain.choose(view);old_order=old_brain.choose(view)
-     check(order==old_order and brain.relocation==old_brain.relocation and view==before,"Normal and both Prussian policies preserve V70.3 exact decisions")
+     check(order==old_order and brain.relocation==old_brain.relocation and view==before,"both Prussian policies preserve V70.3 exact decisions")
      check(dispatch(e,order) and e.validate(e.state),"preserved policy pays native costs")
      if order.kind=="end":break
  print("V70.4 EFFECTIVE FRENCH FIRE ",checks-failures,"/",checks);quit(1 if failures else 0)
