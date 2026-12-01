@@ -47,5 +47,11 @@
   "comparison_protocol": "Two complete20-turn synthetic21-unit sectors, styles0/1, same initial states and seed918536 per pair, active fixed Prussian V70.4. Supplement:French-only chronological T8 checkpoint with95 declared units. Not an exact human replay or a complete95-unit battle.",
   "remote_publication_performed": false,
   "Android_device_tested": false,
-  "Android_emulator_tested": false
+  "Android_emulator_tested": false,
+  "status": "experimental",
+  "overall_difficulty_gain_validated": false,
+  "known_limits": [
+    "Synthetic sectors show more active fire, but some objectives fall earlier and total Prussian casualties do not increase.",
+    "No exact human-game replay, complete95-unit20-turn replay, physical Android test or emulator test."
+  ]
 }
