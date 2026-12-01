@@ -1,3 +1,17 @@
+# V75 — défense française Difficile, Graphisme 12 + BD 2
+
+Livraison préparée localement sur la branche `v75-french-defence`, à partir de V70.5. Les versions précédentes sont conservées.
+
+- [APK Android de test V75](releases/1870_V75_Graphisme12_BD2.apk)
+- [Sources complètes V75](releases/1870_V75_Graphisme12_BD2_Sources.zip)
+- [Changements et installation](releases/VERSION_V75.md)
+- [Tests réellement exécutés](releases/TESTS_V75.md)
+- [Comparaison des défenses](releases/COMPARAISON_IA_V75.md)
+
+Pour tester : **Prussiens → Difficile**. Normal français V70.4 figé et IA prussiennes conservés. Même application et certificat ; installer par-dessus sans désinstaller. Aucun essai physique Android revendiqué. Les limites des simulations figurent dans les rapports.
+
+---
+
 # V70.5 — Normal français = dernière IA V70.4
 
 Le Normal français reprend exactement la stratégie française de V70.4, avec ses améliorations du feu et des positions d’artillerie. Les six scripts et les paramètres sont figés pour conserver cette référence.

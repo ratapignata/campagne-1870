@@ -1,0 +1,51 @@
+[
+  {
+    "test": "v43/test_v75",
+    "exit": 0,
+    "passed": true,
+    "seconds": 35.907,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV75 PREPARED FRENCH DEFENCE 96/96\n"
+  },
+  {
+    "test": "v43/test_v75_hq",
+    "exit": 0,
+    "passed": true,
+    "seconds": 8.624,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV75 HQ REAR REGRESSION 6/6\n"
+  },
+  {
+    "test": "v43/test_v705",
+    "exit": 0,
+    "passed": true,
+    "seconds": 15.867,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV70.5 NORMAL V70.4 118/118\n"
+  },
+  {
+    "test": "v43/test_v4316",
+    "exit": 0,
+    "passed": true,
+    "seconds": 31.534,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nPOCKET {\"kind\":\"fire\",\"target\":\"pru_36\",\"unit\":\"fr_10\"} -> {\"kind\":\"move\",\"path\":[198,197],\"unit\":\"fr_10\"} origin risk 3.5\nFRONTAL {\"kind\":\"fire\",\"target\":\"pru_36\",\"unit\":\"fr_10\"}\nGUN {\"kind\":\"fire\",\"target\":\"pru_36\",\"unit\":\"art_fr_Pellé0\"} -> {\"kind\":\"limber\",\"path\":[198,197,226,225],\"unit\":\"art_fr_Pellé0\"}\nHQ {\"kind\":\"move\",\"path\":[198,167],\"unit\":\"qg_fr_Pellé\"}\nREAR GUARD {\"kind\":\"move\",\"path\":[162,132,102],\"unit\":\"fr_8\"}\nV43.16 DEFENCE 56/56\n"
+  },
+  {
+    "test": "v43/test_v4317_rules",
+    "exit": 0,
+    "passed": true,
+    "seconds": 6.703,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV43.17 RULES 126/126\n"
+  },
+  {
+    "test": "intro_bd/test_resume_direct",
+    "exit": 0,
+    "passed": true,
+    "seconds": 4.295,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nDIRECT RESUME 9/9\n"
+  },
+  {
+    "test": "graphics/test_contract",
+    "exit": 0,
+    "passed": true,
+    "seconds": 2.796,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nGRAPHICS CONTRACT 2433/2433\n"
+  }
+]
