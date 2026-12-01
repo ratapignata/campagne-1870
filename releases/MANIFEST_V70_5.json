@@ -1,0 +1,49 @@
+{
+  "version": "0.8.70.5",
+  "branch": "v70-5-normal-v704",
+  "source_commit": "453c564edf61c2c9e6d1d2fcd675f7c0e837e9a4",
+  "baseline_commit": "8b2d8a95112aec41cd42c29ef87f1ddd7da081ad",
+  "scope": "French Normal = frozen V70.4 Hard. French Hard and both Prussian policies unchanged; native rules, garrison of Woerth, Graphisme12 and BD2 preserved.",
+  "apk": {
+    "file": "1870_V70_5_Graphisme12_BD2.apk",
+    "bytes": 97634042,
+    "sha256": "2381b5718e147a4853f908413b8efe80a82edd6089c749061137333ddb57d03f",
+    "package": "org.woerth1870.prototype.graphics2dexp",
+    "version": "0.8.70.5",
+    "code": 20,
+    "same_certificate_as_graphisme12": true,
+    "android_device_tested": false,
+    "emulator_tested": false,
+    "apk_zip_valid": true,
+    "zipalign_valid": true
+  },
+  "sources": {
+    "file": "1870_V70_5_Graphisme12_BD2_Sources.zip",
+    "bytes": 56520796,
+    "sha256": "e09718afc7e6f1c7006f04c1830a85ae20887271d3d58fc6bd35afe1f84fe76c",
+    "every_member_matches_committed_sources": true,
+    "runtime_matches_cold_tested_archive": true,
+    "runtime_files_compared": 339
+  },
+  "tests": {
+    "godot": "4.5.1.stable.official.f62fdbde1",
+    "headless_suites": 40,
+    "headless_checks": 7040,
+    "new_reference_checks": 130,
+    "menu_BD_headless_checks": 5,
+    "private_save_checks": 1048,
+    "technical_checks": 8093,
+    "cold_repeated_checks": 2877,
+    "new_battle_simulations": false,
+    "Android_device_tested": false,
+    "Android_emulator_tested": false,
+    "remote_publication_performed": false
+  },
+  "Normal_reference_commit": "8b2d8a9",
+  "Hard_France": "V70.4 unchanged, currently same strategy as Normal",
+  "Prussian_both_modes": "V70.4 unchanged",
+  "scenario_sha256": "c1b927a7c29e8a63b403df53ea6ecd00c06a0794b7fcaa8c7bd8cd8191a3faa1",
+  "status": "Normal reference verified; no further strengthening of French Hard; inherited V70.4 battle evaluation limits.",
+  "remote_publication_performed": false,
+  "certificate_sha256": "57c00efad8c9b822d4a1d63238a4137b9afc97b6e9248076f4f54bb292ae846c"
+}
