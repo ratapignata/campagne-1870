@@ -33,7 +33,7 @@ func _initialize():
  check(changed.choose(view)==former().choose(ref_view) and changed.french_normal_brain.profiles==profiles,"future Hard settings cannot alter frozen V70.4 Normal")
  for side in [0,1]:
   for mode in ["medium","hard"]:
-   if side==0 and mode=="medium":continue
+   if side==0:continue # V75 deliberately strengthens French Hard; Normal parity is verified above.
    e=small(["art_fr_Pellé0","fr_7","pru_36","pru_37","qg_fr_Pellé","qg_pr_Sandrart"],[[10,5],[11,5],[10,8],[12,8],[9,2],[11,12]])
    e.state.side=side;e.state.ai_difficulty=mode;e.state.units[0].deployed=true
    for u in e.state.units:u.done=false
@@ -43,7 +43,7 @@ func _initialize():
     for n in range(e.state.units.size()):
      if int(e.state.units[n].side)!=side:known.append(n)
     view=e.observation(side,known);var before=view.duplicate(true);var a=current.choose(view);var b=reference.choose(view)
-    check(a==b and current.relocation==reference.relocation and view==before,"French Hard and both Prussian policies retain V70.4 decisions")
+    check(a==b and current.relocation==reference.relocation and view==before,"both Prussian policies retain V70.4 decisions")
     check(dispatch(e,a) and e.validate(e.state),"preserved policy uses native actions")
     if a.kind=="end":break
  e=Rules.new(data);e.new_game(1,"medium");var store=Store.new("user://v705.json","v705");var loaded=Rules.new(data)

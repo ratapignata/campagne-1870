@@ -1,6 +1,7 @@
 extends RefCounted
 const Sector=preload("res://war_engine/ai/french_sector_plan.gd")
 const Batteries=preload("res://war_engine/ai/french_batteries.gd")
+const Prepared=preload("res://war_engine/ai/french_prepared_defence.gd")
 const Support=preload("res://war_engine/core/support.gd")
 # Tactical priorities only. Receives the same sanitized planning engine as the AI.
 # No live state, unseen enemy, combat modifier or persistent save field.
@@ -20,8 +21,10 @@ var exits: Dictionary={}
 var risks: Dictionary={}
 var threats: Array=[]
 var origin_links: Dictionary={}
+var projected_escape: Dictionary={}
+var corridor_alerts: Dictionary={}
 func prepare(e,links: Dictionary={}):
- assignments={};reserves={};priorities={};nearest={};goals=e.objective_definitions();garrisons={}
+ assignments={};reserves={};priorities={};nearest={};goals=e.objective_definitions();garrisons={};projected_escape={};corridor_alerts={}
  assault_zones={};networks=links;blockers={};exits={};risks={};threats=[];origin_links={};rear_targets={};guards={};battery_screens={}
  if not networks.is_empty():
   blockers=Support.link_blockers(e,int(e.state.side))
@@ -82,6 +85,7 @@ func prepare(e,links: Dictionary={}):
    var pos=e.objective_cell(goal);var score=float(priorities[pos])/(3.0+e.distance(e.unit_cell(u),pos))
    if score>best:best=score;chosen=pos
   if chosen>=0:assignments[n]=chosen
+ Prepared.prepare(e,self)
  protect_rear(e)
  intercept_penetrations(e)
  Batteries.protect(e,self)
@@ -126,6 +130,7 @@ func encirclement_risk(e,n: int,pos: int) -> float:
    links.command_ok=links.command_ok and origin_links[n].command_ok
    links.encircled=links.encircled or origin_links[n].encircled
  var risk=0.0
+ if corridor_alerts.has(n) and Prepared.projected_exits(e,self,n,pos)<=1:risk+=3.0
  if not links.supply_ok:risk+=1.5
  if not links.command_ok and not links.supply_ok:risk+=2.0
  if links.encircled:risk+=3.0
@@ -151,6 +156,8 @@ func holding_power(e,n: int,attacker: int,pos: int) -> float:
 func needs_withdrawal(e,n: int,pos: int) -> bool:
  var threshold=2.5;var objective=e.objective_at(pos)
  var u=e.state.units[n]
+ if e.headquarters(n) and Prepared.assault_danger(e,self,pos):return true
+ if corridor_alerts.has(n) and Prepared.projected_exits(e,self,n,pos)<=1:return true
  if e.artillery(n) and battery_exposed(e,n,pos):return true
  var at_origin=not origin_links.has(n) or int(origin_links[n].pos)==pos
  if at_origin and not objective.is_empty() and e.objective_owner(objective)==int(e.state.side) and u.get("command_ok",true) and u.get("supply_ok",true) and not u.get("encircled",false):

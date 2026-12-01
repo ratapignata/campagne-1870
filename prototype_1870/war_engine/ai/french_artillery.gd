@@ -35,7 +35,11 @@ static func choose(e,defence,urgent_fire: bool=false) -> Dictionary:
      if urgent_fire:
       critical=int(e.state.turn)>=int(e.pack.rules.turns)-2 or defence.rear_targets.has(j)
       for objective in defence.goals:
-       if e.distance(e.unit_cell(target),e.objective_cell(objective))<=1:critical=true
+       if e.distance(e.unit_cell(target),e.objective_cell(objective))<=3:critical=true
+      # A productive defensive shot also protects a nearby real infantry line.
+      if FirePlan.expected_loss(e,n,j)>=25.0:
+       for ally in defence.origin_links:
+        if not e.headquarters(ally) and not e.artillery(ally) and e.distance(e.unit_cell(target),int(defence.origin_links[ally].pos))<=3:critical=true
      # Recovery ends the entire activation. During an immediate objective
      # crisis, retain the legal shot and its real depleted-ammunition penalty.
      if not critical:best.kind="rest"

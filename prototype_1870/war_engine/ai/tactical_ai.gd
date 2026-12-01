@@ -1,6 +1,7 @@
 extends RefCounted
 # Decisions consume a sanitized observation only. No access to the live engine.
 const Rules=preload("res://war_engine/ai/planning_engine.gd")
+const FrenchPrepared=preload("res://war_engine/ai/french_prepared_defence.gd")
 const FrenchSectorPlan=preload("res://war_engine/ai/french_sector_plan.gd")
 const FrenchFirePlan=preload("res://war_engine/ai/french_fire_plan.gd")
 const FrenchBatteries=preload("res://war_engine/ai/french_batteries.gd")
@@ -72,6 +73,11 @@ func choose(view: Dictionary) -> Dictionary:
 			var pos=e.unit_cell(e.state.units[j])
 			enemy_screen[pos]=6 if e.state.units[j].get("entrenched",false) else 3
 	if hard_defensive:
+		var protection=FrenchPrepared.headquarters_escape(e,defence)
+		if protection.is_empty():protection=FrenchPrepared.corridor_escape(e,defence)
+		if not protection.is_empty():
+			relocation={}
+			return protection
 		var rescue=FrenchSectorPlan.rescue(e,defence)
 		if not rescue.is_empty():
 			relocation={}
@@ -91,7 +97,14 @@ func choose(view: Dictionary) -> Dictionary:
 		if not escort.is_empty():return escort
 		var occupation=FrenchSectorPlan.occupy_woerth(e,defence)
 		if not occupation.is_empty():return occupation
+		# Free an existing cannon lane before its infantry screen spends AP.
 		battery_order=FrenchFirePlan.clear_lane(e,defence)
+		if not battery_order.is_empty():return battery_order
+		var preparation=FrenchPrepared.fortify(e,defence)
+		if not preparation.is_empty():return preparation
+		var volley=FrenchPrepared.rifle_volley(e,defence,settings)
+		if not volley.is_empty():return volley
+		battery_order={}
 		if battery_order.is_empty():
 			var rifle_order=FrenchFirePlan.infantry_lane(e,defence)
 			if not rifle_order.is_empty():
