@@ -2,8 +2,8 @@
 
 Graphisme 12 et introduction BD 2 conservés.
 
-- [Télécharger l’APK V75](https://github.com/ratapignata/campagne-1870/releases/download/v0.8.75/1870_V75_Graphisme12_BD2.apk)
-- [Télécharger les sources complètes ZIP](https://github.com/ratapignata/campagne-1870/releases/download/v0.8.75/1870_V75_Graphisme12_BD2_Sources.zip)
+- [Télécharger l’APK V75](https://github.com/ratapignata/campagne-1870/raw/refs/heads/v75-downloads/releases/1870_V75_Graphisme12_BD2.apk)
+- [Télécharger les sources complètes ZIP](https://github.com/ratapignata/campagne-1870/raw/refs/heads/v75-downloads/releases/1870_V75_Graphisme12_BD2_Sources.zip)
 - [Page de téléchargement et rapports](https://github.com/ratapignata/campagne-1870/releases/tag/v0.8.75)
 - [Tests exécutés](releases/TESTS_V75.md)
 - [Comparaison avec le Normal](releases/COMPARAISON_IA_V75.md)
