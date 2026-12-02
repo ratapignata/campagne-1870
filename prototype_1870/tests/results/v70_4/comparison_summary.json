@@ -1,0 +1,580 @@
+{
+  "protocol": "Paired identical start, native rules, fixed V70.3 Prussian Hard opponent, authorized observations only; no human replay. Sector positions/arrivals declared in simulate_v704.gd. Full_t2 and Full_t8 are original 95-unit checkpoints from a prior chronological simulation, one whole turn each only.",
+  "simulation_checks": 6856,
+  "cases": [
+    {
+      "name": "actual95_T2",
+      "label": "Scénario complet : tour 2 seulement",
+      "runs": [
+        {
+          "policy": "v703",
+          "units": 95,
+          "start_turn": 2,
+          "last_turn": 2,
+          "seed": 669381,
+          "style": 0,
+          "starting_hash": "034ce798907c5662a238c30df19867db42038565424622b46ccf7c82a00b381c",
+          "rifle": 2,
+          "gun": 1,
+          "rifle_losses": 108,
+          "gun_losses": 90,
+          "military_losses": [
+            709,
+            265
+          ],
+          "prisoners": [
+            0,
+            0
+          ],
+          "French_phase_military_losses": [
+            132,
+            198
+          ],
+          "French_remaining": 36241,
+          "objectives": {
+            "elsasshausen": 0,
+            "froeschwiller": 0,
+            "niederwald": 0
+          },
+          "history": [],
+          "finished": false,
+          "result": {
+            "level": "pending",
+            "margin": 61.7444832168236,
+            "parts": [
+              [
+                60.0,
+                2.0,
+                0.0557894736842105
+              ],
+              [
+                0.0,
+                0.0,
+                0.311306256860593
+              ]
+            ],
+            "reason": "weighted",
+            "totals": [
+              62.0557894736842,
+              0.311306256860593
+            ],
+            "winner": -1
+          },
+          "checks": 135,
+          "elapsed_ms_shared_server": 244253
+        },
+        {
+          "policy": "v704",
+          "units": 95,
+          "start_turn": 2,
+          "last_turn": 2,
+          "seed": 669381,
+          "style": 0,
+          "starting_hash": "034ce798907c5662a238c30df19867db42038565424622b46ccf7c82a00b381c",
+          "rifle": 2,
+          "gun": 1,
+          "rifle_losses": 108,
+          "gun_losses": 72,
+          "military_losses": [
+            711,
+            247
+          ],
+          "prisoners": [
+            0,
+            0
+          ],
+          "French_phase_military_losses": [
+            132,
+            180
+          ],
+          "French_remaining": 36239,
+          "objectives": {
+            "elsasshausen": 0,
+            "froeschwiller": 0,
+            "niederwald": 0
+          },
+          "history": [],
+          "finished": false,
+          "result": {
+            "level": "pending",
+            "margin": 61.7398155872667,
+            "parts": [
+              [
+                60.0,
+                2.0,
+                0.052
+              ],
+              [
+                0.0,
+                0.0,
+                0.31218441273326
+              ]
+            ],
+            "reason": "weighted",
+            "totals": [
+              62.052,
+              0.31218441273326
+            ],
+            "winner": -1
+          },
+          "checks": 135,
+          "elapsed_ms_shared_server": 80486
+        }
+      ]
+    },
+    {
+      "name": "actual95_T8",
+      "label": "Scénario complet : tour 8 seulement",
+      "runs": [
+        {
+          "policy": "v703",
+          "units": 95,
+          "start_turn": 8,
+          "last_turn": 8,
+          "seed": 669381,
+          "style": 0,
+          "starting_hash": "97b1e5c83986858860e28d70f477950c3e7e318f442bda60a74f92518ac464b8",
+          "rifle": 15,
+          "gun": 4,
+          "rifle_losses": 740,
+          "gun_losses": 114,
+          "military_losses": [
+            8490,
+            6977
+          ],
+          "prisoners": [
+            0,
+            0
+          ],
+          "French_phase_military_losses": [
+            6478,
+            6136
+          ],
+          "French_remaining": 37060,
+          "objectives": {
+            "elsasshausen": 1,
+            "froeschwiller": 0,
+            "niederwald": 0
+          },
+          "history": [
+            {
+              "kind": "capture",
+              "objective": "elsasshausen",
+              "side": 1,
+              "turn": 5
+            }
+          ],
+          "finished": false,
+          "result": {
+            "level": "pending",
+            "margin": 23.0744037591234,
+            "parts": [
+              [
+                40.0,
+                6.66666666666667,
+                1.46884210526316
+              ],
+              [
+                20.0,
+                1.33333333333333,
+                3.72777167947311
+              ]
+            ],
+            "reason": "weighted",
+            "totals": [
+              48.1355087719298,
+              25.0611050128064
+            ],
+            "winner": -1
+          },
+          "checks": 303,
+          "elapsed_ms_shared_server": 684101
+        },
+        {
+          "policy": "v704",
+          "units": 95,
+          "start_turn": 8,
+          "last_turn": 8,
+          "seed": 669381,
+          "style": 0,
+          "starting_hash": "97b1e5c83986858860e28d70f477950c3e7e318f442bda60a74f92518ac464b8",
+          "rifle": 15,
+          "gun": 4,
+          "rifle_losses": 838,
+          "gun_losses": 245,
+          "military_losses": [
+            8479,
+            7206
+          ],
+          "prisoners": [
+            0,
+            0
+          ],
+          "French_phase_military_losses": [
+            6494,
+            6365
+          ],
+          "French_remaining": 37071,
+          "objectives": {
+            "elsasshausen": 1,
+            "froeschwiller": 0,
+            "niederwald": 0
+          },
+          "history": [
+            {
+              "kind": "capture",
+              "objective": "elsasshausen",
+              "side": 1,
+              "turn": 5
+            }
+          ],
+          "finished": false,
+          "result": {
+            "level": "pending",
+            "margin": 23.1274441427388,
+            "parts": [
+              [
+                40.0,
+                6.66666666666667,
+                1.51705263157895
+              ],
+              [
+                20.0,
+                1.33333333333333,
+                3.72294182217344
+              ]
+            ],
+            "reason": "weighted",
+            "totals": [
+              48.1837192982456,
+              25.0562751555068
+            ],
+            "winner": -1
+          },
+          "checks": 303,
+          "elapsed_ms_shared_server": 745780
+        }
+      ]
+    },
+    {
+      "name": "sector_style1",
+      "label": "Secteur synthétique : 20 tours, style 1",
+      "runs": [
+        {
+          "policy": "v703",
+          "units": 21,
+          "start_turn": 1,
+          "last_turn": 20,
+          "seed": 215238,
+          "style": 1,
+          "starting_hash": "9ff7cd3a1e8df4617b2812a86710ff7528eb9218b5d7d94b1a5d6e21d49756b6",
+          "rifle": 162,
+          "gun": 19,
+          "rifle_losses": 3206,
+          "gun_losses": 623,
+          "military_losses": [
+            6064,
+            5027
+          ],
+          "prisoners": [
+            0,
+            0
+          ],
+          "French_phase_military_losses": [
+            5937,
+            5017
+          ],
+          "French_remaining": 5736,
+          "objectives": {
+            "elsasshausen": 1,
+            "froeschwiller": 1,
+            "niederwald": 1
+          },
+          "history": [
+            {
+              "kind": "capture",
+              "objective": "elsasshausen",
+              "side": 1,
+              "turn": 6
+            },
+            {
+              "kind": "capture",
+              "objective": "froeschwiller",
+              "side": 1,
+              "turn": 11
+            },
+            {
+              "kind": "capture",
+              "objective": "niederwald",
+              "side": 1,
+              "turn": 15
+            }
+          ],
+          "finished": true,
+          "result": {
+            "level": "major_win",
+            "loss_advantage": 0.246504688063469,
+            "margin": 66.9300937612694,
+            "parts": [
+              [
+                0.0,
+                9.0,
+                5.34787234042553
+              ],
+              [
+                60.0,
+                11.0,
+                10.2779661016949
+              ]
+            ],
+            "reason": "major",
+            "totals": [
+              14.3478723404255,
+              81.2779661016949
+            ],
+            "winner": 1
+          },
+          "checks": 1518,
+          "elapsed_ms_shared_server": 619998
+        },
+        {
+          "policy": "v704",
+          "units": 21,
+          "start_turn": 1,
+          "last_turn": 20,
+          "seed": 215238,
+          "style": 1,
+          "starting_hash": "9ff7cd3a1e8df4617b2812a86710ff7528eb9218b5d7d94b1a5d6e21d49756b6",
+          "rifle": 136,
+          "gun": 24,
+          "rifle_losses": 3035,
+          "gun_losses": 747,
+          "military_losses": [
+            7173,
+            5185
+          ],
+          "prisoners": [
+            0,
+            0
+          ],
+          "French_phase_military_losses": [
+            7052,
+            5165
+          ],
+          "French_remaining": 4627,
+          "objectives": {
+            "elsasshausen": 1,
+            "froeschwiller": 1,
+            "niederwald": 1
+          },
+          "history": [
+            {
+              "kind": "capture",
+              "objective": "elsasshausen",
+              "side": 1,
+              "turn": 6
+            },
+            {
+              "kind": "capture",
+              "objective": "froeschwiller",
+              "side": 1,
+              "turn": 11
+            },
+            {
+              "kind": "capture",
+              "objective": "niederwald",
+              "side": 1,
+              "turn": 17
+            }
+          ],
+          "finished": true,
+          "result": {
+            "level": "major_win",
+            "loss_advantage": 0.332083483591778,
+            "margin": 67.9750030051689,
+            "parts": [
+              [
+                0.0,
+                9.33333333333333,
+                5.51595744680851
+              ],
+              [
+                60.0,
+                10.6666666666667,
+                12.1576271186441
+              ]
+            ],
+            "reason": "major",
+            "totals": [
+              14.8492907801418,
+              82.8242937853107
+            ],
+            "winner": 1
+          },
+          "checks": 1454,
+          "elapsed_ms_shared_server": 607711
+        }
+      ]
+    },
+    {
+      "name": "sector",
+      "label": "Secteur synthétique : 20 tours, style 0",
+      "runs": [
+        {
+          "policy": "v703",
+          "units": 21,
+          "start_turn": 1,
+          "last_turn": 20,
+          "seed": 942889,
+          "style": 0,
+          "starting_hash": "1ea62e1b280642b48649b5fd5560ebb89ffecdc9c33bb9965f078a7d3901b83f",
+          "rifle": 137,
+          "gun": 19,
+          "rifle_losses": 3647,
+          "gun_losses": 658,
+          "military_losses": [
+            6622,
+            6237
+          ],
+          "prisoners": [
+            0,
+            0
+          ],
+          "French_phase_military_losses": [
+            6403,
+            6112
+          ],
+          "French_remaining": 5178,
+          "objectives": {
+            "elsasshausen": 1,
+            "froeschwiller": 1,
+            "niederwald": 1
+          },
+          "history": [
+            {
+              "kind": "capture",
+              "objective": "elsasshausen",
+              "side": 1,
+              "turn": 6
+            },
+            {
+              "kind": "capture",
+              "objective": "froeschwiller",
+              "side": 1,
+              "turn": 12
+            },
+            {
+              "kind": "capture",
+              "objective": "niederwald",
+              "side": 1,
+              "turn": 15
+            }
+          ],
+          "finished": true,
+          "result": {
+            "level": "major_win",
+            "loss_advantage": 0.22943112152903,
+            "margin": 65.5886224305806,
+            "parts": [
+              [
+                0.0,
+                9.5,
+                6.63510638297872
+              ],
+              [
+                60.0,
+                10.5,
+                11.2237288135593
+              ]
+            ],
+            "reason": "major",
+            "totals": [
+              16.1351063829787,
+              81.7237288135593
+            ],
+            "winner": 1
+          },
+          "checks": 1491,
+          "elapsed_ms_shared_server": 760778
+        },
+        {
+          "policy": "v704",
+          "units": 21,
+          "start_turn": 1,
+          "last_turn": 20,
+          "seed": 942889,
+          "style": 0,
+          "starting_hash": "1ea62e1b280642b48649b5fd5560ebb89ffecdc9c33bb9965f078a7d3901b83f",
+          "rifle": 137,
+          "gun": 24,
+          "rifle_losses": 3051,
+          "gun_losses": 736,
+          "military_losses": [
+            6589,
+            5292
+          ],
+          "prisoners": [
+            0,
+            0
+          ],
+          "French_phase_military_losses": [
+            6492,
+            5270
+          ],
+          "French_remaining": 5211,
+          "objectives": {
+            "elsasshausen": 1,
+            "froeschwiller": 1,
+            "niederwald": 1
+          },
+          "history": [
+            {
+              "kind": "capture",
+              "objective": "elsasshausen",
+              "side": 1,
+              "turn": 6
+            },
+            {
+              "kind": "capture",
+              "objective": "froeschwiller",
+              "side": 1,
+              "turn": 12
+            },
+            {
+              "kind": "capture",
+              "objective": "niederwald",
+              "side": 1,
+              "turn": 14
+            }
+          ],
+          "finished": true,
+          "result": {
+            "level": "major_win",
+            "loss_advantage": 0.276900468806347,
+            "margin": 66.8713427094603,
+            "parts": [
+              [
+                0.0,
+                9.33333333333333,
+                5.62978723404255
+              ],
+              [
+                60.0,
+                10.6666666666667,
+                11.1677966101695
+              ]
+            ],
+            "reason": "major",
+            "totals": [
+              14.9631205673759,
+              81.8344632768362
+            ],
+            "winner": 1
+          },
+          "checks": 1517,
+          "elapsed_ms_shared_server": 578648
+        }
+      ]
+    }
+  ]
+}
