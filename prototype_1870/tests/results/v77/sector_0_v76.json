@@ -1,0 +1,10485 @@
+{
+	"actions": [
+		{
+			"action": {
+				"kind": "deploy",
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 1221,
+			"side": 0,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 45,
+			"side": 0,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					254,
+					284,
+					314,
+					344,
+					313
+				],
+				"unit": "fr_10"
+			},
+			"ms": 91,
+			"side": 0,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					284,
+					314,
+					344,
+					313
+				],
+				"unit": "fr_10"
+			},
+			"ms": 136,
+			"side": 0,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					314,
+					344,
+					313
+				],
+				"unit": "fr_10"
+			},
+			"ms": 85,
+			"side": 0,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					344,
+					313
+				],
+				"unit": "fr_10"
+			},
+			"ms": 86,
+			"side": 0,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					196,
+					195,
+					224,
+					223,
+					253,
+					284
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 254,
+			"side": 0,
+			"turn": 1
+		},
+		{
+			"action": {
+				"formation": "skirmish",
+				"kind": "formation",
+				"unit": "fr_9"
+			},
+			"ms": 1627,
+			"side": 0,
+			"turn": 1
+		},
+		{
+			"action": {
+				"formation": "line",
+				"kind": "formation",
+				"unit": "fr_10"
+			},
+			"ms": 1538,
+			"side": 0,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "fr_7"
+			},
+			"ms": 1589,
+			"side": 0,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "fr_14"
+			},
+			"ms": 1671,
+			"side": 0,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					227,
+					256,
+					255,
+					285
+				],
+				"unit": "fr_15"
+			},
+			"ms": 1645,
+			"side": 0,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					192,
+					222,
+					223,
+					253,
+					282
+				],
+				"unit": "fr_8"
+			},
+			"ms": 1550,
+			"side": 0,
+			"turn": 1
+		},
+		{
+			"action": {
+				"formation": "skirmish",
+				"kind": "formation",
+				"unit": "fr_8"
+			},
+			"ms": 1389,
+			"side": 0,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					101,
+					132,
+					162
+				],
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 1363,
+			"side": 0,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 1162,
+			"side": 0,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					252,
+					251,
+					281
+				],
+				"unit": "fr_9"
+			},
+			"ms": 1218,
+			"side": 0,
+			"turn": 1
+		},
+		{
+			"action": {
+				"formation": "line",
+				"kind": "formation",
+				"unit": "fr_7"
+			},
+			"ms": 1097,
+			"side": 0,
+			"turn": 1
+		},
+		{
+			"action": {
+				"formation": "line",
+				"kind": "formation",
+				"unit": "fr_14"
+			},
+			"ms": 1106,
+			"side": 0,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					135,
+					166
+				],
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 1278,
+			"side": 0,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 981,
+			"side": 0,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 988,
+			"side": 0,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "deploy",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 1955,
+			"side": 1,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_15",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 2033,
+			"side": 1,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					231,
+					201,
+					171,
+					141,
+					111,
+					110,
+					79,
+					108,
+					107,
+					136,
+					135
+				],
+				"unit": "pru_54"
+			},
+			"ms": 1902,
+			"side": 1,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					492,
+					463,
+					464
+				],
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 1930,
+			"side": 1,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					461,
+					431,
+					432,
+					433,
+					464,
+					465,
+					466
+				],
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 1701,
+			"side": 1,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					464,
+					435
+				],
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 1870,
+			"side": 1,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					495,
+					524,
+					523
+				],
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 1720,
+			"side": 1,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 1487,
+			"side": 1,
+			"turn": 1
+		},
+		{
+			"action": {
+				"formation": "line",
+				"kind": "formation",
+				"unit": "pru_36"
+			},
+			"ms": 1424,
+			"side": 1,
+			"turn": 1
+		},
+		{
+			"action": {
+				"formation": "line",
+				"kind": "formation",
+				"unit": "pru_39"
+			},
+			"ms": 1453,
+			"side": 1,
+			"turn": 1
+		},
+		{
+			"action": {
+				"formation": "line",
+				"kind": "formation",
+				"unit": "pru_42"
+			},
+			"ms": 1385,
+			"side": 1,
+			"turn": 1
+		},
+		{
+			"action": {
+				"formation": "line",
+				"kind": "formation",
+				"unit": "pru_40"
+			},
+			"ms": 1381,
+			"side": 1,
+			"turn": 1
+		},
+		{
+			"action": {
+				"formation": "line",
+				"kind": "formation",
+				"unit": "pru_37"
+			},
+			"ms": 1843,
+			"side": 1,
+			"turn": 1
+		},
+		{
+			"action": {
+				"formation": "line",
+				"kind": "formation",
+				"unit": "pru_38"
+			},
+			"ms": 2202,
+			"side": 1,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					79,
+					108,
+					107,
+					136,
+					135
+				],
+				"unit": "pru_54"
+			},
+			"ms": 1486,
+			"side": 1,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					403,
+					373,
+					374
+				],
+				"unit": "pru_37"
+			},
+			"ms": 1084,
+			"side": 1,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					404,
+					374
+				],
+				"unit": "pru_38"
+			},
+			"ms": 833,
+			"side": 1,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_38"
+			},
+			"ms": 888,
+			"side": 1,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					136,
+					135,
+					134
+				],
+				"unit": "pru_54"
+			},
+			"ms": 805,
+			"side": 1,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					402,
+					372
+				],
+				"unit": "pru_36"
+			},
+			"ms": 680,
+			"side": 1,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_36"
+			},
+			"ms": 730,
+			"side": 1,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					434,
+					404,
+					375
+				],
+				"unit": "pru_39"
+			},
+			"ms": 635,
+			"side": 1,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					431,
+					432,
+					402
+				],
+				"unit": "pru_42"
+			},
+			"ms": 597,
+			"side": 1,
+			"turn": 1
+		},
+		{
+			"action": {
+				"formation": "skirmish",
+				"kind": "formation",
+				"unit": "pru_42"
+			},
+			"ms": 682,
+			"side": 1,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					433,
+					403,
+					404
+				],
+				"unit": "pru_40"
+			},
+			"ms": 602,
+			"side": 1,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 569,
+			"side": 1,
+			"turn": 1
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					162,
+					132,
+					101,
+					130,
+					99,
+					128
+				],
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 1312,
+			"side": 0,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					101,
+					130,
+					99,
+					128
+				],
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 627,
+			"side": 0,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					166,
+					137,
+					168
+				],
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 477,
+			"side": 0,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					284,
+					283
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 7028,
+			"side": 0,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "limber",
+				"path": [
+					221,
+					250,
+					249
+				],
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 1773,
+			"side": 0,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					221,
+					250,
+					249
+				],
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 99,
+			"side": 0,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "deploy",
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 188,
+			"side": 0,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "fr_10"
+			},
+			"ms": 190,
+			"side": 0,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_10"
+			},
+			"ms": 196,
+			"side": 0,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_54",
+				"unit": "fr_7"
+			},
+			"ms": 396,
+			"side": 0,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_54",
+				"unit": "fr_7"
+			},
+			"ms": 424,
+			"side": 0,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_8"
+			},
+			"ms": 1225,
+			"side": 0,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_8"
+			},
+			"ms": 1152,
+			"side": 0,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_9"
+			},
+			"ms": 1108,
+			"side": 0,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_9"
+			},
+			"ms": 1167,
+			"side": 0,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_15"
+			},
+			"ms": 914,
+			"side": 0,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_15"
+			},
+			"ms": 856,
+			"side": 0,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					128,
+					158
+				],
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 784,
+			"side": 0,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 576,
+			"side": 0,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "deploy",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 1753,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_15",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 2195,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_15",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 1835,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_15",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 1767,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_37"
+			},
+			"ms": 1791,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_37"
+			},
+			"ms": 1685,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_38"
+			},
+			"ms": 1826,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_38"
+			},
+			"ms": 1654,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_36"
+			},
+			"ms": 1736,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_36"
+			},
+			"ms": 1664,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					435,
+					434
+				],
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 1589,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					523,
+					524
+				],
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 1588,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					375,
+					345
+				],
+				"unit": "pru_39"
+			},
+			"ms": 1522,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_39"
+			},
+			"ms": 2030,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 3238,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 3805,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					402,
+					372,
+					343
+				],
+				"unit": "pru_42"
+			},
+			"ms": 2765,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_42"
+			},
+			"ms": 1474,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					524,
+					494
+				],
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 1520,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"formation": "skirmish",
+				"kind": "formation",
+				"unit": "pru_40"
+			},
+			"ms": 1154,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					134,
+					133,
+					132
+				],
+				"unit": "pru_54"
+			},
+			"ms": 1290,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					132,
+					102,
+					72
+				],
+				"unit": "pru_54"
+			},
+			"ms": 978,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					72,
+					102,
+					132
+				],
+				"unit": "pru_54"
+			},
+			"ms": 968,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					132,
+					102,
+					72
+				],
+				"unit": "pru_54"
+			},
+			"ms": 1530,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					72,
+					102,
+					132
+				],
+				"unit": "pru_54"
+			},
+			"ms": 1336,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					132,
+					103
+				],
+				"unit": "pru_54"
+			},
+			"ms": 1150,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					343,
+					372,
+					402
+				],
+				"unit": "pru_42"
+			},
+			"ms": 726,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					404,
+					375,
+					376
+				],
+				"unit": "pru_40"
+			},
+			"ms": 626,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					376,
+					375
+				],
+				"unit": "pru_40"
+			},
+			"ms": 514,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 405,
+			"side": 1,
+			"turn": 2
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					158,
+					188,
+					218
+				],
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 274,
+			"side": 0,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_39",
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 205,
+			"side": 0,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "deploy",
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 214,
+			"side": 0,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 214,
+			"side": 0,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_54",
+				"unit": "fr_7"
+			},
+			"ms": 209,
+			"side": 0,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_54",
+				"unit": "fr_7"
+			},
+			"ms": 240,
+			"side": 0,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_39",
+				"unit": "fr_10"
+			},
+			"ms": 398,
+			"side": 0,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_39",
+				"unit": "fr_10"
+			},
+			"ms": 225,
+			"side": 0,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_8"
+			},
+			"ms": 1592,
+			"side": 0,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_8"
+			},
+			"ms": 1465,
+			"side": 0,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_9"
+			},
+			"ms": 1515,
+			"side": 0,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_9"
+			},
+			"ms": 1334,
+			"side": 0,
+			"turn": 3
+		},
+		{
+			"action": {
+				"formation": "skirmish",
+				"kind": "formation",
+				"unit": "fr_15"
+			},
+			"ms": 1629,
+			"side": 0,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_15"
+			},
+			"ms": 1290,
+			"side": 0,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					168,
+					167,
+					196,
+					195
+				],
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 1134,
+			"side": 0,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					218,
+					219
+				],
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 720,
+			"side": 0,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 701,
+			"side": 0,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 1513,
+			"side": 1,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 1517,
+			"side": 1,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_15",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 3378,
+			"side": 1,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_15",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 2120,
+			"side": 1,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_37"
+			},
+			"ms": 1441,
+			"side": 1,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_37"
+			},
+			"ms": 1532,
+			"side": 1,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_38"
+			},
+			"ms": 1908,
+			"side": 1,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_39"
+			},
+			"ms": 1426,
+			"side": 1,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_39"
+			},
+			"ms": 1485,
+			"side": 1,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_38"
+			},
+			"ms": 1442,
+			"side": 1,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_36"
+			},
+			"ms": 1350,
+			"side": 1,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_36"
+			},
+			"ms": 1347,
+			"side": 1,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "rally",
+				"unit": "pru_54"
+			},
+			"ms": 1283,
+			"side": 1,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 1030,
+			"side": 1,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					375,
+					374,
+					343
+				],
+				"unit": "pru_40"
+			},
+			"ms": 1035,
+			"side": 1,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_40"
+			},
+			"ms": 1225,
+			"side": 1,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					494,
+					493
+				],
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 831,
+			"side": 1,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					402,
+					372,
+					341
+				],
+				"unit": "pru_42"
+			},
+			"ms": 786,
+			"side": 1,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_42"
+			},
+			"ms": 655,
+			"side": 1,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					493,
+					463
+				],
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 653,
+			"side": 1,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					103,
+					132,
+					101,
+					130
+				],
+				"unit": "pru_54"
+			},
+			"ms": 588,
+			"side": 1,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					434,
+					433
+				],
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 488,
+			"side": 1,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 433,
+			"side": 1,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					101,
+					102
+				],
+				"unit": "pru_54"
+			},
+			"ms": 487,
+			"side": 1,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					433,
+					432
+				],
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 308,
+			"side": 1,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 379,
+			"side": 1,
+			"turn": 3
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					195,
+					225
+				],
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 929,
+			"side": 0,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "limber",
+				"path": [
+					283,
+					253,
+					254
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 1876,
+			"side": 0,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					283,
+					253,
+					254
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 192,
+			"side": 0,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_42",
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 176,
+			"side": 0,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_54",
+				"unit": "fr_7"
+			},
+			"ms": 194,
+			"side": 0,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_54",
+				"unit": "fr_7"
+			},
+			"ms": 175,
+			"side": 0,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_10"
+			},
+			"ms": 206,
+			"side": 0,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_10"
+			},
+			"ms": 282,
+			"side": 0,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_9"
+			},
+			"ms": 1675,
+			"side": 0,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_9"
+			},
+			"ms": 1556,
+			"side": 0,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_15"
+			},
+			"ms": 1317,
+			"side": 0,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_15"
+			},
+			"ms": 1437,
+			"side": 0,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_8"
+			},
+			"ms": 2328,
+			"side": 0,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_8"
+			},
+			"ms": 2262,
+			"side": 0,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					225,
+					195,
+					165,
+					166
+				],
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 1775,
+			"side": 0,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					219,
+					220,
+					191
+				],
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 1577,
+			"side": 0,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					191,
+					220,
+					219
+				],
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 849,
+			"side": 0,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 489,
+			"side": 0,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 3015,
+			"side": 1,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 3231,
+			"side": 1,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "limber",
+				"path": [
+					466,
+					465,
+					464,
+					433,
+					432,
+					402
+				],
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 2350,
+			"side": 1,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					466,
+					465,
+					464,
+					433,
+					432,
+					402
+				],
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 9,
+			"side": 1,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_42"
+			},
+			"ms": 3155,
+			"side": 1,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_42"
+			},
+			"ms": 1970,
+			"side": 1,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_39"
+			},
+			"ms": 2285,
+			"side": 1,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_39"
+			},
+			"ms": 1827,
+			"side": 1,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_40"
+			},
+			"ms": 1827,
+			"side": 1,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_40"
+			},
+			"ms": 1608,
+			"side": 1,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "pru_36"
+			},
+			"ms": 1716,
+			"side": 1,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "rally",
+				"unit": "pru_54"
+			},
+			"ms": 1327,
+			"side": 1,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 1090,
+			"side": 1,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					432,
+					433
+				],
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 985,
+			"side": 1,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 876,
+			"side": 1,
+			"turn": 4
+		},
+		{
+			"action": {
+				"formation": "skirmish",
+				"kind": "formation",
+				"unit": "pru_37"
+			},
+			"ms": 2006,
+			"side": 1,
+			"turn": 4
+		},
+		{
+			"action": {
+				"formation": "skirmish",
+				"kind": "formation",
+				"unit": "pru_38"
+			},
+			"ms": 1915,
+			"side": 1,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "pru_37"
+			},
+			"ms": 966,
+			"side": 1,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "pru_38"
+			},
+			"ms": 1211,
+			"side": 1,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					102,
+					132
+				],
+				"unit": "pru_54"
+			},
+			"ms": 832,
+			"side": 1,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					132,
+					102
+				],
+				"unit": "pru_54"
+			},
+			"ms": 769,
+			"side": 1,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					102,
+					132
+				],
+				"unit": "pru_54"
+			},
+			"ms": 578,
+			"side": 1,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					132,
+					102
+				],
+				"unit": "pru_54"
+			},
+			"ms": 670,
+			"side": 1,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 399,
+			"side": 1,
+			"turn": 4
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					166,
+					136,
+					107,
+					108
+				],
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 767,
+			"side": 0,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_42",
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 233,
+			"side": 0,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "deploy",
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 241,
+			"side": 0,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_54",
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 221,
+			"side": 0,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_54",
+				"unit": "fr_7"
+			},
+			"ms": 209,
+			"side": 0,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_54",
+				"unit": "fr_7"
+			},
+			"ms": 200,
+			"side": 0,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_10"
+			},
+			"ms": 297,
+			"side": 0,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_10"
+			},
+			"ms": 612,
+			"side": 0,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_15"
+			},
+			"ms": 2637,
+			"side": 0,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_9"
+			},
+			"ms": 1478,
+			"side": 0,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_9"
+			},
+			"ms": 1554,
+			"side": 0,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_15"
+			},
+			"ms": 1481,
+			"side": 0,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_42",
+				"unit": "fr_8"
+			},
+			"ms": 2014,
+			"side": 0,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_42",
+				"unit": "fr_8"
+			},
+			"ms": 2622,
+			"side": 0,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					108,
+					107,
+					136,
+					166
+				],
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 1384,
+			"side": 0,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					219,
+					220,
+					191
+				],
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 1987,
+			"side": 0,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					191,
+					220,
+					219
+				],
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 1053,
+			"side": 0,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 646,
+			"side": 0,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 3781,
+			"side": 1,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 3743,
+			"side": 1,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "deploy",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 3665,
+			"side": 1,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 3792,
+			"side": 1,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_42"
+			},
+			"ms": 1775,
+			"side": 1,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_42"
+			},
+			"ms": 1741,
+			"side": 1,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_40"
+			},
+			"ms": 1657,
+			"side": 1,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_39"
+			},
+			"ms": 1542,
+			"side": 1,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_39"
+			},
+			"ms": 2345,
+			"side": 1,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_40"
+			},
+			"ms": 1831,
+			"side": 1,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "rally",
+				"unit": "pru_54"
+			},
+			"ms": 1549,
+			"side": 1,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					372,
+					343,
+					344
+				],
+				"unit": "pru_36"
+			},
+			"ms": 1259,
+			"side": 1,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_36"
+			},
+			"ms": 1180,
+			"side": 1,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					344,
+					343,
+					372
+				],
+				"unit": "pru_36"
+			},
+			"ms": 1060,
+			"side": 1,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					102,
+					132
+				],
+				"unit": "pru_54"
+			},
+			"ms": 930,
+			"side": 1,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					132,
+					101
+				],
+				"unit": "pru_54"
+			},
+			"ms": 1075,
+			"side": 1,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					101,
+					132
+				],
+				"unit": "pru_54"
+			},
+			"ms": 924,
+			"side": 1,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					132,
+					101
+				],
+				"unit": "pru_54"
+			},
+			"ms": 880,
+			"side": 1,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 862,
+			"side": 1,
+			"turn": 5
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					166,
+					137
+				],
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 1218,
+			"side": 0,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					219,
+					248
+				],
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 913,
+			"side": 0,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_54",
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 222,
+			"side": 0,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_42",
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 253,
+			"side": 0,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_54",
+				"unit": "fr_7"
+			},
+			"ms": 277,
+			"side": 0,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_10"
+			},
+			"ms": 265,
+			"side": 0,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_10"
+			},
+			"ms": 299,
+			"side": 0,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_9"
+			},
+			"ms": 1575,
+			"side": 0,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_9"
+			},
+			"ms": 1539,
+			"side": 0,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_15"
+			},
+			"ms": 1508,
+			"side": 0,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_15"
+			},
+			"ms": 1417,
+			"side": 0,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_42",
+				"unit": "fr_8"
+			},
+			"ms": 1499,
+			"side": 0,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_42",
+				"unit": "fr_8"
+			},
+			"ms": 1280,
+			"side": 0,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					137,
+					166
+				],
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 1066,
+			"side": 0,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					248,
+					219,
+					220,
+					191
+				],
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 1174,
+			"side": 0,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 728,
+			"side": 0,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 1551,
+			"side": 1,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 1516,
+			"side": 1,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 1415,
+			"side": 1,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 1673,
+			"side": 1,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_42"
+			},
+			"ms": 1229,
+			"side": 1,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					345,
+					374,
+					343,
+					344,
+					313
+				],
+				"unit": "pru_39"
+			},
+			"ms": 1256,
+			"side": 1,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_9",
+				"unit": "pru_42"
+			},
+			"ms": 1246,
+			"side": 1,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					374,
+					343,
+					344,
+					314
+				],
+				"unit": "pru_38"
+			},
+			"ms": 1529,
+			"side": 1,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_38"
+			},
+			"ms": 1048,
+			"side": 1,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "pru_39"
+			},
+			"ms": 1108,
+			"side": 1,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "pru_40"
+			},
+			"ms": 1020,
+			"side": 1,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					373,
+					343,
+					344,
+					315
+				],
+				"unit": "pru_37"
+			},
+			"ms": 872,
+			"side": 1,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_15",
+				"unit": "pru_37"
+			},
+			"ms": 844,
+			"side": 1,
+			"turn": 6
+		},
+		{
+			"action": {
+				"formation": "skirmish",
+				"kind": "formation",
+				"unit": "pru_36"
+			},
+			"ms": 612,
+			"side": 1,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					372,
+					343,
+					344
+				],
+				"unit": "pru_36"
+			},
+			"ms": 698,
+			"side": 1,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					433,
+					434
+				],
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 1132,
+			"side": 1,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 1074,
+			"side": 1,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "pru_36"
+			},
+			"ms": 1069,
+			"side": 1,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 851,
+			"side": 1,
+			"turn": 6
+		},
+		{
+			"action": {
+				"kind": "limber",
+				"path": [
+					254,
+					224
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 2839,
+			"side": 0,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					254,
+					224
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 435,
+			"side": 0,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_42",
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 495,
+			"side": 0,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "deploy",
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 435,
+			"side": 0,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_9"
+			},
+			"ms": 3269,
+			"side": 0,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_9"
+			},
+			"ms": 2060,
+			"side": 0,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					285,
+					284,
+					253
+				],
+				"unit": "fr_15"
+			},
+			"ms": 1688,
+			"side": 0,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_8"
+			},
+			"ms": 1643,
+			"side": 0,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_8"
+			},
+			"ms": 1431,
+			"side": 0,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_15"
+			},
+			"ms": 1436,
+			"side": 0,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "rally",
+				"unit": "fr_10"
+			},
+			"ms": 1226,
+			"side": 0,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "fr_10"
+			},
+			"ms": 1278,
+			"side": 0,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					166,
+					135
+				],
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 1198,
+			"side": 0,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "fr_7"
+			},
+			"ms": 2367,
+			"side": 0,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					191,
+					161,
+					131
+				],
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 1879,
+			"side": 0,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 1006,
+			"side": 0,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 653,
+			"side": 0,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 845,
+			"side": 0,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 442,
+			"side": 0,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_8",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 1028,
+			"side": 1,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_8",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 570,
+			"side": 1,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_8",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 611,
+			"side": 1,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_8",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 578,
+			"side": 1,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_15",
+				"unit": "pru_38"
+			},
+			"ms": 509,
+			"side": 1,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_8",
+				"unit": "pru_38"
+			},
+			"ms": 480,
+			"side": 1,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_9",
+				"unit": "pru_42"
+			},
+			"ms": 470,
+			"side": 1,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_9",
+				"unit": "pru_42"
+			},
+			"ms": 441,
+			"side": 1,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					343,
+					344,
+					314,
+					284
+				],
+				"unit": "pru_40"
+			},
+			"ms": 415,
+			"side": 1,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_15",
+				"unit": "pru_40"
+			},
+			"ms": 382,
+			"side": 1,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "pru_39"
+			},
+			"ms": 504,
+			"side": 1,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					315,
+					314,
+					284,
+					254
+				],
+				"unit": "pru_37"
+			},
+			"ms": 731,
+			"side": 1,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					434,
+					403
+				],
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 689,
+			"side": 1,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 585,
+			"side": 1,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					344,
+					313,
+					283
+				],
+				"unit": "pru_36"
+			},
+			"ms": 583,
+			"side": 1,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_8",
+				"unit": "pru_36"
+			},
+			"ms": 510,
+			"side": 1,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "pru_37"
+			},
+			"ms": 486,
+			"side": 1,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "pru_39"
+			},
+			"ms": 537,
+			"side": 1,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 347,
+			"side": 1,
+			"turn": 7
+		},
+		{
+			"action": {
+				"kind": "limber",
+				"path": [
+					224,
+					193,
+					192
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 817,
+			"side": 0,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					224,
+					193,
+					192
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 94,
+			"side": 0,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_42",
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 125,
+			"side": 0,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "deploy",
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 95,
+			"side": 0,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					253,
+					223,
+					222
+				],
+				"unit": "fr_15"
+			},
+			"ms": 97,
+			"side": 0,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_10"
+			},
+			"ms": 87,
+			"side": 0,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_10"
+			},
+			"ms": 158,
+			"side": 0,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_37",
+				"unit": "fr_14"
+			},
+			"ms": 157,
+			"side": 0,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_37",
+				"unit": "fr_14"
+			},
+			"ms": 150,
+			"side": 0,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "fr_15"
+			},
+			"ms": 1304,
+			"side": 0,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_42",
+				"unit": "fr_8"
+			},
+			"ms": 1055,
+			"side": 0,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_42",
+				"unit": "fr_8"
+			},
+			"ms": 1020,
+			"side": 0,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_42",
+				"unit": "fr_9"
+			},
+			"ms": 986,
+			"side": 0,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_42",
+				"unit": "fr_9"
+			},
+			"ms": 555,
+			"side": 0,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					135,
+					134,
+					104
+				],
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 497,
+			"side": 0,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "fr_15"
+			},
+			"ms": 375,
+			"side": 0,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 382,
+			"side": 0,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "fr_7"
+			},
+			"ms": 329,
+			"side": 0,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 263,
+			"side": 0,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_8",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 593,
+			"side": 1,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_8",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 596,
+			"side": 1,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_8",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 620,
+			"side": 1,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_8",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 596,
+			"side": 1,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					314,
+					284,
+					253
+				],
+				"unit": "pru_38"
+			},
+			"ms": 618,
+			"side": 1,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "assault",
+				"target": "fr_8",
+				"unit": "pru_38"
+			},
+			"ms": 2,
+			"side": 1,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_9",
+				"unit": "pru_42"
+			},
+			"ms": 491,
+			"side": 1,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_9",
+				"unit": "pru_42"
+			},
+			"ms": 461,
+			"side": 1,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_15",
+				"unit": "pru_37"
+			},
+			"ms": 534,
+			"side": 1,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_15",
+				"unit": "pru_37"
+			},
+			"ms": 413,
+			"side": 1,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					283,
+					253,
+					223
+				],
+				"unit": "pru_36"
+			},
+			"ms": 405,
+			"side": 1,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_15",
+				"unit": "pru_36"
+			},
+			"ms": 411,
+			"side": 1,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					403,
+					373
+				],
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 424,
+			"side": 1,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					284,
+					253,
+					223,
+					193
+				],
+				"unit": "pru_40"
+			},
+			"ms": 503,
+			"side": 1,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_15",
+				"unit": "pru_40"
+			},
+			"ms": 404,
+			"side": 1,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					463,
+					433
+				],
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 292,
+			"side": 1,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 247,
+			"side": 1,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 241,
+			"side": 1,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 233,
+			"side": 1,
+			"turn": 8
+		},
+		{
+			"action": {
+				"kind": "limber",
+				"path": [
+					192,
+					162,
+					132
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 573,
+			"side": 0,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					192,
+					162,
+					132
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 84,
+			"side": 0,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 92,
+			"side": 0,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "deploy",
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 92,
+			"side": 0,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_7"
+			},
+			"ms": 97,
+			"side": 0,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_7"
+			},
+			"ms": 102,
+			"side": 0,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_37",
+				"unit": "fr_14"
+			},
+			"ms": 110,
+			"side": 0,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_37",
+				"unit": "fr_14"
+			},
+			"ms": 108,
+			"side": 0,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					222,
+					192,
+					162
+				],
+				"unit": "fr_15"
+			},
+			"ms": 853,
+			"side": 0,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_10"
+			},
+			"ms": 103,
+			"side": 0,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_15"
+			},
+			"ms": 967,
+			"side": 0,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_10"
+			},
+			"ms": 811,
+			"side": 0,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					281,
+					280
+				],
+				"unit": "fr_9"
+			},
+			"ms": 768,
+			"side": 0,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					250,
+					220
+				],
+				"unit": "fr_8"
+			},
+			"ms": 801,
+			"side": 0,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_8"
+			},
+			"ms": 766,
+			"side": 0,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					104,
+					74
+				],
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 693,
+			"side": 0,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					280,
+					279
+				],
+				"unit": "fr_9"
+			},
+			"ms": 624,
+			"side": 0,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					131,
+					130
+				],
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 671,
+			"side": 0,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "fr_9"
+			},
+			"ms": 464,
+			"side": 0,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 418,
+			"side": 0,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 425,
+			"side": 0,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					192,
+					162,
+					132,
+					101
+				],
+				"unit": "fr_15"
+			},
+			"ms": 343,
+			"side": 0,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 339,
+			"side": 0,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 643,
+			"side": 1,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 612,
+			"side": 1,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					193,
+					222
+				],
+				"unit": "pru_40"
+			},
+			"ms": 605,
+			"side": 1,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "assault",
+				"target": "fr_10",
+				"unit": "pru_40"
+			},
+			"ms": 1,
+			"side": 1,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					341,
+					372,
+					343,
+					344,
+					314,
+					284,
+					253
+				],
+				"unit": "pru_42"
+			},
+			"ms": 630,
+			"side": 1,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					254,
+					223,
+					222
+				],
+				"unit": "pru_37"
+			},
+			"ms": 567,
+			"side": 1,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "pru_37"
+			},
+			"ms": 585,
+			"side": 1,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "limber",
+				"path": [
+					465,
+					464,
+					433,
+					432,
+					402,
+					372,
+					343
+				],
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 574,
+			"side": 1,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					465,
+					464,
+					433,
+					432,
+					402,
+					372,
+					343
+				],
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 6,
+			"side": 1,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					433,
+					432,
+					402,
+					372
+				],
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 445,
+			"side": 1,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					282,
+					251
+				],
+				"unit": "pru_38"
+			},
+			"ms": 384,
+			"side": 1,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "pru_42"
+			},
+			"ms": 381,
+			"side": 1,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_9",
+				"unit": "pru_38"
+			},
+			"ms": 361,
+			"side": 1,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 345,
+			"side": 1,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					223,
+					193
+				],
+				"unit": "pru_36"
+			},
+			"ms": 342,
+			"side": 1,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "pru_36"
+			},
+			"ms": 316,
+			"side": 1,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					193,
+					223
+				],
+				"unit": "pru_36"
+			},
+			"ms": 413,
+			"side": 1,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 281,
+			"side": 1,
+			"turn": 9
+		},
+		{
+			"action": {
+				"kind": "limber",
+				"path": [
+					132,
+					103
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 1097,
+			"side": 0,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					132,
+					103
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 81,
+			"side": 0,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "limber",
+				"path": [
+					249,
+					248
+				],
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 674,
+			"side": 0,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					249,
+					248
+				],
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 92,
+			"side": 0,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "deploy",
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 118,
+			"side": 0,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_7"
+			},
+			"ms": 144,
+			"side": 0,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_7"
+			},
+			"ms": 131,
+			"side": 0,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					248,
+					219
+				],
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 927,
+			"side": 0,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					219,
+					248
+				],
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 183,
+			"side": 0,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					279,
+					249
+				],
+				"unit": "fr_9"
+			},
+			"ms": 843,
+			"side": 0,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "fr_8"
+			},
+			"ms": 798,
+			"side": 0,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_8"
+			},
+			"ms": 89,
+			"side": 0,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "fr_15"
+			},
+			"ms": 688,
+			"side": 0,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "fr_10"
+			},
+			"ms": 723,
+			"side": 0,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					249,
+					248,
+					217
+				],
+				"unit": "fr_9"
+			},
+			"ms": 750,
+			"side": 0,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					74,
+					44
+				],
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 660,
+			"side": 0,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "fr_10"
+			},
+			"ms": 947,
+			"side": 0,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					130,
+					129
+				],
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 828,
+			"side": 0,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 773,
+			"side": 0,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 669,
+			"side": 0,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "fr_9"
+			},
+			"ms": 571,
+			"side": 0,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "fr_14"
+			},
+			"ms": 546,
+			"side": 0,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "fr_15"
+			},
+			"ms": 446,
+			"side": 0,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 446,
+			"side": 0,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "deploy",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 1045,
+			"side": 1,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 1116,
+			"side": 1,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 1113,
+			"side": 1,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					221,
+					191
+				],
+				"unit": "pru_40"
+			},
+			"ms": 1068,
+			"side": 1,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "assault",
+				"target": "fr_8",
+				"unit": "pru_40"
+			},
+			"ms": 3,
+			"side": 1,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "pru_37"
+			},
+			"ms": 1049,
+			"side": 1,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "pru_37"
+			},
+			"ms": 906,
+			"side": 1,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "art_fr_Pellé0",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 939,
+			"side": 1,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					251,
+					221,
+					191
+				],
+				"unit": "pru_38"
+			},
+			"ms": 510,
+			"side": 1,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "pru_38"
+			},
+			"ms": 524,
+			"side": 1,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					373,
+					343,
+					344,
+					313,
+					342
+				],
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 497,
+			"side": 1,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					253,
+					223,
+					222,
+					192
+				],
+				"unit": "pru_42"
+			},
+			"ms": 461,
+			"side": 1,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "pru_42"
+			},
+			"ms": 586,
+			"side": 1,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					372,
+					341
+				],
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 464,
+			"side": 1,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 400,
+			"side": 1,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					223,
+					222,
+					192,
+					162
+				],
+				"unit": "pru_36"
+			},
+			"ms": 437,
+			"side": 1,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "pru_36"
+			},
+			"ms": 357,
+			"side": 1,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 333,
+			"side": 1,
+			"turn": 10
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					248,
+					247
+				],
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 1601,
+			"side": 0,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "limber",
+				"path": [
+					103,
+					134,
+					135
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 763,
+			"side": 0,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					103,
+					134,
+					135
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 104,
+			"side": 0,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "deploy",
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 186,
+			"side": 0,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "deploy",
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 228,
+			"side": 0,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					188,
+					218,
+					248
+				],
+				"unit": "fr_8"
+			},
+			"ms": 151,
+			"side": 0,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_7"
+			},
+			"ms": 147,
+			"side": 0,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_7"
+			},
+			"ms": 145,
+			"side": 0,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_15"
+			},
+			"ms": 147,
+			"side": 0,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_15"
+			},
+			"ms": 139,
+			"side": 0,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_9"
+			},
+			"ms": 849,
+			"side": 0,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_9"
+			},
+			"ms": 849,
+			"side": 0,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_10"
+			},
+			"ms": 689,
+			"side": 0,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_10"
+			},
+			"ms": 686,
+			"side": 0,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 593,
+			"side": 0,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 992,
+			"side": 0,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_8"
+			},
+			"ms": 765,
+			"side": 0,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					44,
+					45
+				],
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 662,
+			"side": 0,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 669,
+			"side": 0,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 448,
+			"side": 0,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 333,
+			"side": 0,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 1217,
+			"side": 1,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 885,
+			"side": 1,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "pru_42"
+			},
+			"ms": 679,
+			"side": 1,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "pru_42"
+			},
+			"ms": 640,
+			"side": 1,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "pru_36"
+			},
+			"ms": 676,
+			"side": 1,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "pru_38"
+			},
+			"ms": 628,
+			"side": 1,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "pru_38"
+			},
+			"ms": 647,
+			"side": 1,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "pru_36"
+			},
+			"ms": 539,
+			"side": 1,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "assault",
+				"target": "fr_10",
+				"unit": "pru_40"
+			},
+			"ms": 500,
+			"side": 1,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "limber",
+				"path": [
+					343,
+					344,
+					314,
+					284,
+					253,
+					223
+				],
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 460,
+			"side": 1,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					343,
+					344,
+					314,
+					284,
+					253,
+					223
+				],
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 6,
+			"side": 1,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					341,
+					311
+				],
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 493,
+			"side": 1,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					222,
+					192,
+					162,
+					132,
+					103
+				],
+				"unit": "pru_37"
+			},
+			"ms": 467,
+			"side": 1,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_15",
+				"unit": "pru_37"
+			},
+			"ms": 490,
+			"side": 1,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					342,
+					312
+				],
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 528,
+			"side": 1,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 375,
+			"side": 1,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					189,
+					220
+				],
+				"unit": "pru_40"
+			},
+			"ms": 376,
+			"side": 1,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 271,
+			"side": 1,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 230,
+			"side": 1,
+			"turn": 11
+		},
+		{
+			"action": {
+				"kind": "limber",
+				"path": [
+					135,
+					136
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 682,
+			"side": 0,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					135,
+					136
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 88,
+			"side": 0,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "qg_pr_Schmidt",
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 140,
+			"side": 0,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "deploy",
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 116,
+			"side": 0,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_7"
+			},
+			"ms": 131,
+			"side": 0,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_7"
+			},
+			"ms": 180,
+			"side": 0,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_15"
+			},
+			"ms": 130,
+			"side": 0,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_15"
+			},
+			"ms": 130,
+			"side": 0,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_10"
+			},
+			"ms": 858,
+			"side": 0,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_10"
+			},
+			"ms": 824,
+			"side": 0,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_9"
+			},
+			"ms": 818,
+			"side": 0,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_9"
+			},
+			"ms": 685,
+			"side": 0,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 663,
+			"side": 0,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 653,
+			"side": 0,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					248,
+					278
+				],
+				"unit": "fr_8"
+			},
+			"ms": 572,
+			"side": 0,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_8"
+			},
+			"ms": 426,
+			"side": 0,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					45,
+					46
+				],
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 438,
+			"side": 0,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 472,
+			"side": 0,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 307,
+			"side": 0,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "deploy",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 643,
+			"side": 1,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "pru_42"
+			},
+			"ms": 645,
+			"side": 1,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "pru_42"
+			},
+			"ms": 691,
+			"side": 1,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "pru_38"
+			},
+			"ms": 779,
+			"side": 1,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "pru_38"
+			},
+			"ms": 567,
+			"side": 1,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "pru_36"
+			},
+			"ms": 555,
+			"side": 1,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "pru_36"
+			},
+			"ms": 575,
+			"side": 1,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_8",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 528,
+			"side": 1,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_15",
+				"unit": "pru_37"
+			},
+			"ms": 496,
+			"side": 1,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_15",
+				"unit": "pru_37"
+			},
+			"ms": 434,
+			"side": 1,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_8",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 468,
+			"side": 1,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_8",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 446,
+			"side": 1,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					311,
+					312,
+					282
+				],
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 462,
+			"side": 1,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "pru_40"
+			},
+			"ms": 384,
+			"side": 1,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 284,
+			"side": 1,
+			"turn": 12
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 131,
+			"side": 0,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_37",
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 128,
+			"side": 0,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					278,
+					248
+				],
+				"unit": "fr_8"
+			},
+			"ms": 136,
+			"side": 0,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_7"
+			},
+			"ms": 140,
+			"side": 0,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_7"
+			},
+			"ms": 155,
+			"side": 0,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_15"
+			},
+			"ms": 137,
+			"side": 0,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_15"
+			},
+			"ms": 153,
+			"side": 0,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_10"
+			},
+			"ms": 801,
+			"side": 0,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_10"
+			},
+			"ms": 769,
+			"side": 0,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_9"
+			},
+			"ms": 814,
+			"side": 0,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_9"
+			},
+			"ms": 654,
+			"side": 0,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 596,
+			"side": 0,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 684,
+			"side": 0,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_8"
+			},
+			"ms": 801,
+			"side": 0,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 704,
+			"side": 0,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "pru_42"
+			},
+			"ms": 1203,
+			"side": 1,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "pru_42"
+			},
+			"ms": 1071,
+			"side": 1,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "assault",
+				"target": "fr_7",
+				"unit": "pru_38"
+			},
+			"ms": 1078,
+			"side": 1,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "pru_40"
+			},
+			"ms": 1165,
+			"side": 1,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "pru_40"
+			},
+			"ms": 1170,
+			"side": 1,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					103,
+					132
+				],
+				"unit": "pru_37"
+			},
+			"ms": 1111,
+			"side": 1,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "assault",
+				"target": "fr_15",
+				"unit": "pru_37"
+			},
+			"ms": 3,
+			"side": 1,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					162,
+					131
+				],
+				"unit": "pru_36"
+			},
+			"ms": 968,
+			"side": 1,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "assault",
+				"target": "fr_7",
+				"unit": "pru_36"
+			},
+			"ms": 7,
+			"side": 1,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_8",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 927,
+			"side": 1,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "art_fr_Pellé0",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 832,
+			"side": 1,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_9",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 879,
+			"side": 1,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_9",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 596,
+			"side": 1,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					312,
+					311
+				],
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 469,
+			"side": 1,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 467,
+			"side": 1,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					282,
+					312
+				],
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 539,
+			"side": 1,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 515,
+			"side": 1,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					101,
+					132
+				],
+				"unit": "pru_37"
+			},
+			"ms": 435,
+			"side": 1,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 430,
+			"side": 1,
+			"turn": 13
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					129,
+					99,
+					69
+				],
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 573,
+			"side": 0,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					99,
+					69
+				],
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 302,
+			"side": 0,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 183,
+			"side": 0,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "limber",
+				"path": [
+					136,
+					135
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 756,
+			"side": 0,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					136,
+					135
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 108,
+			"side": 0,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "deploy",
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 125,
+			"side": 0,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "fr_15"
+			},
+			"ms": 142,
+			"side": 0,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_9"
+			},
+			"ms": 833,
+			"side": 0,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_9"
+			},
+			"ms": 846,
+			"side": 0,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_15"
+			},
+			"ms": 807,
+			"side": 0,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_10"
+			},
+			"ms": 670,
+			"side": 0,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_10"
+			},
+			"ms": 681,
+			"side": 0,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 624,
+			"side": 0,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "rally",
+				"unit": "fr_7"
+			},
+			"ms": 510,
+			"side": 0,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_7"
+			},
+			"ms": 532,
+			"side": 0,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "rally",
+				"unit": "fr_8"
+			},
+			"ms": 431,
+			"side": 0,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "fr_8"
+			},
+			"ms": 458,
+			"side": 0,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					46,
+					45
+				],
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 411,
+			"side": 0,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 376,
+			"side": 0,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 323,
+			"side": 0,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 208,
+			"side": 0,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "art_fr_Pellé0",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 808,
+			"side": 1,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "art_fr_Pellé0",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 688,
+			"side": 1,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_9",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 734,
+			"side": 1,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_9",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 679,
+			"side": 1,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					160,
+					131,
+					132,
+					103,
+					134,
+					135
+				],
+				"unit": "pru_36"
+			},
+			"ms": 727,
+			"side": 1,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					311,
+					312,
+					282
+				],
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 720,
+			"side": 1,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					132,
+					133,
+					164
+				],
+				"unit": "pru_37"
+			},
+			"ms": 657,
+			"side": 1,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					220,
+					191,
+					222,
+					223,
+					254
+				],
+				"unit": "pru_40"
+			},
+			"ms": 601,
+			"side": 1,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					192,
+					163,
+					194,
+					195,
+					226
+				],
+				"unit": "pru_42"
+			},
+			"ms": 574,
+			"side": 1,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					312,
+					283,
+					314
+				],
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 520,
+			"side": 1,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "pru_36"
+			},
+			"ms": 516,
+			"side": 1,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "pru_37"
+			},
+			"ms": 465,
+			"side": 1,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "pru_38"
+			},
+			"ms": 442,
+			"side": 1,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					282,
+					312
+				],
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 386,
+			"side": 1,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 399,
+			"side": 1,
+			"turn": 14
+		},
+		{
+			"action": {
+				"kind": "limber",
+				"path": [
+					135,
+					136,
+					107
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 545,
+			"side": 0,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					135,
+					136,
+					107
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 67,
+			"side": 0,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					136,
+					107
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 346,
+			"side": 0,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "qg_pr_Sandrart",
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 67,
+			"side": 0,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "deploy",
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 66,
+			"side": 0,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					217,
+					248
+				],
+				"unit": "fr_9"
+			},
+			"ms": 71,
+			"side": 0,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_42",
+				"unit": "fr_14"
+			},
+			"ms": 66,
+			"side": 0,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_42",
+				"unit": "fr_14"
+			},
+			"ms": 82,
+			"side": 0,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "qg_pr_Sandrart",
+				"unit": "fr_9"
+			},
+			"ms": 857,
+			"side": 0,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					157,
+					158,
+					159
+				],
+				"unit": "fr_10"
+			},
+			"ms": 936,
+			"side": 0,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_10"
+			},
+			"ms": 1128,
+			"side": 0,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_15"
+			},
+			"ms": 1145,
+			"side": 0,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_15"
+			},
+			"ms": 960,
+			"side": 0,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					45,
+					15
+				],
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 867,
+			"side": 0,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					276,
+					246,
+					217
+				],
+				"unit": "fr_8"
+			},
+			"ms": 859,
+			"side": 0,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_8"
+			},
+			"ms": 711,
+			"side": 0,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					69,
+					98,
+					97
+				],
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 594,
+			"side": 0,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "fr_7"
+			},
+			"ms": 603,
+			"side": 0,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 620,
+			"side": 0,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 334,
+			"side": 0,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 233,
+			"side": 0,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 841,
+			"side": 1,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 1156,
+			"side": 1,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_14",
+				"unit": "pru_42"
+			},
+			"ms": 807,
+			"side": 1,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_14",
+				"unit": "pru_42"
+			},
+			"ms": 669,
+			"side": 1,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_38"
+			},
+			"ms": 719,
+			"side": 1,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "pru_38"
+			},
+			"ms": 657,
+			"side": 1,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_9",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 579,
+			"side": 1,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_9",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 624,
+			"side": 1,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "rally",
+				"unit": "pru_36"
+			},
+			"ms": 613,
+			"side": 1,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 593,
+			"side": 1,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 553,
+			"side": 1,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					103,
+					134,
+					135
+				],
+				"unit": "pru_36"
+			},
+			"ms": 510,
+			"side": 1,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					164,
+					135
+				],
+				"unit": "pru_37"
+			},
+			"ms": 506,
+			"side": 1,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "art_fr_Raoult0",
+				"unit": "pru_37"
+			},
+			"ms": 544,
+			"side": 1,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					254,
+					225,
+					226,
+					197
+				],
+				"unit": "pru_40"
+			},
+			"ms": 499,
+			"side": 1,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					314,
+					315
+				],
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 433,
+			"side": 1,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					134,
+					164
+				],
+				"unit": "pru_36"
+			},
+			"ms": 414,
+			"side": 1,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					312,
+					283
+				],
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 412,
+			"side": 1,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 490,
+			"side": 1,
+			"turn": 15
+		},
+		{
+			"action": {
+				"kind": "limber",
+				"path": [
+					107,
+					108,
+					109
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 356,
+			"side": 0,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					107,
+					108,
+					109
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 63,
+			"side": 0,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "qg_pr_Sandrart",
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 67,
+			"side": 0,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_14"
+			},
+			"ms": 95,
+			"side": 0,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_14"
+			},
+			"ms": 102,
+			"side": 0,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_8"
+			},
+			"ms": 896,
+			"side": 0,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_8"
+			},
+			"ms": 1078,
+			"side": 0,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					109,
+					79
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 853,
+			"side": 0,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_10"
+			},
+			"ms": 866,
+			"side": 0,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_10"
+			},
+			"ms": 802,
+			"side": 0,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_9"
+			},
+			"ms": 714,
+			"side": 0,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_9"
+			},
+			"ms": 674,
+			"side": 0,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_15"
+			},
+			"ms": 677,
+			"side": 0,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_15"
+			},
+			"ms": 695,
+			"side": 0,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					15,
+					16
+				],
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 667,
+			"side": 0,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					98,
+					97
+				],
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 579,
+			"side": 0,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					96,
+					97,
+					128,
+					99
+				],
+				"unit": "fr_7"
+			},
+			"ms": 533,
+			"side": 0,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_7"
+			},
+			"ms": 696,
+			"side": 0,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					97,
+					98
+				],
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 464,
+			"side": 0,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 403,
+			"side": 0,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 327,
+			"side": 0,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 335,
+			"side": 0,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_10",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 939,
+			"side": 1,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_14",
+				"unit": "pru_40"
+			},
+			"ms": 763,
+			"side": 1,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_14",
+				"unit": "pru_40"
+			},
+			"ms": 728,
+			"side": 1,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_9",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 737,
+			"side": 1,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_9",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 766,
+			"side": 1,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_9",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 708,
+			"side": 1,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "pru_38"
+			},
+			"ms": 799,
+			"side": 1,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 678,
+			"side": 1,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					283,
+					314,
+					344,
+					343
+				],
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 648,
+			"side": 1,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 575,
+			"side": 1,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					164,
+					165,
+					166,
+					167
+				],
+				"unit": "pru_36"
+			},
+			"ms": 494,
+			"side": 1,
+			"turn": 16
+		},
+		{
+			"action": {
+				"formation": "line",
+				"kind": "formation",
+				"unit": "pru_37"
+			},
+			"ms": 487,
+			"side": 1,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					135,
+					136,
+					107
+				],
+				"unit": "pru_37"
+			},
+			"ms": 546,
+			"side": 1,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "art_fr_Raoult0",
+				"unit": "pru_37"
+			},
+			"ms": 470,
+			"side": 1,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "pru_42"
+			},
+			"ms": 405,
+			"side": 1,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 375,
+			"side": 1,
+			"turn": 16
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					79,
+					110,
+					140
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 496,
+			"side": 0,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					110,
+					140
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 580,
+			"side": 0,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					248,
+					218
+				],
+				"unit": "fr_9"
+			},
+			"ms": 61,
+			"side": 0,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "art_pr_Schmidt0",
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 62,
+			"side": 0,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					198,
+					169
+				],
+				"unit": "fr_14"
+			},
+			"ms": 1112,
+			"side": 0,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "fr_14"
+			},
+			"ms": 106,
+			"side": 0,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					99,
+					130,
+					131,
+					161
+				],
+				"unit": "fr_7"
+			},
+			"ms": 783,
+			"side": 0,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_7"
+			},
+			"ms": 840,
+			"side": 0,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_9"
+			},
+			"ms": 794,
+			"side": 0,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					140,
+					111,
+					112
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 770,
+			"side": 0,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					217,
+					218,
+					189
+				],
+				"unit": "fr_8"
+			},
+			"ms": 588,
+			"side": 0,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_8"
+			},
+			"ms": 548,
+			"side": 0,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					16,
+					17,
+					18
+				],
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 471,
+			"side": 0,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "fr_15"
+			},
+			"ms": 400,
+			"side": 0,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					131,
+					132
+				],
+				"unit": "fr_7"
+			},
+			"ms": 314,
+			"side": 0,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					218,
+					248
+				],
+				"unit": "fr_9"
+			},
+			"ms": 261,
+			"side": 0,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 239,
+			"side": 0,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 768,
+			"side": 1,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 720,
+			"side": 1,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_8",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 720,
+			"side": 1,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_8",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 804,
+			"side": 1,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					226,
+					197,
+					198
+				],
+				"unit": "pru_42"
+			},
+			"ms": 730,
+			"side": 1,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "pru_38"
+			},
+			"ms": 955,
+			"side": 1,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "pru_38"
+			},
+			"ms": 1022,
+			"side": 1,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					315,
+					285,
+					286
+				],
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 961,
+			"side": 1,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					197,
+					196,
+					165,
+					135
+				],
+				"unit": "pru_40"
+			},
+			"ms": 949,
+			"side": 1,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					107,
+					136,
+					135,
+					134,
+					133
+				],
+				"unit": "pru_37"
+			},
+			"ms": 893,
+			"side": 1,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_7",
+				"unit": "pru_37"
+			},
+			"ms": 711,
+			"side": 1,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					167,
+					166,
+					135,
+					134,
+					103
+				],
+				"unit": "pru_36"
+			},
+			"ms": 690,
+			"side": 1,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					343,
+					344,
+					313,
+					312
+				],
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 779,
+			"side": 1,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 668,
+			"side": 1,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "pru_40"
+			},
+			"ms": 663,
+			"side": 1,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 631,
+			"side": 1,
+			"turn": 17
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "qg_pr_Sandrart",
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 65,
+			"side": 0,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					112,
+					111,
+					110,
+					79,
+					108
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 161,
+			"side": 0,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "deploy",
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 96,
+			"side": 0,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_42",
+				"unit": "fr_14"
+			},
+			"ms": 85,
+			"side": 0,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_42",
+				"unit": "fr_14"
+			},
+			"ms": 82,
+			"side": 0,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					132,
+					101,
+					100
+				],
+				"unit": "fr_7"
+			},
+			"ms": 684,
+			"side": 0,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_15"
+			},
+			"ms": 637,
+			"side": 0,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_15"
+			},
+			"ms": 639,
+			"side": 0,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_7"
+			},
+			"ms": 719,
+			"side": 0,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_8"
+			},
+			"ms": 605,
+			"side": 0,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_8"
+			},
+			"ms": 530,
+			"side": 0,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "qg_pr_Sandrart",
+				"unit": "fr_9"
+			},
+			"ms": 623,
+			"side": 0,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "qg_pr_Sandrart",
+				"unit": "fr_9"
+			},
+			"ms": 539,
+			"side": 0,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					18,
+					17,
+					16
+				],
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 430,
+			"side": 0,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 309,
+			"side": 0,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_8",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 975,
+			"side": 1,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_8",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 955,
+			"side": 1,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_8",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 913,
+			"side": 1,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_8",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 942,
+			"side": 1,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					103,
+					132,
+					101
+				],
+				"unit": "pru_36"
+			},
+			"ms": 901,
+			"side": 1,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					132,
+					101
+				],
+				"unit": "pru_36"
+			},
+			"ms": 926,
+			"side": 1,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "assault",
+				"target": "fr_7",
+				"unit": "pru_36"
+			},
+			"ms": 2,
+			"side": 1,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_8",
+				"unit": "pru_38"
+			},
+			"ms": 889,
+			"side": 1,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_8",
+				"unit": "pru_38"
+			},
+			"ms": 866,
+			"side": 1,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_14",
+				"unit": "pru_42"
+			},
+			"ms": 837,
+			"side": 1,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_14",
+				"unit": "pru_42"
+			},
+			"ms": 1000,
+			"side": 1,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					135,
+					136,
+					107
+				],
+				"unit": "pru_40"
+			},
+			"ms": 813,
+			"side": 1,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					136,
+					107
+				],
+				"unit": "pru_40"
+			},
+			"ms": 847,
+			"side": 1,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "assault",
+				"target": "art_fr_Raoult0",
+				"unit": "pru_40"
+			},
+			"ms": 1,
+			"side": 1,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					133,
+					132,
+					101,
+					130
+				],
+				"unit": "pru_37"
+			},
+			"ms": 866,
+			"side": 1,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "qg_fr_Pellé",
+				"unit": "pru_37"
+			},
+			"ms": 752,
+			"side": 1,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					312,
+					311
+				],
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 754,
+			"side": 1,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					286,
+					256
+				],
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 715,
+			"side": 1,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 704,
+			"side": 1,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 681,
+			"side": 1,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 688,
+			"side": 1,
+			"turn": 18
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					98,
+					68,
+					38
+				],
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 366,
+			"side": 0,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					68,
+					38
+				],
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 113,
+			"side": 0,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "qg_pr_Sandrart",
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 62,
+			"side": 0,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					169,
+					170
+				],
+				"unit": "fr_14"
+			},
+			"ms": 830,
+			"side": 0,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_15"
+			},
+			"ms": 716,
+			"side": 0,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_15"
+			},
+			"ms": 723,
+			"side": 0,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					189,
+					219
+				],
+				"unit": "fr_8"
+			},
+			"ms": 735,
+			"side": 0,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_38",
+				"unit": "fr_8"
+			},
+			"ms": 697,
+			"side": 0,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 765,
+			"side": 0,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "qg_pr_Sandrart",
+				"unit": "fr_9"
+			},
+			"ms": 1032,
+			"side": 0,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "qg_pr_Sandrart",
+				"unit": "fr_9"
+			},
+			"ms": 951,
+			"side": 0,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_7"
+			},
+			"ms": 537,
+			"side": 0,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_36",
+				"unit": "fr_7"
+			},
+			"ms": 513,
+			"side": 0,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "fr_14"
+			},
+			"ms": 498,
+			"side": 0,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "rally",
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 346,
+			"side": 0,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "deploy",
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 67,
+			"side": 0,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 321,
+			"side": 0,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 318,
+			"side": 0,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 321,
+			"side": 0,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					108,
+					107,
+					136,
+					135,
+					134,
+					133,
+					132
+				],
+				"unit": "pru_40"
+			},
+			"ms": 999,
+			"side": 1,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_15",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 927,
+			"side": 1,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_15",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 928,
+			"side": 1,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_8",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 1057,
+			"side": 1,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_8",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 1010,
+			"side": 1,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					136,
+					135,
+					134,
+					133,
+					132
+				],
+				"unit": "pru_40"
+			},
+			"ms": 974,
+			"side": 1,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					100,
+					70
+				],
+				"unit": "pru_36"
+			},
+			"ms": 909,
+			"side": 1,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "assault",
+				"target": "fr_7",
+				"unit": "pru_36"
+			},
+			"ms": 1,
+			"side": 1,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					256,
+					255,
+					284
+				],
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 762,
+			"side": 1,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "pru_37"
+			},
+			"ms": 880,
+			"side": 1,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "pru_38"
+			},
+			"ms": 750,
+			"side": 1,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "rally",
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 674,
+			"side": 1,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "pru_42"
+			},
+			"ms": 716,
+			"side": 1,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "pru_42"
+			},
+			"ms": 667,
+			"side": 1,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					132,
+					131
+				],
+				"unit": "pru_40"
+			},
+			"ms": 721,
+			"side": 1,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 700,
+			"side": 1,
+			"turn": 19
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "qg_pr_Sandrart",
+				"unit": "art_fr_Pellé0"
+			},
+			"ms": 58,
+			"side": 0,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "limber",
+				"path": [
+					20,
+					50,
+					80,
+					110
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 69,
+			"side": 0,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					20,
+					50,
+					80,
+					110
+				],
+				"unit": "art_fr_Raoult0"
+			},
+			"ms": 55,
+			"side": 0,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_15"
+			},
+			"ms": 71,
+			"side": 0,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_40",
+				"unit": "fr_15"
+			},
+			"ms": 57,
+			"side": 0,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_37",
+				"unit": "fr_8"
+			},
+			"ms": 660,
+			"side": 0,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "pru_37",
+				"unit": "fr_8"
+			},
+			"ms": 623,
+			"side": 0,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					38,
+					37,
+					66,
+					65,
+					95,
+					125
+				],
+				"unit": "qg_fr_Pellé"
+			},
+			"ms": 506,
+			"side": 0,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "qg_pr_Sandrart",
+				"unit": "fr_9"
+			},
+			"ms": 392,
+			"side": 0,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "qg_pr_Sandrart",
+				"unit": "fr_9"
+			},
+			"ms": 379,
+			"side": 0,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					16,
+					17
+				],
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 325,
+			"side": 0,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_fr_Raoult"
+			},
+			"ms": 347,
+			"side": 0,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 202,
+			"side": 0,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_15",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 841,
+			"side": 1,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_15",
+				"unit": "art_pr_Schmidt0"
+			},
+			"ms": 851,
+			"side": 1,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_8",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 903,
+			"side": 1,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_8",
+				"unit": "art_pr_Sandrart0"
+			},
+			"ms": 830,
+			"side": 1,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					40,
+					70,
+					100,
+					101
+				],
+				"unit": "pru_36"
+			},
+			"ms": 932,
+			"side": 1,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_pr_Schmidt"
+			},
+			"ms": 907,
+			"side": 1,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "pru_38"
+			},
+			"ms": 846,
+			"side": 1,
+			"turn": 20
+		},
+		{
+			"action": {
+				"formation": "line",
+				"kind": "formation",
+				"unit": "pru_38"
+			},
+			"ms": 824,
+			"side": 1,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					130,
+					101
+				],
+				"unit": "pru_37"
+			},
+			"ms": 947,
+			"side": 1,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_15",
+				"unit": "pru_37"
+			},
+			"ms": 810,
+			"side": 1,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					100,
+					130
+				],
+				"unit": "pru_36"
+			},
+			"ms": 927,
+			"side": 1,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					131,
+					161,
+					190
+				],
+				"unit": "pru_40"
+			},
+			"ms": 910,
+			"side": 1,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "fire",
+				"target": "fr_8",
+				"unit": "pru_40"
+			},
+			"ms": 706,
+			"side": 1,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					101,
+					131
+				],
+				"unit": "pru_37"
+			},
+			"ms": 697,
+			"side": 1,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "rest",
+				"unit": "pru_38"
+			},
+			"ms": 702,
+			"side": 1,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					131,
+					132
+				],
+				"unit": "pru_37"
+			},
+			"ms": 753,
+			"side": 1,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "move",
+				"path": [
+					311,
+					312
+				],
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 758,
+			"side": 1,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "entrench",
+				"unit": "qg_pr_Sandrart"
+			},
+			"ms": 684,
+			"side": 1,
+			"turn": 20
+		},
+		{
+			"action": {
+				"kind": "end"
+			},
+			"ms": 686,
+			"side": 1,
+			"turn": 20
+		}
+	],
+	"checks": 1583,
+	"complete": true,
+	"elapsed_ms": 787211,
+	"failures": 0,
+	"finished": true,
+	"history": [
+		{
+			"kind": "capture",
+			"objective": "elsasshausen",
+			"side": 1,
+			"turn": 6
+		},
+		{
+			"kind": "capture",
+			"objective": "froeschwiller",
+			"side": 1,
+			"turn": 13
+		},
+		{
+			"kind": "capture",
+			"objective": "niederwald",
+			"side": 1,
+			"turn": 17
+		}
+	],
+	"last_turn": 20,
+	"phases": [
+		{
+			"acting_units": 10,
+			"available_units": 10,
+			"cannon": 1,
+			"cannon_losses": 19,
+			"choose_ms": 22120,
+			"command_cut": 0,
+			"entrenched": 4,
+			"french": {
+				"batteries": 2,
+				"covered": 3,
+				"deployed_batteries": 1,
+				"double_cut": 0,
+				"entrenched": 2,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 11800
+			},
+			"living_hqs": 2,
+			"losses": [
+				0,
+				19
+			],
+			"objectives": {
+				"elsasshausen": 0,
+				"froeschwiller": 0,
+				"niederwald": 0
+			},
+			"orders": {
+				"deploy": 1,
+				"end": 1,
+				"entrench": 4,
+				"fire": 1,
+				"formation": 5,
+				"move": 10,
+				"unused_ap_quarters": 21
+			},
+			"phase_ms": 28474,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 0,
+			"rifle_losses": 0,
+			"side": 0,
+			"starting_ap_quarters": 160,
+			"turn": 1
+		},
+		{
+			"acting_units": 11,
+			"available_units": 11,
+			"cannon": 1,
+			"cannon_losses": 57,
+			"choose_ms": 33877,
+			"command_cut": 0,
+			"entrenched": 4,
+			"french": {
+				"batteries": 2,
+				"covered": 3,
+				"deployed_batteries": 1,
+				"double_cut": 0,
+				"entrenched": 2,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 11683
+			},
+			"living_hqs": 2,
+			"losses": [
+				117,
+				65
+			],
+			"objectives": {
+				"elsasshausen": 0,
+				"froeschwiller": 0,
+				"niederwald": 0
+			},
+			"orders": {
+				"deploy": 1,
+				"end": 1,
+				"entrench": 1,
+				"fire": 3,
+				"formation": 7,
+				"move": 13,
+				"unused_ap_quarters": 20
+			},
+			"phase_ms": 42414,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 2,
+			"rifle_losses": 60,
+			"side": 1,
+			"starting_ap_quarters": 172,
+			"turn": 1
+		},
+		{
+			"acting_units": 9,
+			"available_units": 10,
+			"cannon": 0,
+			"cannon_losses": 0,
+			"choose_ms": 20492,
+			"command_cut": 0,
+			"entrenched": 3,
+			"french": {
+				"batteries": 2,
+				"covered": 3,
+				"deployed_batteries": 1,
+				"double_cut": 0,
+				"entrenched": 3,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 11668
+			},
+			"living_hqs": 2,
+			"losses": [
+				132,
+				418
+			],
+			"objectives": {
+				"elsasshausen": 0,
+				"froeschwiller": 0,
+				"niederwald": 0
+			},
+			"orders": {
+				"deploy": 1,
+				"end": 1,
+				"entrench": 1,
+				"fire": 9,
+				"limber": 1,
+				"move": 6,
+				"unused_ap_quarters": 24
+			},
+			"phase_ms": 27331,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 9,
+			"rifle_losses": 353,
+			"side": 0,
+			"starting_ap_quarters": 160,
+			"turn": 2
+		},
+		{
+			"acting_units": 11,
+			"available_units": 11,
+			"cannon": 3,
+			"cannon_losses": 185,
+			"choose_ms": 48114,
+			"command_cut": 0,
+			"entrenched": 3,
+			"french": {
+				"batteries": 2,
+				"covered": 3,
+				"deployed_batteries": 1,
+				"double_cut": 0,
+				"entrenched": 3,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 11282
+			},
+			"living_hqs": 2,
+			"losses": [
+				518,
+				453
+			],
+			"objectives": {
+				"elsasshausen": 0,
+				"froeschwiller": 0,
+				"niederwald": 0
+			},
+			"orders": {
+				"deploy": 1,
+				"end": 1,
+				"entrench": 2,
+				"fire": 11,
+				"formation": 1,
+				"move": 14,
+				"unused_ap_quarters": 10
+			},
+			"phase_ms": 57464,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 8,
+			"rifle_losses": 201,
+			"side": 1,
+			"starting_ap_quarters": 172,
+			"turn": 2
+		},
+		{
+			"acting_units": 9,
+			"available_units": 10,
+			"cannon": 2,
+			"cannon_losses": 104,
+			"choose_ms": 13359,
+			"command_cut": 0,
+			"entrenched": 3,
+			"french": {
+				"batteries": 2,
+				"covered": 3,
+				"deployed_batteries": 2,
+				"double_cut": 0,
+				"entrenched": 3,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 11267
+			},
+			"living_hqs": 2,
+			"losses": [
+				533,
+				923
+			],
+			"objectives": {
+				"elsasshausen": 0,
+				"froeschwiller": 0,
+				"niederwald": 0
+			},
+			"orders": {
+				"deploy": 1,
+				"end": 1,
+				"fire": 11,
+				"formation": 1,
+				"move": 3,
+				"unused_ap_quarters": 28
+			},
+			"phase_ms": 18614,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 9,
+			"rifle_losses": 366,
+			"side": 0,
+			"starting_ap_quarters": 160,
+			"turn": 3
+		},
+		{
+			"acting_units": 11,
+			"available_units": 11,
+			"cannon": 4,
+			"cannon_losses": 124,
+			"choose_ms": 30640,
+			"command_cut": 0,
+			"entrenched": 3,
+			"french": {
+				"batteries": 2,
+				"covered": 3,
+				"deployed_batteries": 2,
+				"double_cut": 0,
+				"entrenched": 3,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 10903
+			},
+			"living_hqs": 2,
+			"losses": [
+				897,
+				952
+			],
+			"objectives": {
+				"elsasshausen": 0,
+				"froeschwiller": 0,
+				"niederwald": 0
+			},
+			"orders": {
+				"end": 1,
+				"entrench": 2,
+				"fire": 14,
+				"move": 8,
+				"rally": 1,
+				"unused_ap_quarters": 4
+			},
+			"phase_ms": 38362,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 10,
+			"rifle_losses": 240,
+			"side": 1,
+			"starting_ap_quarters": 172,
+			"turn": 3
+		},
+		{
+			"acting_units": 9,
+			"available_units": 10,
+			"cannon": 1,
+			"cannon_losses": 40,
+			"choose_ms": 19295,
+			"command_cut": 0,
+			"entrenched": 3,
+			"french": {
+				"batteries": 2,
+				"covered": 3,
+				"deployed_batteries": 1,
+				"double_cut": 0,
+				"entrenched": 3,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 10876
+			},
+			"living_hqs": 2,
+			"losses": [
+				924,
+				1356
+			],
+			"objectives": {
+				"elsasshausen": 0,
+				"froeschwiller": 0,
+				"niederwald": 0
+			},
+			"orders": {
+				"end": 1,
+				"fire": 11,
+				"limber": 1,
+				"move": 5,
+				"unused_ap_quarters": 20
+			},
+			"phase_ms": 26223,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 10,
+			"rifle_losses": 364,
+			"side": 0,
+			"starting_ap_quarters": 160,
+			"turn": 4
+		},
+		{
+			"acting_units": 11,
+			"available_units": 11,
+			"cannon": 2,
+			"cannon_losses": 39,
+			"choose_ms": 36617,
+			"command_cut": 0,
+			"entrenched": 3,
+			"french": {
+				"batteries": 2,
+				"covered": 3,
+				"deployed_batteries": 1,
+				"double_cut": 0,
+				"entrenched": 3,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 10678
+			},
+			"living_hqs": 2,
+			"losses": [
+				1122,
+				1372
+			],
+			"objectives": {
+				"elsasshausen": 0,
+				"froeschwiller": 0,
+				"niederwald": 0
+			},
+			"orders": {
+				"end": 1,
+				"entrench": 2,
+				"fire": 8,
+				"formation": 2,
+				"limber": 1,
+				"move": 6,
+				"rally": 1,
+				"rest": 3,
+				"unused_ap_quarters": 54
+			},
+			"phase_ms": 44342,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 6,
+			"rifle_losses": 159,
+			"side": 1,
+			"starting_ap_quarters": 172,
+			"turn": 4
+		},
+		{
+			"acting_units": 9,
+			"available_units": 10,
+			"cannon": 2,
+			"cannon_losses": 64,
+			"choose_ms": 19636,
+			"command_cut": 0,
+			"entrenched": 3,
+			"french": {
+				"batteries": 2,
+				"covered": 3,
+				"deployed_batteries": 2,
+				"double_cut": 0,
+				"entrenched": 3,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 10656
+			},
+			"living_hqs": 2,
+			"losses": [
+				1144,
+				1653
+			],
+			"objectives": {
+				"elsasshausen": 0,
+				"froeschwiller": 0,
+				"niederwald": 0
+			},
+			"orders": {
+				"deploy": 1,
+				"end": 1,
+				"fire": 12,
+				"move": 4,
+				"unused_ap_quarters": 20
+			},
+			"phase_ms": 30827,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 10,
+			"rifle_losses": 217,
+			"side": 0,
+			"starting_ap_quarters": 160,
+			"turn": 5
+		},
+		{
+			"acting_units": 7,
+			"available_units": 11,
+			"cannon": 3,
+			"cannon_losses": 78,
+			"choose_ms": 35591,
+			"command_cut": 0,
+			"entrenched": 3,
+			"french": {
+				"batteries": 2,
+				"covered": 3,
+				"deployed_batteries": 2,
+				"double_cut": 0,
+				"entrenched": 3,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 10422
+			},
+			"living_hqs": 2,
+			"losses": [
+				1378,
+				1662
+			],
+			"objectives": {
+				"elsasshausen": 0,
+				"froeschwiller": 0,
+				"niederwald": 0
+			},
+			"orders": {
+				"deploy": 1,
+				"end": 1,
+				"fire": 10,
+				"move": 6,
+				"rally": 1,
+				"unused_ap_quarters": 68
+			},
+			"phase_ms": 43016,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 7,
+			"rifle_losses": 156,
+			"side": 1,
+			"starting_ap_quarters": 172,
+			"turn": 5
+		},
+		{
+			"acting_units": 9,
+			"available_units": 10,
+			"cannon": 2,
+			"cannon_losses": 65,
+			"choose_ms": 15233,
+			"command_cut": 0,
+			"entrenched": 3,
+			"french": {
+				"batteries": 2,
+				"covered": 3,
+				"deployed_batteries": 2,
+				"double_cut": 0,
+				"entrenched": 3,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 10408
+			},
+			"living_hqs": 2,
+			"losses": [
+				1392,
+				1875
+			],
+			"objectives": {
+				"elsasshausen": 0,
+				"froeschwiller": 0,
+				"niederwald": 0
+			},
+			"orders": {
+				"end": 1,
+				"fire": 11,
+				"move": 4,
+				"unused_ap_quarters": 36
+			},
+			"phase_ms": 20632,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 9,
+			"rifle_losses": 148,
+			"side": 0,
+			"starting_ap_quarters": 160,
+			"turn": 6
+		},
+		{
+			"acting_units": 9,
+			"available_units": 10,
+			"cannon": 4,
+			"cannon_losses": 121,
+			"choose_ms": 21743,
+			"command_cut": 0,
+			"entrenched": 2,
+			"french": {
+				"batteries": 2,
+				"covered": 2,
+				"deployed_batteries": 2,
+				"double_cut": 0,
+				"entrenched": 2,
+				"hq": 2,
+				"living": 10,
+				"routed": 1,
+				"strength": 10147
+			},
+			"living_hqs": 2,
+			"losses": [
+				1653,
+				1926
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 0,
+				"niederwald": 0
+			},
+			"orders": {
+				"end": 1,
+				"entrench": 1,
+				"fire": 8,
+				"formation": 1,
+				"move": 5,
+				"rest": 3,
+				"unused_ap_quarters": 46
+			},
+			"phase_ms": 27540,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 4,
+			"rifle_losses": 140,
+			"side": 1,
+			"starting_ap_quarters": 160,
+			"turn": 6
+		},
+		{
+			"acting_units": 9,
+			"available_units": 10,
+			"cannon": 1,
+			"cannon_losses": 43,
+			"choose_ms": 26625,
+			"command_cut": 0,
+			"entrenched": 5,
+			"french": {
+				"batteries": 2,
+				"covered": 2,
+				"deployed_batteries": 2,
+				"double_cut": 0,
+				"entrenched": 3,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 10128
+			},
+			"living_hqs": 2,
+			"losses": [
+				1672,
+				2080
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 0,
+				"niederwald": 0
+			},
+			"orders": {
+				"deploy": 1,
+				"end": 1,
+				"entrench": 3,
+				"fire": 6,
+				"limber": 1,
+				"move": 4,
+				"rally": 1,
+				"rest": 2,
+				"unused_ap_quarters": 42
+			},
+			"phase_ms": 32260,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 5,
+			"rifle_losses": 111,
+			"side": 0,
+			"starting_ap_quarters": 160,
+			"turn": 7
+		},
+		{
+			"acting_units": 9,
+			"available_units": 10,
+			"cannon": 4,
+			"cannon_losses": 160,
+			"choose_ms": 10456,
+			"command_cut": 0,
+			"entrenched": 5,
+			"french": {
+				"batteries": 2,
+				"covered": 2,
+				"deployed_batteries": 2,
+				"double_cut": 0,
+				"entrenched": 3,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 9761
+			},
+			"living_hqs": 2,
+			"losses": [
+				2039,
+				2130
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 0,
+				"niederwald": 0
+			},
+			"orders": {
+				"end": 1,
+				"entrench": 2,
+				"fire": 10,
+				"move": 4,
+				"rest": 2,
+				"unused_ap_quarters": 32
+			},
+			"phase_ms": 13352,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 6,
+			"rifle_losses": 207,
+			"side": 1,
+			"starting_ap_quarters": 160,
+			"turn": 7
+		},
+		{
+			"acting_units": 9,
+			"available_units": 10,
+			"cannon": 1,
+			"cannon_losses": 27,
+			"choose_ms": 8546,
+			"command_cut": 0,
+			"entrenched": 6,
+			"french": {
+				"batteries": 2,
+				"covered": 2,
+				"deployed_batteries": 2,
+				"double_cut": 0,
+				"entrenched": 4,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 9749
+			},
+			"living_hqs": 2,
+			"losses": [
+				2051,
+				2295
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 0,
+				"niederwald": 0
+			},
+			"orders": {
+				"deploy": 1,
+				"end": 1,
+				"entrench": 2,
+				"fire": 9,
+				"limber": 1,
+				"move": 3,
+				"rest": 2,
+				"unused_ap_quarters": 42
+			},
+			"phase_ms": 11752,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 8,
+			"rifle_losses": 138,
+			"side": 0,
+			"starting_ap_quarters": 160,
+			"turn": 8
+		},
+		{
+			"acting_units": 9,
+			"available_units": 10,
+			"cannon": 4,
+			"cannon_losses": 140,
+			"choose_ms": 8084,
+			"command_cut": 0,
+			"entrenched": 6,
+			"french": {
+				"batteries": 2,
+				"covered": 2,
+				"deployed_batteries": 2,
+				"double_cut": 0,
+				"entrenched": 4,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 9213
+			},
+			"living_hqs": 2,
+			"losses": [
+				2587,
+				2426
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 0,
+				"niederwald": 0
+			},
+			"orders": {
+				"assault": 1,
+				"end": 1,
+				"entrench": 2,
+				"fire": 10,
+				"move": 5,
+				"unused_ap_quarters": 22
+			},
+			"phase_ms": 10695,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 6,
+			"rifle_losses": 187,
+			"side": 1,
+			"starting_ap_quarters": 160,
+			"turn": 8
+		},
+		{
+			"acting_units": 10,
+			"available_units": 10,
+			"cannon": 1,
+			"cannon_losses": 31,
+			"choose_ms": 10304,
+			"command_cut": 0,
+			"entrenched": 5,
+			"french": {
+				"batteries": 2,
+				"covered": 2,
+				"deployed_batteries": 2,
+				"double_cut": 0,
+				"entrenched": 3,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 9201
+			},
+			"living_hqs": 2,
+			"losses": [
+				2599,
+				2683
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 0,
+				"niederwald": 0
+			},
+			"orders": {
+				"deploy": 1,
+				"end": 1,
+				"entrench": 2,
+				"fire": 9,
+				"limber": 1,
+				"move": 8,
+				"rest": 1,
+				"unused_ap_quarters": 20
+			},
+			"phase_ms": 13102,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 8,
+			"rifle_losses": 226,
+			"side": 0,
+			"starting_ap_quarters": 160,
+			"turn": 9
+		},
+		{
+			"acting_units": 8,
+			"available_units": 10,
+			"cannon": 2,
+			"cannon_losses": 57,
+			"choose_ms": 7491,
+			"command_cut": 0,
+			"entrenched": 4,
+			"french": {
+				"batteries": 2,
+				"covered": 2,
+				"deployed_batteries": 2,
+				"double_cut": 0,
+				"entrenched": 2,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 8896
+			},
+			"living_hqs": 2,
+			"losses": [
+				2904,
+				2829
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 0,
+				"niederwald": 0
+			},
+			"orders": {
+				"assault": 1,
+				"end": 1,
+				"entrench": 1,
+				"fire": 5,
+				"limber": 1,
+				"move": 8,
+				"rest": 1,
+				"unused_ap_quarters": 40
+			},
+			"phase_ms": 10066,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 3,
+			"rifle_losses": 65,
+			"side": 1,
+			"starting_ap_quarters": 160,
+			"turn": 9
+		},
+		{
+			"acting_units": 10,
+			"available_units": 10,
+			"cannon": 0,
+			"cannon_losses": 0,
+			"choose_ms": 13224,
+			"command_cut": 0,
+			"entrenched": 7,
+			"french": {
+				"batteries": 2,
+				"covered": 2,
+				"deployed_batteries": 1,
+				"double_cut": 0,
+				"entrenched": 5,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 8890
+			},
+			"living_hqs": 2,
+			"losses": [
+				2910,
+				2954
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 0,
+				"niederwald": 0
+			},
+			"orders": {
+				"deploy": 1,
+				"end": 1,
+				"entrench": 5,
+				"fire": 3,
+				"limber": 2,
+				"move": 8,
+				"rest": 4,
+				"unused_ap_quarters": 44
+			},
+			"phase_ms": 15545,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 3,
+			"rifle_losses": 125,
+			"side": 0,
+			"starting_ap_quarters": 160,
+			"turn": 10
+		},
+		{
+			"acting_units": 9,
+			"available_units": 10,
+			"cannon": 3,
+			"cannon_losses": 57,
+			"choose_ms": 11808,
+			"command_cut": 0,
+			"entrenched": 6,
+			"french": {
+				"batteries": 2,
+				"covered": 2,
+				"deployed_batteries": 1,
+				"double_cut": 0,
+				"entrenched": 4,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 8577
+			},
+			"living_hqs": 2,
+			"losses": [
+				3223,
+				3060
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 0,
+				"niederwald": 0
+			},
+			"orders": {
+				"assault": 1,
+				"deploy": 1,
+				"end": 1,
+				"entrench": 1,
+				"fire": 8,
+				"move": 6,
+				"unused_ap_quarters": 32
+			},
+			"phase_ms": 15214,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 5,
+			"rifle_losses": 131,
+			"side": 1,
+			"starting_ap_quarters": 160,
+			"turn": 10
+		},
+		{
+			"acting_units": 9,
+			"available_units": 10,
+			"cannon": 0,
+			"cannon_losses": 0,
+			"choose_ms": 11146,
+			"command_cut": 0,
+			"entrenched": 7,
+			"french": {
+				"batteries": 2,
+				"covered": 2,
+				"deployed_batteries": 2,
+				"double_cut": 0,
+				"entrenched": 4,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 8541
+			},
+			"living_hqs": 2,
+			"losses": [
+				3259,
+				3335
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 0,
+				"niederwald": 0
+			},
+			"orders": {
+				"deploy": 2,
+				"end": 1,
+				"entrench": 2,
+				"fire": 11,
+				"limber": 1,
+				"move": 4,
+				"unused_ap_quarters": 18
+			},
+			"phase_ms": 14414,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 9,
+			"rifle_losses": 266,
+			"side": 0,
+			"starting_ap_quarters": 160,
+			"turn": 11
+		},
+		{
+			"acting_units": 9,
+			"available_units": 10,
+			"cannon": 2,
+			"cannon_losses": 34,
+			"choose_ms": 10107,
+			"command_cut": 0,
+			"entrenched": 6,
+			"french": {
+				"batteries": 2,
+				"covered": 2,
+				"deployed_batteries": 2,
+				"double_cut": 0,
+				"entrenched": 3,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 8214
+			},
+			"living_hqs": 2,
+			"losses": [
+				3586,
+				3451
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 0,
+				"niederwald": 0
+			},
+			"orders": {
+				"assault": 1,
+				"end": 1,
+				"entrench": 1,
+				"fire": 9,
+				"limber": 1,
+				"move": 5,
+				"rest": 1,
+				"unused_ap_quarters": 26
+			},
+			"phase_ms": 13138,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 7,
+			"rifle_losses": 178,
+			"side": 1,
+			"starting_ap_quarters": 160,
+			"turn": 11
+		},
+		{
+			"acting_units": 9,
+			"available_units": 10,
+			"cannon": 1,
+			"cannon_losses": 43,
+			"choose_ms": 8313,
+			"command_cut": 0,
+			"entrenched": 6,
+			"french": {
+				"batteries": 2,
+				"covered": 2,
+				"deployed_batteries": 2,
+				"double_cut": 0,
+				"entrenched": 3,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 8202
+			},
+			"living_hqs": 2,
+			"losses": [
+				3598,
+				3709
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 0,
+				"niederwald": 0
+			},
+			"orders": {
+				"deploy": 1,
+				"end": 1,
+				"entrench": 1,
+				"fire": 12,
+				"limber": 1,
+				"move": 3,
+				"unused_ap_quarters": 28
+			},
+			"phase_ms": 10893,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 9,
+			"rifle_losses": 206,
+			"side": 0,
+			"starting_ap_quarters": 160,
+			"turn": 12
+		},
+		{
+			"acting_units": 8,
+			"available_units": 10,
+			"cannon": 3,
+			"cannon_losses": 102,
+			"choose_ms": 7957,
+			"command_cut": 0,
+			"entrenched": 6,
+			"french": {
+				"batteries": 2,
+				"covered": 2,
+				"deployed_batteries": 2,
+				"double_cut": 0,
+				"entrenched": 3,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 7952
+			},
+			"living_hqs": 2,
+			"losses": [
+				3848,
+				3756
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 0,
+				"niederwald": 0
+			},
+			"orders": {
+				"deploy": 1,
+				"end": 1,
+				"fire": 11,
+				"move": 1,
+				"rest": 1,
+				"unused_ap_quarters": 58
+			},
+			"phase_ms": 10055,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 8,
+			"rifle_losses": 148,
+			"side": 1,
+			"starting_ap_quarters": 160,
+			"turn": 12
+		},
+		{
+			"acting_units": 8,
+			"available_units": 10,
+			"cannon": 2,
+			"cannon_losses": 105,
+			"choose_ms": 6803,
+			"command_cut": 0,
+			"entrenched": 6,
+			"french": {
+				"batteries": 2,
+				"covered": 2,
+				"deployed_batteries": 2,
+				"double_cut": 0,
+				"entrenched": 3,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 7932
+			},
+			"living_hqs": 2,
+			"losses": [
+				3868,
+				4046
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 0,
+				"niederwald": 0
+			},
+			"orders": {
+				"end": 1,
+				"fire": 13,
+				"move": 1,
+				"unused_ap_quarters": 44
+			},
+			"phase_ms": 9801,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 9,
+			"rifle_losses": 175,
+			"side": 0,
+			"starting_ap_quarters": 160,
+			"turn": 13
+		},
+		{
+			"acting_units": 9,
+			"available_units": 10,
+			"cannon": 4,
+			"cannon_losses": 116,
+			"choose_ms": 13865,
+			"command_cut": 0,
+			"entrenched": 4,
+			"french": {
+				"batteries": 2,
+				"covered": 3,
+				"deployed_batteries": 2,
+				"double_cut": 0,
+				"entrenched": 1,
+				"hq": 2,
+				"living": 10,
+				"routed": 2,
+				"strength": 7169
+			},
+			"living_hqs": 2,
+			"losses": [
+				4631,
+				4374
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 1,
+				"niederwald": 0
+			},
+			"orders": {
+				"assault": 3,
+				"end": 1,
+				"entrench": 2,
+				"fire": 8,
+				"move": 5,
+				"unused_ap_quarters": 28
+			},
+			"phase_ms": 18240,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 4,
+			"rifle_losses": 79,
+			"side": 1,
+			"starting_ap_quarters": 160,
+			"turn": 13
+		},
+		{
+			"acting_units": 9,
+			"available_units": 10,
+			"cannon": 1,
+			"cannon_losses": 23,
+			"choose_ms": 9899,
+			"command_cut": 0,
+			"entrenched": 4,
+			"french": {
+				"batteries": 2,
+				"covered": 3,
+				"deployed_batteries": 2,
+				"double_cut": 0,
+				"entrenched": 2,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 7169
+			},
+			"living_hqs": 2,
+			"losses": [
+				4631,
+				4432
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 1,
+				"niederwald": 0
+			},
+			"orders": {
+				"deploy": 1,
+				"end": 1,
+				"entrench": 2,
+				"fire": 8,
+				"limber": 1,
+				"move": 4,
+				"rally": 2,
+				"rest": 2,
+				"unused_ap_quarters": 34
+			},
+			"phase_ms": 12344,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 6,
+			"rifle_losses": 32,
+			"side": 0,
+			"starting_ap_quarters": 160,
+			"turn": 14
+		},
+		{
+			"acting_units": 9,
+			"available_units": 10,
+			"cannon": 4,
+			"cannon_losses": 70,
+			"choose_ms": 8916,
+			"command_cut": 0,
+			"entrenched": 4,
+			"french": {
+				"batteries": 2,
+				"covered": 3,
+				"deployed_batteries": 2,
+				"double_cut": 0,
+				"entrenched": 2,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 7099
+			},
+			"living_hqs": 2,
+			"losses": [
+				4701,
+				4436
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 1,
+				"niederwald": 0
+			},
+			"orders": {
+				"end": 1,
+				"fire": 4,
+				"move": 7,
+				"rest": 3,
+				"unused_ap_quarters": 56
+			},
+			"phase_ms": 10947,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 0,
+			"rifle_losses": 0,
+			"side": 1,
+			"starting_ap_quarters": 160,
+			"turn": 14
+		},
+		{
+			"acting_units": 10,
+			"available_units": 10,
+			"cannon": 1,
+			"cannon_losses": 20,
+			"choose_ms": 11157,
+			"command_cut": 0,
+			"entrenched": 4,
+			"french": {
+				"batteries": 2,
+				"covered": 3,
+				"deployed_batteries": 2,
+				"double_cut": 0,
+				"entrenched": 2,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 7090
+			},
+			"living_hqs": 2,
+			"losses": [
+				4710,
+				4579
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 1,
+				"niederwald": 0
+			},
+			"orders": {
+				"deploy": 1,
+				"end": 1,
+				"entrench": 1,
+				"fire": 8,
+				"limber": 1,
+				"move": 7,
+				"rest": 2,
+				"unused_ap_quarters": 40
+			},
+			"phase_ms": 14097,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 7,
+			"rifle_losses": 123,
+			"side": 0,
+			"starting_ap_quarters": 160,
+			"turn": 15
+		},
+		{
+			"acting_units": 9,
+			"available_units": 10,
+			"cannon": 4,
+			"cannon_losses": 206,
+			"choose_ms": 11619,
+			"command_cut": 0,
+			"entrenched": 4,
+			"french": {
+				"batteries": 2,
+				"covered": 3,
+				"deployed_batteries": 2,
+				"double_cut": 0,
+				"entrenched": 2,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 6747
+			},
+			"living_hqs": 2,
+			"losses": [
+				5053,
+				4641
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 1,
+				"niederwald": 0
+			},
+			"orders": {
+				"end": 1,
+				"entrench": 2,
+				"fire": 9,
+				"move": 6,
+				"rally": 1,
+				"unused_ap_quarters": 28
+			},
+			"phase_ms": 14316,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 5,
+			"rifle_losses": 137,
+			"side": 1,
+			"starting_ap_quarters": 160,
+			"turn": 15
+		},
+		{
+			"acting_units": 10,
+			"available_units": 10,
+			"cannon": 1,
+			"cannon_losses": 6,
+			"choose_ms": 11942,
+			"command_cut": 0,
+			"entrenched": 5,
+			"french": {
+				"batteries": 2,
+				"covered": 2,
+				"deployed_batteries": 1,
+				"double_cut": 0,
+				"entrenched": 2,
+				"hq": 2,
+				"living": 10,
+				"routed": 0,
+				"strength": 6709
+			},
+			"living_hqs": 2,
+			"losses": [
+				5091,
+				4846
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 1,
+				"niederwald": 0
+			},
+			"orders": {
+				"end": 1,
+				"entrench": 2,
+				"fire": 12,
+				"limber": 1,
+				"move": 6,
+				"unused_ap_quarters": 14
+			},
+			"phase_ms": 15157,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 11,
+			"rifle_losses": 199,
+			"side": 0,
+			"starting_ap_quarters": 160,
+			"turn": 16
+		},
+		{
+			"acting_units": 9,
+			"available_units": 10,
+			"cannon": 4,
+			"cannon_losses": 151,
+			"choose_ms": 10118,
+			"command_cut": 0,
+			"entrenched": 5,
+			"french": {
+				"batteries": 2,
+				"covered": 2,
+				"deployed_batteries": 1,
+				"double_cut": 0,
+				"entrenched": 2,
+				"hq": 2,
+				"living": 9,
+				"routed": 0,
+				"strength": 6492
+			},
+			"living_hqs": 2,
+			"losses": [
+				5308,
+				4904
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 1,
+				"niederwald": 0
+			},
+			"orders": {
+				"end": 1,
+				"entrench": 2,
+				"fire": 7,
+				"formation": 1,
+				"move": 3,
+				"rest": 2,
+				"unused_ap_quarters": 56
+			},
+			"phase_ms": 12233,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 3,
+			"rifle_losses": 66,
+			"side": 1,
+			"starting_ap_quarters": 160,
+			"turn": 16
+		},
+		{
+			"acting_units": 8,
+			"available_units": 9,
+			"cannon": 1,
+			"cannon_losses": 3,
+			"choose_ms": 8425,
+			"command_cut": 0,
+			"entrenched": 4,
+			"french": {
+				"batteries": 2,
+				"covered": 2,
+				"deployed_batteries": 1,
+				"double_cut": 0,
+				"entrenched": 2,
+				"hq": 2,
+				"living": 9,
+				"routed": 0,
+				"strength": 6462
+			},
+			"living_hqs": 2,
+			"losses": [
+				5338,
+				4936
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 1,
+				"niederwald": 0
+			},
+			"orders": {
+				"end": 1,
+				"entrench": 1,
+				"fire": 4,
+				"move": 10,
+				"rest": 1,
+				"unused_ap_quarters": 38
+			},
+			"phase_ms": 10468,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 3,
+			"rifle_losses": 29,
+			"side": 0,
+			"starting_ap_quarters": 144,
+			"turn": 17
+		},
+		{
+			"acting_units": 9,
+			"available_units": 10,
+			"cannon": 4,
+			"cannon_losses": 143,
+			"choose_ms": 12664,
+			"command_cut": 0,
+			"entrenched": 4,
+			"french": {
+				"batteries": 2,
+				"covered": 2,
+				"deployed_batteries": 1,
+				"double_cut": 0,
+				"entrenched": 2,
+				"hq": 2,
+				"living": 9,
+				"routed": 0,
+				"strength": 6171
+			},
+			"living_hqs": 2,
+			"losses": [
+				5629,
+				4940
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 1,
+				"niederwald": 1
+			},
+			"orders": {
+				"end": 1,
+				"entrench": 1,
+				"fire": 7,
+				"move": 6,
+				"rest": 1,
+				"unused_ap_quarters": 26
+			},
+			"phase_ms": 15034,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 3,
+			"rifle_losses": 148,
+			"side": 1,
+			"starting_ap_quarters": 160,
+			"turn": 17
+		},
+		{
+			"acting_units": 8,
+			"available_units": 9,
+			"cannon": 1,
+			"cannon_losses": 10,
+			"choose_ms": 6204,
+			"command_cut": 0,
+			"entrenched": 4,
+			"french": {
+				"batteries": 2,
+				"covered": 2,
+				"deployed_batteries": 2,
+				"double_cut": 0,
+				"entrenched": 2,
+				"hq": 2,
+				"living": 9,
+				"routed": 0,
+				"strength": 6132
+			},
+			"living_hqs": 2,
+			"losses": [
+				5668,
+				5057
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 1,
+				"niederwald": 1
+			},
+			"orders": {
+				"deploy": 1,
+				"end": 1,
+				"fire": 10,
+				"move": 3,
+				"unused_ap_quarters": 24
+			},
+			"phase_ms": 8796,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 9,
+			"rifle_losses": 107,
+			"side": 0,
+			"starting_ap_quarters": 144,
+			"turn": 18
+		},
+		{
+			"acting_units": 9,
+			"available_units": 10,
+			"cannon": 4,
+			"cannon_losses": 130,
+			"choose_ms": 16027,
+			"command_cut": 0,
+			"entrenched": 4,
+			"french": {
+				"batteries": 2,
+				"covered": 3,
+				"deployed_batteries": 1,
+				"double_cut": 0,
+				"entrenched": 2,
+				"hq": 2,
+				"living": 9,
+				"routed": 1,
+				"strength": 5609
+			},
+			"living_hqs": 2,
+			"losses": [
+				6191,
+				5157
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 1,
+				"niederwald": 1
+			},
+			"orders": {
+				"assault": 2,
+				"end": 1,
+				"entrench": 2,
+				"fire": 9,
+				"move": 7,
+				"unused_ap_quarters": 24
+			},
+			"phase_ms": 18942,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 5,
+			"rifle_losses": 117,
+			"side": 1,
+			"starting_ap_quarters": 160,
+			"turn": 18
+		},
+		{
+			"acting_units": 9,
+			"available_units": 9,
+			"cannon": 1,
+			"cannon_losses": 16,
+			"choose_ms": 9911,
+			"command_cut": 0,
+			"entrenched": 4,
+			"french": {
+				"batteries": 2,
+				"covered": 3,
+				"deployed_batteries": 2,
+				"double_cut": 0,
+				"entrenched": 2,
+				"hq": 2,
+				"living": 9,
+				"routed": 0,
+				"strength": 5596
+			},
+			"living_hqs": 2,
+			"losses": [
+				6204,
+				5204
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 1,
+				"niederwald": 1
+			},
+			"orders": {
+				"deploy": 1,
+				"end": 1,
+				"entrench": 2,
+				"fire": 9,
+				"move": 4,
+				"rally": 1,
+				"rest": 1,
+				"unused_ap_quarters": 20
+			},
+			"phase_ms": 12562,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 7,
+			"rifle_losses": 27,
+			"side": 0,
+			"starting_ap_quarters": 144,
+			"turn": 19
+		},
+		{
+			"acting_units": 9,
+			"available_units": 10,
+			"cannon": 4,
+			"cannon_losses": 71,
+			"choose_ms": 12675,
+			"command_cut": 0,
+			"entrenched": 4,
+			"french": {
+				"batteries": 2,
+				"covered": 2,
+				"deployed_batteries": 2,
+				"double_cut": 0,
+				"entrenched": 2,
+				"hq": 2,
+				"living": 8,
+				"routed": 0,
+				"strength": 5513
+			},
+			"living_hqs": 2,
+			"losses": [
+				6287,
+				5207
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 1,
+				"niederwald": 1
+			},
+			"orders": {
+				"assault": 1,
+				"end": 1,
+				"entrench": 1,
+				"fire": 4,
+				"move": 5,
+				"rally": 1,
+				"rest": 3,
+				"unused_ap_quarters": 68
+			},
+			"phase_ms": 14654,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 0,
+			"rifle_losses": 0,
+			"side": 1,
+			"starting_ap_quarters": 160,
+			"turn": 19
+		},
+		{
+			"acting_units": 7,
+			"available_units": 8,
+			"cannon": 1,
+			"cannon_losses": 17,
+			"choose_ms": 3744,
+			"command_cut": 0,
+			"entrenched": 4,
+			"french": {
+				"batteries": 2,
+				"covered": 2,
+				"deployed_batteries": 1,
+				"double_cut": 0,
+				"entrenched": 2,
+				"hq": 2,
+				"living": 8,
+				"routed": 0,
+				"strength": 5513
+			},
+			"living_hqs": 2,
+			"losses": [
+				6287,
+				5262
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 1,
+				"niederwald": 1
+			},
+			"orders": {
+				"end": 1,
+				"entrench": 1,
+				"fire": 7,
+				"limber": 1,
+				"move": 3,
+				"unused_ap_quarters": 20
+			},
+			"phase_ms": 5889,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 6,
+			"rifle_losses": 38,
+			"side": 0,
+			"starting_ap_quarters": 128,
+			"turn": 20
+		},
+		{
+			"acting_units": 8,
+			"available_units": 10,
+			"cannon": 4,
+			"cannon_losses": 72,
+			"choose_ms": 15514,
+			"command_cut": 0,
+			"entrenched": 4,
+			"french": {
+				"batteries": 2,
+				"covered": 2,
+				"deployed_batteries": 1,
+				"double_cut": 0,
+				"entrenched": 2,
+				"hq": 2,
+				"living": 8,
+				"routed": 0,
+				"strength": 5405
+			},
+			"living_hqs": 2,
+			"losses": [
+				6395,
+				5276
+			],
+			"objectives": {
+				"elsasshausen": 1,
+				"froeschwiller": 1,
+				"niederwald": 1
+			},
+			"orders": {
+				"end": 1,
+				"entrench": 3,
+				"fire": 6,
+				"formation": 1,
+				"move": 7,
+				"rest": 1,
+				"unused_ap_quarters": 50
+			},
+			"phase_ms": 17695,
+			"prisoners": [
+				0,
+				0
+			],
+			"rifle": 2,
+			"rifle_losses": 36,
+			"side": 1,
+			"starting_ap_quarters": 156,
+			"turn": 20
+		}
+	],
+	"policy": "v76",
+	"protocol": "V75Hard versus V76Hard, fixed active V75PrussianHard, same sanitized information and native rules. Sector: synthetic21 original-stat units on original map with declared changed positions/arrivals. Full_t8: original95-unit chronological simulation checkpoint, French activation only. Other full_t*: one declared turn. Not a human replay.",
+	"result": {
+		"level": "major_win",
+		"loss_advantage": 0.261310854670032,
+		"margin": 64.559550426734,
+		"parts": [
+			[
+				0.0,
+				10.3333333333333,
+				5.61276595744681
+			],
+			[
+				60.0,
+				9.66666666666667,
+				10.8389830508475
+			]
+		],
+		"reason": "major",
+		"totals": [
+			15.9460992907801,
+			80.5056497175141
+		],
+		"winner": 1
+	},
+	"scenario": "sector",
+	"seed": 918536,
+	"start_turn": 1,
+	"starting_hash": "473894a2e09d0b1799b5ef91cd7cbb2df42e04929cd5575a87ecd1b4dc68c6e0",
+	"style": 0,
+	"units": 21
+}
