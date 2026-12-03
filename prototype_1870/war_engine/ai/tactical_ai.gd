@@ -214,7 +214,9 @@ func choose(view: Dictionary) -> Dictionary:
 		if ready_battery:continue
 		# Keep a safe productive gun in place even after its firing AP are spent.
 		# No cooldown or immunity: each new observation rechecks real danger.
-		if hard_defensive and e.artillery(n) and not withdrawing and best_fire(e,n,true)>0:continue
+		if hard_defensive and e.artillery(n) and not withdrawing:
+			if best_fire(e,n,true)>0:continue
+			if float(u.get("casualties",0))/maxf(1.0,float(u.initial_strength))>=float(e.pack.rules.morale.major_losses) and float(e.pack.terrains[e.pack.map.tiles[start]].fire_received)<=0.65:continue
 		# The objective's garrison stays in place; other troops can support it.
 		var clear_entry=false
 		if hard_planning and e.enemy_distance(n,start)>2:

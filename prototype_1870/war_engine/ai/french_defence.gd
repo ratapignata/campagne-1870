@@ -348,6 +348,9 @@ func intercept_penetrations(e):
    if score<best:best=score;selected=n
   if selected>=0:guards[selected]=target;assignments[selected]=target;reserves[selected]=false;assigned_strength+=float(e.state.units[selected].strength)
 
+func battery_shelter_route(e,n: int,start: int,reach: Dictionary) -> Dictionary:
+ return BatterySafety.shelter_route(e,self,n,start,reach)
+
 func battery_needs_shelter(e,n: int,pos: int) -> bool:
  return BatterySafety.needs_shelter(e,n,pos)
 

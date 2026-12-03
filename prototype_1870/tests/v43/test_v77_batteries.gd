@@ -57,4 +57,12 @@ func _initialize():
  check(e.state.units[0].strength==100 and e.state.units[0].casualties==150 and e.validate(e.state),"shelter grants no replacement crews, strength, AP or damage bonus")
  view=observed(e);p=Planning.new(view.pack,view.state)
  check(not Safety.needs_shelter(p,0,cover),"once covered, own attrition does not trigger an endless second shelter move")
+ # Shelter farther away requires several paid turns, never a teleport.
+ e=fixture();e.state.units[0].strength=100;e.state.units[0].casualties=150
+ var distant=e.index(Vector2i(7,1));e.pack.map.tiles[distant]="forest"
+ brain=bot();action=brain.choose(observed(e))
+ check(action.kind=="limber" and int(action.path[-1])!=distant and dispatch(e,action),"distant shelter produces a real affordable first-stage plan")
+ action=brain.choose(observed(e));var paid=e.path_cost(action.path,0)
+ check(action.kind=="move" and paid<=12 and dispatch(e,action) and e.unit_cell(e.state.units[0])!=distant,"first stage spends the remaining native movement AP without reaching an unaffordable goal")
+ check(e.state.units[0].strength==100 and e.validate(e.state),"staged shelter preserves strength and a valid complete state")
  print("V77 BATTERY FIRE ",checks-failures,"/",checks);quit(1 if failures else 0)

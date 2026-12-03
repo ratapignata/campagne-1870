@@ -73,6 +73,12 @@ static func evacuate_gun(e,d) -> Dictionary:
    if score>value:
     value=score;best=move_order(e,n,cell,reach)
     if deployed:best.kind="limber"
+  # No immediately reachable cover: begin a paid route to a real shelter.
+  if best.is_empty() and shelter and not urgent:
+   var fallback=d.battery_shelter_route(e,n,start,reach)
+   if not fallback.is_empty():
+    best=fallback
+    if deployed:best.kind="limber"
   u.ap=ap;u.deployed=deployed;u.done=done
  return best
 

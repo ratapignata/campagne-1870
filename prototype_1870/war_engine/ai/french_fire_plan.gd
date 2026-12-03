@@ -218,6 +218,8 @@ static func relocation(e,d) -> Dictionary:
  return best
 
 static func safe(e,d,n: int,pos: int) -> bool:
+ var u=e.state.units[n];var origin_cell=int(d.origin_links[n].pos)
+ if float(u.get("casualties",0))/maxf(1.0,float(u.initial_strength))>=float(e.pack.rules.morale.major_losses) and float(e.pack.terrains[e.pack.map.tiles[origin_cell]].fire_received)<=0.65 and float(e.pack.terrains[e.pack.map.tiles[pos]].fire_received)>0.65:return false
  if d.battery_exposed(e,n,pos):return false
  var nearby=false
  for ally in d.origin_links:
