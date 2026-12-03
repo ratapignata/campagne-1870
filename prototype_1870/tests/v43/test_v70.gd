@@ -1,6 +1,6 @@
 extends "res://tests/v43/test_v4317_ai.gd"
 const Batteries70=preload("res://war_engine/ai/french_batteries.gd")
-const Previous=preload("res://tests/reference_v704/tactical_ai.gd")
+const Previous=preload("res://tests/reference_v75/tactical_ai.gd")
 func _initialize():
  data=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/regimental_trial_v43.json"));profiles=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles.json"))
  var e=small(["art_fr_Pellé0","pru_36","qg_fr_Pellé"],[[10,5],[10,8],[9,2]])

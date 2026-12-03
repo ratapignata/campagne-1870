@@ -1,5 +1,5 @@
 extends "res://tests/v43/test_v701.gd"
-const Reference704=preload("res://tests/reference_v704/tactical_ai.gd")
+const Reference75=preload("res://tests/reference_v75/tactical_ai.gd")
 const Reference702=preload("res://tests/reference_v702/tactical_ai.gd")
 func _initialize():
  data=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/regimental_trial_v43.json"));profiles=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles.json"))
@@ -11,7 +11,7 @@ func _initialize():
  for style in [0,1]:
   for index in range(cases.size()):
    var base=cases[index];var e=Rules.new(base.pack,base.state.duplicate(true));e.normalize();e.state.ai_difficulty="medium";e.state.ai_style=style
-   var current=bot();var previous=Reference704.new();previous.profiles=profiles
+   var current=bot();var previous=Reference75.new();previous.profiles=profiles
    for step in range(8 if index<3 else 2):
     var view=e.observation(0);var known=[]
     if index<3:
@@ -20,26 +20,26 @@ func _initialize():
      view=e.observation(0,known)
     var before=view.duplicate(true);var reference_view=view.duplicate(true);reference_view.state.ai_difficulty="hard"
     var expected=previous.choose(reference_view);var action=current.choose(view)
-    check(action==expected and current.relocation==previous.relocation,"French Normal reproduces V70.4 Hard actions AND relocation over a real sequence")
+    check(action==expected and current.relocation==previous.relocation,"French Normal reproduces V75 Hard actions AND relocation over a real sequence")
     check(view==before and dispatch(e,action) and e.validate(e.state),"normal reference order pays native costs and does not modify its observation")
     if action.kind=="end":break
- var fixed=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles_v704.json"))
- check(fixed==profiles,"frozen V70.4 profile matches the published reference settings")
+ var fixed=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles_v75.json"))
+ check(fixed==profiles,"frozen V75 profile matches the published reference settings")
  var isolated_normal=bot();isolated_normal.profiles=profiles.duplicate(true);isolated_normal.profiles.hard.fire=9999
  var protected_world=small(["fr_9","pru_36","qg_fr_Pellé"],[[11,5],[11,8],[10,2]]);protected_world.pack.map.tiles[protected_world.index(Vector2i(11,5))]="village"
  var protected_view=observed(protected_world);protected_view.state.ai_difficulty="medium";var expected_view=protected_view.duplicate(true);expected_view.state.ai_difficulty="hard"
- var original_normal=Reference704.new();original_normal.profiles=fixed
+ var original_normal=Reference75.new();original_normal.profiles=fixed
  var fixed_order=original_normal.choose(expected_view)
- check(fixed_order.kind=="entrench" and isolated_normal.choose(protected_view)==fixed_order and isolated_normal.french_normal_brain.profiles==fixed,"later Hard-profile edits cannot alter the frozen V70.4 Normal")
- # Normal now includes the critical-fire improvement of V70.4.
+ check(fixed_order.kind=="entrench" and isolated_normal.choose(protected_view)==fixed_order and isolated_normal.french_normal_brain.profiles==fixed,"later Hard-profile edits cannot alter the frozen V75 Normal")
+ # Normal now includes the critical-fire improvement of V75.
  var e=Rules.new(crisis.pack,crisis.state.duplicate(true));e.normalize();var normal_view=observed(e);normal_view.state.ai_difficulty="medium"
  var normal_order=bot().choose(normal_view);var hard_view=observed(e);var hard_order=bot().choose(hard_view)
- check(normal_order.kind=="fire" and hard_order==normal_order,"Normal and Hard retain the V70.4 critical cannon fire")
+ check(normal_order.kind=="fire" and hard_order==normal_order,"Normal and Hard retain the V75 critical cannon fire")
  for style in [0,1]:
   for side in [0,1]:
    for mode in ["medium","hard"]:
     # French Normal is checked above; French Hard deliberately evolves in
-    # V70.4. Keep exact parity checks for both unchanged Prussian policies.
+    # V75. Keep exact parity checks for both unchanged Prussian policies.
     if side==0:continue
     e=small(["art_fr_Pellé0","fr_7","pru_36","pru_37","qg_fr_Pellé","qg_pr_Sandrart"],[[10,5],[11,5],[10,8],[12,8],[9,2],[11,12]])
     e.state.side=side;e.state.ai_difficulty=mode;e.state.ai_style=style;e.state.units[0].deployed=true
@@ -55,4 +55,4 @@ func _initialize():
      if action.kind=="end":break
  world=Rules.new(data);world.new_game(1,"medium");var store=Store.new("user://v703.json","v703");var loaded=Rules.new(data)
  check(store.save_game(world) and store.load_game(loaded) and loaded.state==world.state,"Normal difficulty and all game state survive native save/load")
- print("NORMAL V70.4 REFERENCE ",checks-failures,"/",checks);quit(1 if failures else 0)
+ print("NORMAL V75 REFERENCE ",checks-failures,"/",checks);quit(1 if failures else 0)

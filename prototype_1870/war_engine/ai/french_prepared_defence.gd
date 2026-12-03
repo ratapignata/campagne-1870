@@ -153,6 +153,7 @@ static func fortify(e,d) -> Dictionary:
   var u=e.state.units[n];var start=e.unit_cell(u);var goal=d.goal(n)
   if not Batteries.infantry(e,n) or e.formation(n)=="column" or not e.can_act(n) or e.entrench_status(n)!="ok" or d.needs_withdrawal(e,n,start):continue
   if goal<0 or e.distance(start,goal)>3 or float(e.pack.terrains[e.pack.map.tiles[start]].fire_received)>0.65:continue
+  if d.nieder_support.has(n) and start!=int(d.nieder_support[n]):continue
   if d.guards.has(n) and start!=int(d.guards[n]) or d.battery_screens.has(n) and start!=int(d.battery_screens[n]):continue
   var distance=d.enemy_distance(e,start)
   if distance>int(e.weapon(n).range)+2:continue

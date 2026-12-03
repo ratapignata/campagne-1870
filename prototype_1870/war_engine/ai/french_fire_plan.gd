@@ -51,7 +51,7 @@ static func infantry_lane(e,d) -> Dictionary:
  for n in d.origin_links:
   var u=e.state.units[n];var start=e.unit_cell(u)
   if not Batteries.infantry(e,n) or not e.can_act(n) or e.formation(n)=="column" or u.get("entrenched",false) or u.get("river_halt",false):continue
-  if d.garrisons.has(n) or d.guards.has(n) or d.battery_screens.has(n) or d.reserves.get(n,false) or not e.objective_at(start).is_empty():continue
+  if d.garrisons.has(n) or d.guards.has(n) or d.battery_screens.has(n) or d.nieder_support.has(n) or d.reserves.get(n,false) or not e.objective_at(start).is_empty():continue
   if d.needs_withdrawal(e,n,start) or not targets(e,n).is_empty():continue
   var ap=int(u.ap);var cover=float(e.pack.terrains[e.pack.map.tiles[start]].fire_received);var risk=d.encirclement_risk(e,n,start);var pressure=incoming_fire(e,n)
   for cell in e.neighbours(start):

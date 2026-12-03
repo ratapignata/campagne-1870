@@ -1,4 +1,5 @@
 extends RefCounted
+const Positions=preload("res://war_engine/ai/french_positions.gd")
 # V70: decisions from the sanitized observation. Native AP, LOS and movement
 # still decide every real action. These estimates add no defensive modifier.
 static func infantry(e,n: int) -> bool:
@@ -48,8 +49,9 @@ static func anchor(e,d,n: int) -> int:
 static func protect(e,d):
  # A local screen uses at most two spare formations; objective garrisons and
  # reserves already guarding a rear penetration retain their approved missions.
+ var lanes=Positions.battery_lanes(e)
  for n in d.origin_links:
-  if not e.artillery(n) or d.battery_screens.size()>=2:continue
+  if not e.artillery(n) or d.battery_screens.size()>=3:continue
   var pos=int(d.origin_links[n].pos);var closest=-1;var distance=100
   for j in d.threats:
    if e.headquarters(j) or e.artillery(j):continue
@@ -60,7 +62,7 @@ static func protect(e,d):
   for ally in d.assignments:
    if d.garrisons.has(ally) or d.guards.has(ally) or d.battery_screens.has(ally) or not infantry(e,ally) or not e.can_act(ally):continue
    var u=e.state.units[ally];var cell=e.unit_cell(u)
-   if not u.get("supply_ok",true) or not u.get("command_ok",true) or not e.objective_at(cell).is_empty():continue
+   if u.get("entrenched",false) or not u.get("supply_ok",true) or not u.get("command_ok",true) or not e.objective_at(cell).is_empty():continue
    var gap=e.distance(cell,pos)
    if gap>3:continue
    var score=gap*10-(5 if d.reserves.get(ally,false) else 0)
@@ -70,6 +72,7 @@ static func protect(e,d):
   var reachable=e.reach(chosen)
   for cell in reachable.costs:
    if e.distance(cell,pos)!=1 or e.distance(cell,closest)>=distance or e.unit_at(cell)>=0 and cell!=start:continue
+   if not Positions.retains_lanes(e,chosen,cell,lanes):continue
    var score=100.0-float(reachable.costs[cell])*4.0-float(e.pack.terrains[e.pack.map.tiles[cell]].fire_received)*20.0
    if score>value:value=score;destination=cell
   if destination>=0:

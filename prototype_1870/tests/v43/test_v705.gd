@@ -1,7 +1,7 @@
 extends "res://tests/v43/test_v701.gd"
-const Reference704=preload("res://tests/reference_v704/tactical_ai.gd")
+const Reference75=preload("res://tests/reference_v75/tactical_ai.gd")
 func former():
- var brain=Reference704.new();brain.profiles=profiles;return brain
+ var brain=Reference75.new();brain.profiles=profiles;return brain
 func _initialize():
  data=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/regimental_trial_v43.json"));profiles=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles.json"))
  var cases=[]
@@ -21,7 +21,7 @@ func _initialize():
    for step in range(6 if index<5 else 1):
     var view=observed(e);var before=view.duplicate(true);var old_view=view.duplicate(true);old_view.state.ai_difficulty="hard"
     var expected=reference.choose(old_view);var action=current.choose(view)
-    check(action==expected and current.relocation==reference.relocation,"French Normal exactly reproduces V70.4 Hard order and continuation")
+    check(action==expected and current.relocation==reference.relocation,"French Normal exactly reproduces V75 Hard order and continuation")
     check(view==before and dispatch(e,action) and e.validate(e.state),"Normal order is native-legal and planning does not mutate observation")
     check(e.state.ai_difficulty=="medium","native game and save difficulty remain Normal")
     if current.relocation.get("kind","")=="rifle_lane":lane_observed=true
@@ -30,7 +30,7 @@ func _initialize():
  var changed=bot();changed.profiles=profiles.duplicate(true);changed.profiles.hard.fire=9999
  var e=small(["fr_9","pru_36","qg_fr_Pellé"],[[11,5],[11,8],[10,2]]);e.pack.map.tiles[e.unit_cell(e.state.units[0])]="village"
  var view=observed(e);view.state.ai_difficulty="medium";var ref_view=view.duplicate(true);ref_view.state.ai_difficulty="hard"
- check(changed.choose(view)==former().choose(ref_view) and changed.french_normal_brain.profiles==profiles,"future Hard settings cannot alter frozen V70.4 Normal")
+ check(changed.choose(view)==former().choose(ref_view) and changed.french_normal_brain.profiles==profiles,"future Hard settings cannot alter frozen V75 Normal")
  for side in [0,1]:
   for mode in ["medium","hard"]:
    if side==0:continue # V75 deliberately strengthens French Hard; Normal parity is verified above.
@@ -43,11 +43,11 @@ func _initialize():
     for n in range(e.state.units.size()):
      if int(e.state.units[n].side)!=side:known.append(n)
     view=e.observation(side,known);var before=view.duplicate(true);var a=current.choose(view);var b=reference.choose(view)
-    check(a==b and current.relocation==reference.relocation and view==before,"both Prussian policies retain V70.4 decisions")
+    check(a==b and current.relocation==reference.relocation and view==before,"both Prussian policies retain V75 decisions")
     check(dispatch(e,a) and e.validate(e.state),"preserved policy uses native actions")
     if a.kind=="end":break
  e=Rules.new(data);e.new_game(1,"medium");var store=Store.new("user://v705.json","v705");var loaded=Rules.new(data)
  check(store.save_game(e) and store.load_game(loaded) and e.state==loaded.state,"Normal mode and complete state survive save/load")
  var a=bot().choose(e.observation(0));var b=bot().choose(loaded.observation(0))
  check(a==b,"resumed Normal game chooses the same order")
- print("V70.5 NORMAL V70.4 ",checks-failures,"/",checks);quit(1 if failures else 0)
+ print("V70.5 NORMAL V75 ",checks-failures,"/",checks);quit(1 if failures else 0)

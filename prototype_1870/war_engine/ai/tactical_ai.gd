@@ -1,12 +1,14 @@
 extends RefCounted
 # Decisions consume a sanitized observation only. No access to the live engine.
 const Rules=preload("res://war_engine/ai/planning_engine.gd")
+const FrenchCounter=preload("res://war_engine/ai/french_counterattacks.gd")
+const FrenchNiederwald=preload("res://war_engine/ai/french_niederwald.gd")
 const FrenchPrepared=preload("res://war_engine/ai/french_prepared_defence.gd")
 const FrenchSectorPlan=preload("res://war_engine/ai/french_sector_plan.gd")
 const FrenchFirePlan=preload("res://war_engine/ai/french_fire_plan.gd")
 const FrenchBatteries=preload("res://war_engine/ai/french_batteries.gd")
 const FrenchArtillery=preload("res://war_engine/ai/french_artillery.gd")
-const FrenchNormal704=preload("res://war_engine/ai/v704_normal_ai.gd")
+const FrenchNormal75=preload("res://war_engine/ai/v75_normal_ai.gd")
 const FrenchDefence=preload("res://war_engine/ai/french_defence.gd")
 const Normal4311=preload("res://war_engine/ai/v4311_ai.gd")
 const Legacy=preload("res://war_engine/ai/legacy_ai.gd")
@@ -35,12 +37,12 @@ var hard_defensive=false
 var defence
 func choose(view: Dictionary) -> Dictionary:
 	var difficulty=str(view.state.get("ai_difficulty","legacy"))
-	# French Normal is the frozen V70.4 Hard policy.
+	# French Normal is the frozen V75 Hard policy.
 	# Prussian Normal retains its V43.11 policy below. No rule or stat override.
 	if difficulty=="medium" and int(view.state.side)==0 and str(view.pack.id)=="regimental_trial_v43":
 		if french_normal_brain==null:
-			french_normal_brain=FrenchNormal704.new()
-			french_normal_brain.profiles=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles_v704.json"))
+			french_normal_brain=FrenchNormal75.new()
+			french_normal_brain.profiles=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles_v75.json"))
 		french_normal_brain.relocation=relocation.duplicate(true)
 		var french_view=view.duplicate(true);french_view.state.ai_difficulty="hard"
 		var decision=french_normal_brain.choose(french_view)
@@ -85,6 +87,8 @@ func choose(view: Dictionary) -> Dictionary:
 	var continuation=continue_relocation(e)
 	if not continuation.is_empty():return continuation
 	if hard_defensive:
+		var counter=FrenchCounter.choose(e,defence,self,true)
+		if not counter.is_empty():return counter_order(e,counter)
 		var battery_order=FrenchSectorPlan.evacuate_gun(e,defence)
 		if not battery_order.is_empty():
 			if battery_order.kind=="limber":
@@ -93,8 +97,14 @@ func choose(view: Dictionary) -> Dictionary:
 			return battery_order
 		battery_order=FrenchArtillery.choose(e,defence,true)
 		if not battery_order.is_empty():return battery_order
+		counter=FrenchCounter.choose(e,defence,self)
+		if not counter.is_empty():return counter_order(e,counter)
 		var escort=FrenchSectorPlan.cover_battery(e,defence)
 		if not escort.is_empty():return escort
+		var wood_garrison=FrenchNiederwald.occupy(e,defence)
+		if not wood_garrison.is_empty():return wood_garrison
+		var wood_support=FrenchNiederwald.support_order(e,defence)
+		if not wood_support.is_empty():return wood_support
 		var occupation=FrenchSectorPlan.occupy_woerth(e,defence)
 		if not occupation.is_empty():return occupation
 		# Free an existing cannon lane before its infantry screen spends AP.
@@ -353,12 +363,24 @@ func choose(view: Dictionary) -> Dictionary:
 		relocation={"kind":"assault_approach","unit":action.unit,"target":ranked[0].assault_target,"path":action.path.duplicate(),"turn":e.state.turn,"side":e.state.side,"ap":int(e.state.units[n].ap)-cost}
 	return action
 
+func counter_order(e,action: Dictionary) -> Dictionary:
+	if action.kind=="move":
+		var n=e.unit_index(action.unit);var target=str(action.counter_target);action.erase("counter_target")
+		relocation={"kind":"defensive_counter","unit":action.unit,"target":target,"path":action.path.duplicate(),"turn":e.state.turn,"side":e.state.side,"ap":int(e.state.units[n].ap)-e.path_cost(action.path,n)}
+	return action
+
 func continue_relocation(e) -> Dictionary:
 	if relocation.is_empty():return {}
 	var plan=relocation;relocation={}
 	var n=e.unit_index(str(plan.unit))
 	if n<0 or not e.can_act(n) or int(e.state.turn)!=int(plan.turn) or int(e.state.side)!=int(plan.side):return {}
 	var u=e.state.units[n]
+	if str(plan.get("kind",""))=="defensive_counter":
+		var target=e.unit_index(str(plan.target))
+		if not hard_defensive or not u.get("command_ok",true) or not u.get("supply_ok",true) or target<0 or e.unit_cell(u)!=int(plan.path[-1]) or int(u.ap)!=int(plan.ap) or e.assault_status(n,target)!="ok" or defence.needs_withdrawal(e,n,e.unit_cell(u)) or FrenchCounter.relevance(e,defence,target)<=0:return {}
+		var dug=bool(u.get("entrenched",false));u.entrenched=false;var forecast=assault_forecast(e,n,target);u.entrenched=dug
+		if float(forecast.ratio)>=float(forecast.minimum) and float(forecast.response)+e.defence_power_against(target,n)*float(e.pack.rules.assault.loss_rate)<=float(u.strength)*0.25:return {"kind":"assault","unit":u.id,"target":e.state.units[target].id}
+		return {}
 	if str(plan.get("kind",""))=="assault_approach":
 		var target=e.unit_index(str(plan.target))
 		if not (hard_offensive or hard_defensive and target>=0 and defence.rear_targets.has(target)) or target<0 or e.unit_cell(u)!=int(plan.path[-1]) or int(u.ap)!=int(plan.ap) or e.assault_status(n,target)!="ok":return {}
@@ -376,6 +398,7 @@ func continue_relocation(e) -> Dictionary:
 	var dest=int(plan.path[-1]);var reach=e.reach(n)
 	if not reach.costs.has(dest) or e.unit_at(dest)>=0:return {}
 	if hard_defensive and defence.encirclement_risk(e,n,dest)>defence.encirclement_risk(e,n,e.unit_cell(u)):return {}
+	if hard_defensive and e.artillery(n) and defence.battery_exposed(e,n,dest):return {}
 	var path=[dest]
 	while reach.parents.has(path[0]):path.push_front(reach.parents[path[0]])
 	if path.size()<2:return {}

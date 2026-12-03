@@ -4,6 +4,7 @@ const Planning=preload("res://war_engine/ai/planning_engine.gd")
 const Defence=preload("res://war_engine/ai/french_defence.gd")
 const Links=preload("res://war_engine/core/support.gd")
 const Reference=preload("res://tests/reference_v704/tactical_ai.gd")
+const NormalV75=preload("res://tests/reference_v75/tactical_ai.gd")
 func former():
  var a=Reference.new();a.profiles=profiles;return a
 func _initialize():
@@ -70,7 +71,7 @@ func _initialize():
  var world=Rules.new(data);world.new_game(1,"hard");var twin=Rules.new(data,world.state.duplicate(true));twin.normalize()
  twin.state.units[twin.unit_index("pru_55")].cell=[29,19];world.refresh_intel();twin.refresh_intel()
  check(world.observation(0)==twin.observation(0) and bot().choose(world.observation(0))==bot().choose(twin.observation(0)),"French V75 decisions cannot depend on hidden enemy locations")
- # Frozen Normal is the independent V70.4 reference, not a weakened V75.
+ # Normal now uses the independent V75 reference; Prussian policies remain unchanged.
  for side in [0,1]:
   for mode in ["medium","hard"]:
    if side==0 and mode=="hard":continue
@@ -78,7 +79,7 @@ func _initialize():
     e=small(["art_fr_Pellé0","fr_7","pru_36","pru_37","qg_fr_Pellé","qg_pr_Sandrart"],[[10,5],[11,5],[10,8],[12,8],[9,2],[11,12]])
     e.state.side=side;e.state.ai_difficulty=mode;e.state.ai_style=style;e.state.units[0].deployed=true
     for u in e.state.units:u.done=false
-    brain=bot();var reference=former()
+    brain=bot();var reference=NormalV75.new();reference.profiles=profiles
     for step in range(6):
      var known=[]
      for n in range(e.state.units.size()):
@@ -86,7 +87,7 @@ func _initialize():
      view=e.observation(side,known);stamp=view.duplicate(true);var ref_view=view.duplicate(true)
      if side==0:ref_view.state.ai_difficulty="hard"
      action=brain.choose(view);var expected=reference.choose(ref_view)
-     check(action==expected and brain.relocation==reference.relocation and view==stamp,"Normal France and both Prussian modes retain exact V70.4 decisions")
+     check(action==expected and brain.relocation==reference.relocation and view==stamp,"Normal France retains V75 and both Prussian modes remain unchanged")
      check(dispatch(e,action) and e.validate(e.state),"preserved policy executes unchanged native rules")
      if action.kind=="end":break
  print("V75 PREPARED FRENCH DEFENCE ",checks-failures,"/",checks);quit(1 if failures else 0)

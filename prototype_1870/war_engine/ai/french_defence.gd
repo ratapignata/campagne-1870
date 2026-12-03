@@ -1,4 +1,6 @@
 extends RefCounted
+const BatterySafety=preload("res://war_engine/ai/french_battery_safety.gd")
+const Niederwald=preload("res://war_engine/ai/french_niederwald.gd")
 const Sector=preload("res://war_engine/ai/french_sector_plan.gd")
 const Batteries=preload("res://war_engine/ai/french_batteries.gd")
 const Prepared=preload("res://war_engine/ai/french_prepared_defence.gd")
@@ -23,8 +25,10 @@ var threats: Array=[]
 var origin_links: Dictionary={}
 var projected_escape: Dictionary={}
 var corridor_alerts: Dictionary={}
+var nieder_support: Dictionary={}
+var nieder_threats: Dictionary={}
 func prepare(e,links: Dictionary={}):
- assignments={};reserves={};priorities={};nearest={};goals=e.objective_definitions();garrisons={};projected_escape={};corridor_alerts={}
+ assignments={};reserves={};priorities={};nearest={};goals=e.objective_definitions();garrisons={};projected_escape={};corridor_alerts={};nieder_support={};nieder_threats={}
  assault_zones={};networks=links;blockers={};exits={};risks={};threats=[];origin_links={};rear_targets={};guards={};battery_screens={}
  if not networks.is_empty():
   blockers=Support.link_blockers(e,int(e.state.side))
@@ -89,6 +93,7 @@ func prepare(e,links: Dictionary={}):
  protect_rear(e)
  intercept_penetrations(e)
  Batteries.protect(e,self)
+ Niederwald.prepare(e,self)
 
 # These are planning estimates from observed enemies, not changes to ZOC,
 # logistics or movement. The caller still uses reach()/step_cost() for each order.
@@ -157,6 +162,7 @@ func needs_withdrawal(e,n: int,pos: int) -> bool:
  var threshold=2.5;var objective=e.objective_at(pos)
  var u=e.state.units[n]
  if e.headquarters(n) and Prepared.assault_danger(e,self,pos):return true
+ if Niederwald.holding_supported(e,self,n,pos):return false
  if corridor_alerts.has(n) and Prepared.projected_exits(e,self,n,pos)<=1:return true
  if e.artillery(n) and battery_exposed(e,n,pos):return true
  var at_origin=not origin_links.has(n) or int(origin_links[n].pos)==pos
@@ -265,6 +271,7 @@ func movement(e,n: int,start: int,dest: int,anchor: int,current_fire: float,next
  score+=escape_value
  if u.get("entrenched",false) and not restores_link and not withdrawing:score-=70.0
  if next_fire>0 and current_fire<=0:score+=40.0
+ if nieder_support.has(n):score+=float(e.distance(start,nieder_support[n])-e.distance(dest,nieder_support[n]))*70.0
  if battery_screens.has(n):score+=float(e.distance(start,battery_screens[n])-e.distance(dest,battery_screens[n]))*90.0
  if e.artillery(n) and not withdrawing:
   score+=Batteries.position_value(e,self,n,dest)-Batteries.position_value(e,self,n,start)
@@ -282,6 +289,7 @@ func movement(e,n: int,start: int,dest: int,anchor: int,current_fire: float,next
  return score
 func target_value(e,n: int,j: int) -> float:
  var pos=e.unit_cell(e.state.units[j]);var value=25.0
+ if nieder_threats.has(j):value+=30.0
  for objective in goals:
   var d=e.distance(pos,e.objective_cell(objective))
   if d<=3:value=maxf(value,25.0+float(objective.points)*(4-d)*12.0)
@@ -336,7 +344,11 @@ func intercept_penetrations(e):
    if score<best:best=score;selected=n
   if selected>=0:guards[selected]=target;assignments[selected]=target;reserves[selected]=false;assigned_strength+=float(e.state.units[selected].strength)
 
+func battery_route_exposure(e,n: int,path: Array) -> int:
+ return BatterySafety.route_exposure(e,self,n,path)
+
 func battery_exposed(e,n: int,pos: int) -> bool:
+ if BatterySafety.assault_exposed(e,self,n,pos) or BatterySafety.lethal_fire(e,self,n,pos):return true
  if Batteries.urgent(e,self,n,pos):return true
  # A nearby screen is not a wall: infantry can use a different legal road
  # approach and assault within four PA. Check actual reachable approaches.

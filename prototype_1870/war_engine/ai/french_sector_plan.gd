@@ -47,9 +47,11 @@ static func evacuate_gun(e,d) -> Dictionary:
    for ally in d.origin_links:
     if ally!=n and not e.headquarters(ally) and not e.artillery(ally) and e.state.units[ally].morale!="routed" and e.distance(cell,int(d.origin_links[ally].pos))<=3:supported=true;break
    if not supported:continue
+   var order=move_order(e,n,cell,reach);var exposure=d.battery_route_exposure(e,n,order.path)
+   if exposure<0:continue
    var c=e.cell(cell);e.set_planning_cell(n,[c.x,c.y]);u.deployed=true;u.ap=e.max_ap(n);u.done=false
    var fire_value=FirePlan.lane_value(e,n)
-   var score=(180.0+fire_value*3.0 if fire_value>0 else 0.0)-float(reach.costs[cell])*16.0-float(e.distance(start,cell))*18.0
+   var score=(180.0+fire_value*3.0 if fire_value>0 else 0.0)-float(exposure)*25.0-float(reach.costs[cell])*16.0-float(e.distance(start,cell))*18.0
    score+=(1.0-float(e.pack.terrains[e.pack.map.tiles[cell]].fire_received))*35.0
    # Height helps only when it produces a real lane. A safe emergency escape
    # remains possible when no reachable firing position exists.

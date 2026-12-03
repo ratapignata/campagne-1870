@@ -18,8 +18,9 @@ func _initialize():
  action=brain.choose(observed(e))
  check(action.kind=="entrench" and action.unit=="fr_9" and dispatch(e,action),"new village garrison really fortifies using the existing action")
  check(e.state.units[0].entrenched and e.state.objective_owners.elsasshausen==0,"fortification and ownership remain native")
- # A spare screen moves through the native engine while retaining a rifle volley.
- e=small(["art_fr_Pellé0","fr_8","fr_7","fr_9","fr_14","pru_36","qg_fr_Pellé"],[[12,6],[12,5],[11,5],[13,10],[18,6],[14,6],[9,2]])
+ # V76: a three-hex threat allows a lateral screen which retains the gun lane.
+ # The two-hex blocking-screen case is tested separately as a refusal.
+ e=small(["art_fr_Pellé0","fr_8","fr_7","fr_9","fr_14","pru_36","qg_fr_Pellé"],[[12,6],[12,5],[11,5],[13,10],[18,6],[15,6],[9,2]])
  e.state.units[0].deployed=true;e.state.units[1].done=false
  view=observed(e);var screen_plan=Planning.new(view.pack,view.state);var screen_def=Defence.new();screen_def.prepare(screen_plan,Links.strict_networks(screen_plan,0));action=Sector.cover_battery(screen_plan,screen_def)
  check(action.kind=="move" and action.unit=="fr_8" and dispatch(e,action),"spare infantry actually takes its assigned battery-screen position")
@@ -88,7 +89,7 @@ func _initialize():
    e=small(["fr_9","fr_7","qg_fr_Pellé","pru_36","pru_37","qg_pr_Sandrart"],[[13,9],[11,5],[11,3],[13,11],[14,11],[13,14]])
    e.state.side=side;e.state.ai_difficulty=mode
    for u in e.state.units:u.done=false
-   var current=bot();var previous=load("res://tests/reference_v704/tactical_ai.gd").new() if side==0 else Reference701.new();previous.profiles=profiles
+   var current=bot();var previous=load("res://tests/reference_v75/tactical_ai.gd").new() if side==0 else Reference701.new();previous.profiles=profiles
    for step in range(8):
     var seen=[]
     for n in range(e.state.units.size()):
@@ -96,7 +97,7 @@ func _initialize():
     view=e.observation(side,seen);var stamp=view.duplicate(true);var reference_view=view.duplicate(true)
     if side==0:reference_view.state.ai_difficulty="hard"
     var expected=previous.choose(reference_view);action=current.choose(view)
-    check(action==expected and current.relocation==previous.relocation and view==stamp,"selected V70.4 French Normal / preserved Prussian policy and relocation state")
+    check(action==expected and current.relocation==previous.relocation and view==stamp,"selected V75 French Normal / preserved Prussian policy and relocation state")
     check(dispatch(e,action) and e.validate(e.state),"preserved policy executes a real legal order")
     if action.kind=="end":break
  var world=Rules.new(data);world.new_game(1,"hard");var twin=Rules.new(data);twin.state=world.state.duplicate(true);twin.state.units[twin.unit_index("pru_55")].cell=[29,19];twin.refresh_intel();world.refresh_intel()
