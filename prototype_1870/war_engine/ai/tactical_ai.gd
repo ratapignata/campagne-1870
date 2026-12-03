@@ -212,6 +212,9 @@ func choose(view: Dictionary) -> Dictionary:
 		if hard_defensive and not withdrawing and e.entrench_status(n)=="ok" and defence.prepared_position(e,n,start,goal):
 			offer({"kind":"entrench","unit":u.id},290.0 if e.formation(n)!="column" else 200.0)
 		if ready_battery:continue
+		# Keep a safe productive gun in place even after its firing AP are spent.
+		# No cooldown or immunity: each new observation rechecks real danger.
+		if hard_defensive and e.artillery(n) and not withdrawing and best_fire(e,n,true)>0:continue
 		# The objective's garrison stays in place; other troops can support it.
 		var clear_entry=false
 		if hard_planning and e.enemy_distance(n,start)>2:

@@ -164,7 +164,11 @@ func needs_withdrawal(e,n: int,pos: int) -> bool:
  if e.headquarters(n) and Prepared.assault_danger(e,self,pos):return true
  if Niederwald.holding_supported(e,self,n,pos):return false
  if corridor_alerts.has(n) and Prepared.projected_exits(e,self,n,pos)<=1:return true
- if e.artillery(n) and battery_exposed(e,n,pos):return true
+ if e.artillery(n):
+  if battery_exposed(e,n,pos):return true
+  # Do not let a generic proximity score override a safe gun position.
+  # Real enclosure and loss of both liaisons still release the battery.
+  if not u.get("encircled",false) and (u.get("command_ok",true) or u.get("supply_ok",true)):return false
  var at_origin=not origin_links.has(n) or int(origin_links[n].pos)==pos
  if at_origin and not objective.is_empty() and e.objective_owner(objective)==int(e.state.side) and u.get("command_ok",true) and u.get("supply_ok",true) and not u.get("encircled",false):
   if int(objective.points)>=3 or safe_exits(e,n,pos)>=2:return false
@@ -344,18 +348,16 @@ func intercept_penetrations(e):
    if score<best:best=score;selected=n
   if selected>=0:guards[selected]=target;assignments[selected]=target;reserves[selected]=false;assigned_strength+=float(e.state.units[selected].strength)
 
+func battery_needs_shelter(e,n: int,pos: int) -> bool:
+ return BatterySafety.needs_shelter(e,n,pos)
+
+func battery_clearance(e,n: int,pos: int) -> int:
+ return BatterySafety.clearance(e,self,n,pos)
+
 func battery_route_exposure(e,n: int,path: Array) -> int:
  return BatterySafety.route_exposure(e,self,n,path)
 
+# V77: proximity is an alert, not evidence that an assault can be paid.
+# Retain the native power/approach test, including weakened regiments.
 func battery_exposed(e,n: int,pos: int) -> bool:
- if BatterySafety.assault_exposed(e,self,n,pos) or BatterySafety.lethal_fire(e,self,n,pos):return true
- if Batteries.urgent(e,self,n,pos):return true
- # A nearby screen is not a wall: infantry can use a different legal road
- # approach and assault within four PA. Check actual reachable approaches.
- for j in threats:
-  var foe=e.state.units[j]
-  if e.headquarters(j) or e.artillery(j) or e.cavalry(j) or float(foe.strength)<float(foe.initial_strength)*0.45:continue
-  if e.distance(pos,e.unit_cell(foe))>3:continue
-  if not assault_zones.has(j):assault_zones[j]=Sector.assault_zone(e,j)
-  if assault_zones[j].has(pos):return true
- return false
+ return BatterySafety.assault_exposed(e,self,n,pos) or BatterySafety.lethal_fire(e,self,n,pos)

@@ -33,7 +33,9 @@ static func evacuate_gun(e,d) -> Dictionary:
  var best={};var value=-INF
  for n in d.origin_links:
   var u=e.state.units[n];var start=e.unit_cell(u)
-  if not e.can_act(n) or not e.artillery(n) or u.morale=="routed" or not d.battery_exposed(e,n,start):continue
+  if not e.can_act(n) or not e.artillery(n) or u.morale=="routed":continue
+  var urgent=d.battery_exposed(e,n,start);var shelter=d.battery_needs_shelter(e,n,start)
+  if not urgent and not shelter:continue
   var ap=int(u.ap);var deployed=bool(u.deployed);var done=bool(u.done)
   var limber=int(e.weapon(n).deployment_ap) if deployed else 0
   if ap<=limber:continue
@@ -41,6 +43,10 @@ static func evacuate_gun(e,d) -> Dictionary:
   var reach=e.reach(n)
   for cell in reach.costs:
    if cell==start or e.unit_at(cell)>=0 or d.battery_exposed(e,n,cell):continue
+   if shelter and not urgent:
+    if float(e.pack.terrains[e.pack.map.tiles[cell]].fire_received)>0.65:continue
+    var rear=int(e.pack.rules.support.rear_rows[int(e.state.side)])
+    if absi(e.cell(cell).y-rear)>absi(e.cell(start).y-rear):continue
    var links=Support.strict_report(e,n,d.networks,cell) if not d.networks.is_empty() else {}
    if not links.is_empty() and (not links.supply_ok or links.encircled or d.origin_links[n].command_ok and not links.command_ok):continue
    var supported=false
@@ -52,6 +58,12 @@ static func evacuate_gun(e,d) -> Dictionary:
    var c=e.cell(cell);e.set_planning_cell(n,[c.x,c.y]);u.deployed=true;u.ap=e.max_ap(n);u.done=false
    var fire_value=FirePlan.lane_value(e,n)
    var score=(180.0+fire_value*3.0 if fire_value>0 else 0.0)-float(exposure)*25.0-float(reach.costs[cell])*16.0-float(e.distance(start,cell))*18.0
+   # Leave a buffer, not merely the first hex outside today's assault zone.
+   # Keep the existing route/cost penalties so unnecessarily long retreats
+   # remain unattractive. Prefer setup now when the budget permits it.
+   if fire_value>0:
+    score+=float(d.battery_clearance(e,n,cell))*20.0
+    if load("res://war_engine/ai/french_batteries.gd").screen(e,d,n,cell):score+=35.0
    score+=(1.0-float(e.pack.terrains[e.pack.map.tiles[cell]].fire_received))*35.0
    # Height helps only when it produces a real lane. A safe emergency escape
    # remains possible when no reachable firing position exists.

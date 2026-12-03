@@ -184,7 +184,9 @@ static func relocation(e,d) -> Dictionary:
    if not shots.is_empty() and safe(e,d,n,cell):
     found_lane=true
     var setup_now=original_ap-limber-int(reach.costs[cell])>=setup
-    var score=10000.0+lane_value(e,n)*3.0+minf(3,shots.size())*15.0-float(reach.costs[cell])*12.0+(45.0 if setup_now else 0.0)+Batteries.position_value(e,d,n,cell)*0.25
+    # Choose a useful first firing position with room for the enemy's
+    # advance, rather than deploying on the edge of its assault reach.
+    var score=10000.0+lane_value(e,n)*3.0+minf(3,shots.size())*15.0-float(reach.costs[cell])*12.0+(45.0 if setup_now else 0.0)+Batteries.position_value(e,d,n,cell)*0.25+float(d.battery_clearance(e,n,cell))*20.0
     if score>best_score:
      best_score=score;best=order(e,n,start,cell,reach,original_deployed)
    e.set_planning_cell(n,[e.cell(start).x,e.cell(start).y]);u.ap=original_ap-limber-reserve;u.deployed=false;u.done=original_done

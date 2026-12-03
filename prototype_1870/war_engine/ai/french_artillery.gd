@@ -7,7 +7,7 @@ static func choose(e,defence,urgent_fire: bool=false) -> Dictionary:
  for n in range(e.state.units.size()):
   if not e.can_act(n) or not e.artillery(n):continue
   var u=e.state.units[n];var start=e.unit_cell(u)
-  if u.morale=="routed" or defence.needs_withdrawal(e,n,start) or e.enemy_distance(n,start)<=1:continue
+  if u.morale=="routed" or defence.needs_withdrawal(e,n,start):continue
   var deployed=bool(u.deployed);var ap=int(u.ap);var done=bool(u.done)
   if not deployed:
    if ap<int(e.weapon(n).deployment_ap):continue
