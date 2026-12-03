@@ -363,4 +363,4 @@ func battery_route_exposure(e,n: int,path: Array) -> int:
 # V77: proximity is an alert, not evidence that an assault can be paid.
 # Retain the native power/approach test, including weakened regiments.
 func battery_exposed(e,n: int,pos: int) -> bool:
- return BatterySafety.assault_exposed(e,self,n,pos) or BatterySafety.lethal_fire(e,self,n,pos)
+ return BatterySafety.assault_exposed(e,self,n,pos) or BatterySafety.smallarms_exposed(e,self,n,pos) or BatterySafety.lethal_fire(e,self,n,pos)

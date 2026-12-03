@@ -62,7 +62,7 @@ static func evacuate_gun(e,d) -> Dictionary:
    # Keep the existing route/cost penalties so unnecessarily long retreats
    # remain unattractive. Prefer setup now when the budget permits it.
    if fire_value>0:
-    score+=float(d.battery_clearance(e,n,cell))*20.0
+    score+=float(d.battery_clearance(e,n,cell))*40.0
     if load("res://war_engine/ai/french_batteries.gd").screen(e,d,n,cell):score+=35.0
    score+=(1.0-float(e.pack.terrains[e.pack.map.tiles[cell]].fire_received))*35.0
    # Height helps only when it produces a real lane. A safe emergency escape

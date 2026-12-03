@@ -1,7 +1,7 @@
 extends "res://tests/v43/test_v76_batteries.gd"
 const Old76=preload("res://tests/reference_v76/tactical_ai.gd")
 func fixture():
- var e=small(["art_fr_Pellé0","fr_7","fr_9","fr_14","qg_fr_Pellé","pru_37"],[[10,5],[9,5],[13,10],[18,6],[9,2],[10,7]])
+ var e=small(["art_fr_Pellé0","fr_7","fr_9","fr_14","qg_fr_Pellé","pru_54"],[[10,5],[9,5],[13,10],[18,6],[9,2],[10,8]])
  # Actual impassable terrain, no fabricated AP or enemy movement allowance.
  for cell in e.neighbours(e.unit_cell(e.state.units[5])):e.pack.map.tiles[cell]="water"
  e.state.units[0].deployed=true
@@ -11,7 +11,7 @@ func old_bot():
 func _initialize():
  data=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/regimental_trial_v43.json"));profiles=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles.json"))
  var e=fixture();var view=observed(e);var before=view.duplicate(true);var former=old_bot().choose(view);var brain=bot();var action=brain.choose(view)
- check(former.kind=="limber" and action.kind=="fire" and action.unit=="art_fr_Pellé0","V76 false proximity alarm becomes a real V77 cannon shot")
+ check(former.kind=="limber" and action.kind=="fire" and action.unit=="art_fr_Pellé0","V76 false proximity alarm against blocked cavalry becomes a real V77 cannon shot")
  var foe=Rules.new(e.pack,e.state.duplicate(true));foe.state.side=1
  var reach=foe.reach(5);var approach=false
  for cell in reach.costs:
@@ -27,6 +27,15 @@ func _initialize():
  view=observed(e);before=view.duplicate(true);action=bot().choose(view)
  check(e.attack_power_against(5,0)<e.defence_power_against(0,5),"adjacent remnant has genuinely inferior native melee power")
  check(action.kind=="fire" and action.unit=="art_fr_Pellé0" and view==before and dispatch(e,action),"gun can fire at an inferior adjacent threat instead of an automatic limber")
+ # An infantry trapped across water can still shoot; never confuse it
+ # with blocked, non-firing cavalry when evaluating a battery position.
+ e=small(["art_fr_Pellé0","fr_7","fr_9","fr_14","qg_fr_Pellé","pru_37"],[[10,5],[9,5],[13,10],[18,6],[9,2],[10,7]])
+ for cell in e.neighbours(e.unit_cell(e.state.units[5])):e.pack.map.tiles[cell]="water"
+ e.state.units[0].deployed=true;view=observed(e);before=view.duplicate(true)
+ var rifle_plan=Planning.new(view.pack,view.state);var rifle_def=Defence.new();rifle_def.prepare(rifle_plan,Links.strict_networks(rifle_plan,0))
+ check(not Safety.assault_exposed(rifle_plan,rifle_def,0,rifle_plan.unit_cell(rifle_plan.state.units[0])) and Safety.smallarms_exposed(rifle_plan,rifle_def,0,rifle_plan.unit_cell(rifle_plan.state.units[0])),"blocked infantry assault does not remove a real two-hex Dreyse firing threat")
+ action=bot().choose(view)
+ check(action.kind=="limber" and view==before and dispatch(e,action),"battery retains a paid escape from substantial close rifle fire across water")
  # Full road approach remains urgent, including a wounded regiment.
  e=small(["art_fr_Pellé0","fr_7","fr_9","fr_14","qg_fr_Pellé","pru_37"],[[14,9],[11,5],[13,10],[18,6],[11,3],[13,11]])
  e.state.units[0].deployed=true;e.state.units[5].strength=800;e.state.units[5].casualties=2100

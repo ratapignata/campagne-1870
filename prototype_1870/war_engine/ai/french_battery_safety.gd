@@ -115,3 +115,21 @@ static func shelter_route(e,d,n: int,start: int,reach: Dictionary) -> Dictionary
   var score=100.0-float(full.costs[goal])*8.0+float(reach.costs[dest])*2.0+(1.0-float(e.pack.terrains[e.pack.map.tiles[goal]].fire_received))*30.0
   if score>value:value=score;best={"kind":"move","unit":e.state.units[n].id,"path":prefix}
  return best
+
+# A blocked assault route does not disable rifle fire across the river.
+# Keep a gun outside the actual firing reach of a substantial observed foot
+# formation; weak remnants do not automatically expel a stronger battery.
+static func smallarms_exposed(e,d,n: int,pos: int) -> bool:
+ var u=e.state.units[n];var start=e.unit_cell(u);var dug=bool(u.get("entrenched",false))
+ if pos!=start:
+  if e.unit_at(pos)>=0:return true
+  var c=e.cell(pos);e.set_planning_cell(n,[c.x,c.y]);u.entrenched=false
+ var danger=false
+ for j in d.threats:
+  if e.artillery(j) or e.headquarters(j) or e.cavalry(j) or not bool(e.weapon(j).get("can_fire",true)):continue
+  var enemy=e.unit_cell(e.state.units[j])
+  if e.distance(enemy,pos)>int(e.weapon(j).range) or e.attack_power_against(j,n)<e.defence_power_against(n,j):continue
+  if e.line_status(enemy,pos)=="ok":danger=true;break
+ if pos!=start:e.set_planning_cell(n,[e.cell(start).x,e.cell(start).y])
+ u.entrenched=dug
+ return danger
