@@ -1,0 +1,48 @@
+{
+  "version": "0.8.76",
+  "branch": "v76-france-difficile",
+  "baseline_V75_commit": "fbe7b0e6bac89a4ae8c8a0821b8f9f90c9a70722",
+  "source_commit": "87a703117ba2841709cc4f9c30c89871ad44fd5c",
+  "gameplay_commit": "46f6319",
+  "normal_france": "Frozen V75 Hard policy, seven modules and profiles",
+  "hard_france": "V76 local Niederwald support, battery escape safety and native paid counterattacks",
+  "prussian_policies": "Both unchanged",
+  "graphisme12_BD2": "Preserved byte for byte",
+  "native_rules": "Unchanged",
+  "apk": {
+    "file": "1870_V76_Graphisme12_BD2.apk",
+    "bytes": 89521736,
+    "sha256": "4f45fa53445fc442e63188806d32c246daff8e46d67aa4bedaeebd797d8d2e6f",
+    "package": "org.woerth1870.prototype.graphics2dexp",
+    "version": "0.8.76",
+    "code": 22,
+    "same_certificate_as_graphisme12": true,
+    "android_device_tested": false,
+    "emulator_tested": false,
+    "apk_zip_valid": true,
+    "zipalign_valid": true
+  },
+  "sources": {
+    "file": "1870_V76_Graphisme12_BD2_Sources.zip",
+    "bytes": 56482667,
+    "sha256": "4a03d9dcaebc1c0883bc26a1a8ef769d36e28c28de68aed3d3d2cd54ef8fba2b",
+    "every_member_matches_committed_sources": true,
+    "runtime_matches_cold_tested_archive_and_build": true,
+    "runtime_files_compared": 251
+  },
+  "tests": {
+    "godot": "4.5.1.stable.official.f62fdbde1",
+    "suites": 46,
+    "checks": 7293,
+    "menu_BD2_checks": 5,
+    "cached_V75_save_checks": 1310,
+    "technical_checks": 8608,
+    "new_V76_checks": 163,
+    "device_tested": false,
+    "emulator_tested": false
+  },
+  "cold_checks": 172,
+  "simulations": "Two new complete20-turn21-unit sectors, active French and fixed active Prussian V75, styles0/1 seed918536, compared with executed archived V75 references from identical initial states; one French-only T8 checkpoint with95declaredunits. No full95-unit battle or exact human replay.",
+  "remote_publication_performed": false,
+  "known_limit": "More shots not systematic; extra defensive native forecasts may increase calculation time; no Android device test."
+}
