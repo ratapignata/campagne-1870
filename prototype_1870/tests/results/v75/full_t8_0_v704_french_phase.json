@@ -1,0 +1,59 @@
+{
+  "policy": "v704",
+  "scenario": "full_t8",
+  "units": 95,
+  "starting_hash": "97b1e5c83986858860e28d70f477950c3e7e318f442bda60a74f92518ac464b8",
+  "French_phase_only": true,
+  "phase": {
+    "acting_units": 35,
+    "available_units": 44,
+    "cannon": 4,
+    "cannon_losses": 245,
+    "choose_ms": 394563,
+    "command_cut": 1,
+    "entrenched": 15,
+    "french": {
+      "batteries": 6,
+      "covered": 3,
+      "deployed_batteries": 4,
+      "double_cut": 0,
+      "entrenched": 11,
+      "hq": 5,
+      "living": 44,
+      "routed": 0,
+      "strength": 39056
+    },
+    "living_hqs": 5,
+    "losses": [
+      6494,
+      6365
+    ],
+    "objectives": {
+      "elsasshausen": 1,
+      "froeschwiller": 0,
+      "niederwald": 0
+    },
+    "orders": {
+      "end": 1,
+      "entrench": 8,
+      "fire": 19,
+      "formation": 2,
+      "limber": 1,
+      "move": 26,
+      "rally": 1,
+      "rest": 3,
+      "unused_ap_quarters": 233
+    },
+    "phase_ms": 460044,
+    "prisoners": [
+      0,
+      0
+    ],
+    "rifle": 15,
+    "rifle_losses": 838,
+    "side": 0,
+    "starting_ap_quarters": 692,
+    "turn": 8
+  },
+  "complete_95unit_battle": false
+}

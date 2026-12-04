@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "units": 95,
+  "fields_per_unit": [
+    "cell",
+    "strength",
+    "casualties",
+    "prisoners",
+    "ammo_level",
+    "morale",
+    "entrenched",
+    "formation"
+  ],
+  "same_positions_losses_morale_ammo_formations_objectives_scores": true,
+  "reference_public_trace": "tests/results/v70_1/v701_window.json",
+  "complete_chronological_window": "T2-T4",
+  "human_replay": false
+}

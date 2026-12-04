@@ -1,0 +1,900 @@
+{
+	"checks": 727,
+	"failures": 0,
+	"guns": [
+		{
+			"ammo_level": 0,
+			"ap_quarters": 0,
+			"cell": [
+				11,
+				7
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [
+				"pru_36"
+			],
+			"morale": "stable",
+			"orders": [
+				"deploy",
+				"fire"
+			],
+			"shots": 1,
+			"supply_ok": true,
+			"turn": 1,
+			"unit": "art_fr_Pellé0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 0,
+			"cell": [
+				14,
+				9
+			],
+			"command_ok": true,
+			"deployed": false,
+			"known_next_activation_targets": [
+				"pru_36",
+				"pru_37",
+				"pru_38"
+			],
+			"morale": "stable",
+			"orders": [
+				"move"
+			],
+			"shots": 0,
+			"supply_ok": true,
+			"turn": 1,
+			"unit": "art_fr_Raoult0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 4,
+			"cell": [
+				11,
+				7
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [
+				"pru_37",
+				"pru_38",
+				"pru_54"
+			],
+			"morale": "stable",
+			"orders": [
+				"fire"
+			],
+			"shots": 1,
+			"supply_ok": true,
+			"turn": 2,
+			"unit": "art_fr_Pellé0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 0,
+			"cell": [
+				14,
+				9
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [
+				"pru_37",
+				"pru_38"
+			],
+			"morale": "stable",
+			"orders": [
+				"deploy",
+				"fire"
+			],
+			"shots": 1,
+			"supply_ok": true,
+			"turn": 2,
+			"unit": "art_fr_Raoult0"
+		},
+		{
+			"ammo_level": 1,
+			"ap_quarters": 4,
+			"cell": [
+				11,
+				7
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [
+				"pru_37",
+				"pru_38",
+				"pru_39"
+			],
+			"morale": "stable",
+			"orders": [
+				"fire"
+			],
+			"shots": 1,
+			"supply_ok": true,
+			"turn": 3,
+			"unit": "art_fr_Pellé0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 4,
+			"cell": [
+				14,
+				9
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [
+				"pru_37",
+				"pru_38"
+			],
+			"morale": "stable",
+			"orders": [
+				"fire"
+			],
+			"shots": 1,
+			"supply_ok": true,
+			"turn": 3,
+			"unit": "art_fr_Raoult0"
+		},
+		{
+			"ammo_level": 1,
+			"ap_quarters": 4,
+			"cell": [
+				11,
+				7
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [
+				"pru_39"
+			],
+			"morale": "stable",
+			"orders": [
+				"fire"
+			],
+			"shots": 1,
+			"supply_ok": true,
+			"turn": 4,
+			"unit": "art_fr_Pellé0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 4,
+			"cell": [
+				13,
+				7
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [
+				"pru_36",
+				"pru_38"
+			],
+			"morale": "stable",
+			"orders": [
+				"limber",
+				"move",
+				"deploy",
+				"rest"
+			],
+			"shots": 0,
+			"supply_ok": true,
+			"turn": 4,
+			"unit": "art_fr_Raoult0"
+		},
+		{
+			"ammo_level": 1,
+			"ap_quarters": 4,
+			"cell": [
+				11,
+				7
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [
+				"pru_39"
+			],
+			"morale": "stable",
+			"orders": [
+				"fire"
+			],
+			"shots": 1,
+			"supply_ok": true,
+			"turn": 5,
+			"unit": "art_fr_Pellé0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 4,
+			"cell": [
+				13,
+				7
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [
+				"pru_36",
+				"pru_38"
+			],
+			"morale": "stable",
+			"orders": [
+				"fire"
+			],
+			"shots": 1,
+			"supply_ok": true,
+			"turn": 5,
+			"unit": "art_fr_Raoult0"
+		},
+		{
+			"ammo_level": 2,
+			"ap_quarters": 4,
+			"cell": [
+				11,
+				7
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [
+				"pru_39"
+			],
+			"morale": "stable",
+			"orders": [
+				"fire"
+			],
+			"shots": 1,
+			"supply_ok": true,
+			"turn": 6,
+			"unit": "art_fr_Pellé0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 4,
+			"cell": [
+				13,
+				7
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [
+				"pru_36",
+				"pru_38"
+			],
+			"morale": "stable",
+			"orders": [
+				"fire"
+			],
+			"shots": 1,
+			"supply_ok": true,
+			"turn": 6,
+			"unit": "art_fr_Raoult0"
+		},
+		{
+			"ammo_level": 2,
+			"ap_quarters": 4,
+			"cell": [
+				11,
+				7
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [
+				"pru_38",
+				"art_pr_Sandrart0"
+			],
+			"morale": "stable",
+			"orders": [
+				"fire"
+			],
+			"shots": 1,
+			"supply_ok": true,
+			"turn": 7,
+			"unit": "art_fr_Pellé0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 4,
+			"cell": [
+				14,
+				7
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [],
+			"morale": "stable",
+			"orders": [
+				"limber",
+				"move",
+				"deploy",
+				"rest"
+			],
+			"shots": 0,
+			"supply_ok": true,
+			"turn": 7,
+			"unit": "art_fr_Raoult0"
+		},
+		{
+			"ammo_level": 2,
+			"ap_quarters": 4,
+			"cell": [
+				11,
+				7
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [
+				"pru_36",
+				"pru_37",
+				"art_pr_Sandrart0"
+			],
+			"morale": "stable",
+			"orders": [
+				"fire"
+			],
+			"shots": 1,
+			"supply_ok": true,
+			"turn": 8,
+			"unit": "art_fr_Pellé0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 0,
+			"cell": [
+				16,
+				7
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [
+				"pru_37"
+			],
+			"morale": "stable",
+			"orders": [
+				"limber",
+				"move",
+				"deploy"
+			],
+			"shots": 0,
+			"supply_ok": true,
+			"turn": 8,
+			"unit": "art_fr_Raoult0"
+		},
+		{
+			"ammo_level": 2,
+			"ap_quarters": 0,
+			"cell": [
+				9,
+				6
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [],
+			"morale": "stable",
+			"orders": [
+				"limber",
+				"move",
+				"deploy"
+			],
+			"shots": 0,
+			"supply_ok": true,
+			"turn": 9,
+			"unit": "art_fr_Pellé0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 4,
+			"cell": [
+				16,
+				7
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [
+				"pru_36"
+			],
+			"morale": "stable",
+			"orders": [
+				"fire"
+			],
+			"shots": 1,
+			"supply_ok": true,
+			"turn": 9,
+			"unit": "art_fr_Raoult0"
+		},
+		{
+			"ammo_level": 1,
+			"ap_quarters": 4,
+			"cell": [
+				9,
+				6
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [
+				"pru_38"
+			],
+			"morale": "stable",
+			"orders": [
+				"fire"
+			],
+			"shots": 1,
+			"supply_ok": true,
+			"turn": 10,
+			"unit": "art_fr_Pellé0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 0,
+			"cell": [
+				16,
+				6
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [
+				"pru_36",
+				"pru_42"
+			],
+			"morale": "stable",
+			"orders": [
+				"limber",
+				"move",
+				"move",
+				"deploy"
+			],
+			"shots": 0,
+			"supply_ok": true,
+			"turn": 10,
+			"unit": "art_fr_Raoult0"
+		},
+		{
+			"ammo_level": 1,
+			"ap_quarters": 4,
+			"cell": [
+				8,
+				6
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [
+				"pru_37",
+				"pru_42"
+			],
+			"morale": "stable",
+			"orders": [
+				"limber",
+				"move",
+				"deploy",
+				"rest"
+			],
+			"shots": 0,
+			"supply_ok": true,
+			"turn": 11,
+			"unit": "art_fr_Pellé0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 4,
+			"cell": [
+				16,
+				6
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [
+				"pru_36",
+				"pru_38",
+				"pru_40"
+			],
+			"morale": "stable",
+			"orders": [
+				"fire"
+			],
+			"shots": 1,
+			"supply_ok": true,
+			"turn": 11,
+			"unit": "art_fr_Raoult0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 0,
+			"cell": [
+				8,
+				6
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [
+				"pru_37"
+			],
+			"morale": "stable",
+			"orders": [
+				"fire"
+			],
+			"shots": 1,
+			"supply_ok": true,
+			"turn": 12,
+			"unit": "art_fr_Pellé0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 4,
+			"cell": [
+				16,
+				6
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [
+				"pru_36",
+				"pru_38",
+				"pru_40"
+			],
+			"morale": "stable",
+			"orders": [
+				"fire"
+			],
+			"shots": 1,
+			"supply_ok": true,
+			"turn": 12,
+			"unit": "art_fr_Raoult0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 4,
+			"cell": [
+				7,
+				6
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [
+				"pru_36"
+			],
+			"morale": "stable",
+			"orders": [
+				"limber",
+				"move",
+				"deploy",
+				"rest"
+			],
+			"shots": 0,
+			"supply_ok": true,
+			"turn": 13,
+			"unit": "art_fr_Pellé0"
+		},
+		{
+			"ammo_level": 1,
+			"ap_quarters": 0,
+			"cell": [
+				17,
+				6
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [
+				"pru_38",
+				"pru_42"
+			],
+			"morale": "stable",
+			"orders": [
+				"limber",
+				"move",
+				"move",
+				"deploy"
+			],
+			"shots": 0,
+			"supply_ok": true,
+			"turn": 13,
+			"unit": "art_fr_Raoult0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 4,
+			"cell": [
+				7,
+				5
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [],
+			"morale": "stable",
+			"orders": [
+				"limber",
+				"move",
+				"deploy"
+			],
+			"shots": 0,
+			"supply_ok": true,
+			"turn": 14,
+			"unit": "art_fr_Pellé0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 0,
+			"cell": [
+				18,
+				7
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [
+				"pru_37",
+				"pru_42"
+			],
+			"morale": "stable",
+			"orders": [
+				"limber",
+				"move",
+				"deploy"
+			],
+			"shots": 0,
+			"supply_ok": true,
+			"turn": 14,
+			"unit": "art_fr_Raoult0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 0,
+			"cell": [
+				9,
+				5
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [],
+			"morale": "stable",
+			"orders": [
+				"limber",
+				"move",
+				"deploy"
+			],
+			"shots": 0,
+			"supply_ok": true,
+			"turn": 15,
+			"unit": "art_fr_Pellé0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 0,
+			"cell": [
+				19,
+				10
+			],
+			"command_ok": true,
+			"deployed": false,
+			"known_next_activation_targets": [],
+			"morale": "shaken",
+			"orders": [
+				"rally",
+				"move",
+				"move"
+			],
+			"shots": 0,
+			"supply_ok": true,
+			"turn": 15,
+			"unit": "art_fr_Raoult0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 0,
+			"cell": [
+				10,
+				6
+			],
+			"command_ok": true,
+			"deployed": false,
+			"known_next_activation_targets": [],
+			"morale": "stable",
+			"orders": [
+				"limber",
+				"move",
+				"move"
+			],
+			"shots": 0,
+			"supply_ok": false,
+			"turn": 16,
+			"unit": "art_fr_Pellé0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 0,
+			"cell": [
+				19,
+				8
+			],
+			"command_ok": true,
+			"deployed": false,
+			"known_next_activation_targets": [],
+			"morale": "stable",
+			"orders": [
+				"move"
+			],
+			"shots": 0,
+			"supply_ok": false,
+			"turn": 16,
+			"unit": "art_fr_Raoult0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 0,
+			"cell": [
+				8,
+				6
+			],
+			"command_ok": true,
+			"deployed": false,
+			"known_next_activation_targets": [
+				"pru_42"
+			],
+			"morale": "stable",
+			"orders": [
+				"move",
+				"move",
+				"move",
+				"move"
+			],
+			"shots": 0,
+			"supply_ok": true,
+			"turn": 17,
+			"unit": "art_fr_Pellé0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 0,
+			"cell": [
+				20,
+				8
+			],
+			"command_ok": true,
+			"deployed": false,
+			"known_next_activation_targets": [],
+			"morale": "stable",
+			"orders": [
+				"move",
+				"move"
+			],
+			"shots": 0,
+			"supply_ok": true,
+			"turn": 17,
+			"unit": "art_fr_Raoult0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 0,
+			"cell": [
+				7,
+				6
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [
+				"pru_42"
+			],
+			"morale": "stable",
+			"orders": [
+				"move",
+				"deploy",
+				"entrench"
+			],
+			"shots": 0,
+			"supply_ok": false,
+			"turn": 18,
+			"unit": "art_fr_Pellé0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 0,
+			"cell": [
+				19,
+				7
+			],
+			"command_ok": true,
+			"deployed": false,
+			"known_next_activation_targets": [],
+			"morale": "stable",
+			"orders": [
+				"move",
+				"move"
+			],
+			"shots": 0,
+			"supply_ok": false,
+			"turn": 18,
+			"unit": "art_fr_Raoult0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 4,
+			"cell": [
+				7,
+				6
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [
+				"pru_37",
+				"pru_40",
+				"pru_42"
+			],
+			"morale": "stable",
+			"orders": [
+				"fire"
+			],
+			"shots": 1,
+			"supply_ok": true,
+			"turn": 19,
+			"unit": "art_fr_Pellé0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 0,
+			"cell": [
+				17,
+				6
+			],
+			"command_ok": true,
+			"deployed": false,
+			"known_next_activation_targets": [
+				"pru_38",
+				"pru_40",
+				"pru_42"
+			],
+			"morale": "stable",
+			"orders": [
+				"move",
+				"move"
+			],
+			"shots": 0,
+			"supply_ok": true,
+			"turn": 19,
+			"unit": "art_fr_Raoult0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 4,
+			"cell": [
+				7,
+				6
+			],
+			"command_ok": true,
+			"deployed": true,
+			"known_next_activation_targets": [
+				"pru_36",
+				"pru_40",
+				"pru_42"
+			],
+			"morale": "shaken",
+			"orders": [
+				"fire"
+			],
+			"shots": 1,
+			"supply_ok": false,
+			"turn": 20,
+			"unit": "art_fr_Pellé0"
+		},
+		{
+			"ammo_level": 0,
+			"ap_quarters": 2,
+			"cell": [
+				15,
+				4
+			],
+			"command_ok": true,
+			"deployed": false,
+			"known_next_activation_targets": [
+				"pru_36",
+				"pru_40",
+				"pru_42"
+			],
+			"morale": "stable",
+			"orders": [
+				"move"
+			],
+			"shots": 0,
+			"supply_ok": false,
+			"turn": 20,
+			"unit": "art_fr_Raoult0"
+		}
+	]
+}

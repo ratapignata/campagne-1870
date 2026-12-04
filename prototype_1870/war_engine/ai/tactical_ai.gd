@@ -1,6 +1,14 @@
 extends RefCounted
 # Decisions consume a sanitized observation only. No access to the live engine.
 const Rules=preload("res://war_engine/ai/planning_engine.gd")
+const FrenchCounter=preload("res://war_engine/ai/french_counterattacks.gd")
+const FrenchNiederwald=preload("res://war_engine/ai/french_niederwald.gd")
+const FrenchPrepared=preload("res://war_engine/ai/french_prepared_defence.gd")
+const FrenchSectorPlan=preload("res://war_engine/ai/french_sector_plan.gd")
+const FrenchFirePlan=preload("res://war_engine/ai/french_fire_plan.gd")
+const FrenchBatteries=preload("res://war_engine/ai/french_batteries.gd")
+const FrenchArtillery=preload("res://war_engine/ai/french_artillery.gd")
+const FrenchNormal75=preload("res://war_engine/ai/v75_normal_ai.gd")
 const FrenchDefence=preload("res://war_engine/ai/french_defence.gd")
 const Normal4311=preload("res://war_engine/ai/v4311_ai.gd")
 const Legacy=preload("res://war_engine/ai/legacy_ai.gd")
@@ -21,6 +29,7 @@ var objective_pressure: Dictionary={}
 var enemy_screen: Dictionary={}
 var bridge_targets: Dictionary={}
 var normal_brain
+var french_normal_brain
 var operation_goals: Dictionary={}
 var hard_offensive=false
 var battery_targets: Dictionary={}
@@ -28,6 +37,17 @@ var hard_defensive=false
 var defence
 func choose(view: Dictionary) -> Dictionary:
 	var difficulty=str(view.state.get("ai_difficulty","legacy"))
+	# French Normal is the frozen V75 Hard policy.
+	# Prussian Normal retains its V43.11 policy below. No rule or stat override.
+	if difficulty=="medium" and int(view.state.side)==0 and str(view.pack.id)=="regimental_trial_v43":
+		if french_normal_brain==null:
+			french_normal_brain=FrenchNormal75.new()
+			french_normal_brain.profiles=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles_v75.json"))
+		french_normal_brain.relocation=relocation.duplicate(true)
+		var french_view=view.duplicate(true);french_view.state.ai_difficulty="hard"
+		var decision=french_normal_brain.choose(french_view)
+		relocation=french_normal_brain.relocation.duplicate(true)
+		return decision
 	# Normal is exactly the former V43.11 Hard policy, including relocation state.
 	if difficulty=="medium":
 		if normal_brain==null:
@@ -45,14 +65,69 @@ func choose(view: Dictionary) -> Dictionary:
 	hard_offensive=hard_planning and offensive and str(e.pack.id)=="regimental_trial_v43"
 	hard_defensive=hard_planning and not offensive and int(e.state.side)==0 and str(e.pack.id)=="regimental_trial_v43"
 	defence=null
-	if hard_defensive:defence=FrenchDefence.new();defence.prepare(e)
+	var networks={}
+	if hard_defensive:
+		networks=Support.strict_networks(e,int(e.state.side)) if e.strict_links() else {}
+		defence=FrenchDefence.new();defence.prepare(e,networks)
 	objective_pressure={};enemy_screen={};battery_targets={}
 	for j in range(e.state.units.size()):
 		if int(e.state.units[j].side)!=int(e.state.side) and e.state.units[j].morale!="routed":
 			var pos=e.unit_cell(e.state.units[j])
 			enemy_screen[pos]=6 if e.state.units[j].get("entrenched",false) else 3
+	if hard_defensive:
+		var protection=FrenchPrepared.headquarters_escape(e,defence)
+		if protection.is_empty():protection=FrenchPrepared.corridor_escape(e,defence)
+		if not protection.is_empty():
+			relocation={}
+			return protection
+		var rescue=FrenchSectorPlan.rescue(e,defence)
+		if not rescue.is_empty():
+			relocation={}
+			return rescue
 	var continuation=continue_relocation(e)
 	if not continuation.is_empty():return continuation
+	if hard_defensive:
+		var counter=FrenchCounter.choose(e,defence,self,true)
+		if not counter.is_empty():return counter_order(e,counter)
+		var battery_order=FrenchSectorPlan.evacuate_gun(e,defence)
+		if not battery_order.is_empty():
+			if battery_order.kind=="limber":
+				var gun=e.unit_index(battery_order.unit)
+				relocation={"unit":battery_order.unit,"path":battery_order.path.duplicate(),"turn":e.state.turn,"side":e.state.side,"ap":int(e.state.units[gun].ap)-int(e.weapon(gun).deployment_ap)}
+			return battery_order
+		battery_order=FrenchArtillery.choose(e,defence,true)
+		if not battery_order.is_empty():return battery_order
+		counter=FrenchCounter.choose(e,defence,self)
+		if not counter.is_empty():return counter_order(e,counter)
+		var escort=FrenchSectorPlan.cover_battery(e,defence)
+		if not escort.is_empty():return escort
+		var wood_garrison=FrenchNiederwald.occupy(e,defence)
+		if not wood_garrison.is_empty():return wood_garrison
+		var wood_support=FrenchNiederwald.support_order(e,defence)
+		if not wood_support.is_empty():return wood_support
+		var occupation=FrenchSectorPlan.occupy_woerth(e,defence)
+		if not occupation.is_empty():return occupation
+		# Free an existing cannon lane before its infantry screen spends AP.
+		battery_order=FrenchFirePlan.clear_lane(e,defence)
+		if not battery_order.is_empty():return battery_order
+		battery_order={}
+		if battery_order.is_empty():
+			var rifle_order=FrenchFirePlan.infantry_lane(e,defence)
+			if not rifle_order.is_empty():
+				var infantry=e.unit_index(rifle_order.unit)
+				var cost=e.step_cost(infantry,int(rifle_order.path[0]),int(rifle_order.path[-1]))
+				relocation={"kind":"rifle_lane","unit":rifle_order.unit,"path":rifle_order.path.duplicate(),"turn":e.state.turn,"side":e.state.side,"ap":int(e.state.units[infantry].ap)-cost}
+				return rifle_order
+		if battery_order.is_empty():battery_order=FrenchFirePlan.relocation(e,defence)
+		if not battery_order.is_empty():
+			if battery_order.kind=="limber":
+				var gun=e.unit_index(battery_order.unit)
+				relocation={"unit":battery_order.unit,"path":battery_order.path.duplicate(),"turn":e.state.turn,"side":e.state.side,"ap":int(e.state.units[gun].ap)-int(e.weapon(gun).deployment_ap)}
+			return battery_order
+		var preparation=FrenchPrepared.fortify(e,defence)
+		if not preparation.is_empty():return preparation
+		var volley=FrenchPrepared.rifle_volley(e,defence,settings)
+		if not volley.is_empty():return volley
 	operation_goals={}
 	if hard_offensive:
 		for k in range(e.state.units.size()):
@@ -67,11 +142,12 @@ func choose(view: Dictionary) -> Dictionary:
 	if hard_offensive:
 		for k in operation_goals:
 			if int(operation_goals[k])<0:operation_goals[k]=mission_goal(e,int(k),fields)
-	var networks=Support.strict_networks(e,int(e.state.side)) if e.strict_links() else {}
+	if not hard_defensive:networks=Support.strict_networks(e,int(e.state.side)) if e.strict_links() else {}
 	var observed=view.get("observed_cells",{});var scout_cache={}
 	for n in range(e.state.units.size()):
 		if not e.can_act(n):continue
 		var u=e.state.units[n];var start=e.unit_cell(u);var goal=mission_goal(e,n,fields)
+		var withdrawing=hard_defensive and defence.needs_withdrawal(e,n,start)
 		var field_key=str(u.weapon)+"/"+e.formation(n)+"/"+str(goal)
 		if not fields.has(field_key):fields[field_key]=approach_distances(e,goal,n)
 		var field=fields[field_key]
@@ -95,7 +171,9 @@ func choose(view: Dictionary) -> Dictionary:
 				var score=float(settings.fire)+loss*float(settings.damage)-response*float(settings.return_risk)
 				if e.unit_cell(e.state.units[j])==goal:score+=float(settings.objective_target)
 				if hard_offensive:score+=45.0 if not e.artillery(n) else 65.0
-				if hard_defensive:score+=defence.target_value(e,n,j)
+				if hard_defensive:
+					score+=defence.target_value(e,n,j)
+					if not withdrawing and not e.headquarters(n) and (u.get("entrenched",false) or float(e.pack.terrains[e.pack.map.tiles[start]].fire_received)>0.65):score+=90.0
 				score+=float(settings.get("focus_fire",0))*friends_near(e,n,e.unit_cell(e.state.units[j]))
 				if offensive:
 					score+=target_priority(e,j)+operation_target(e,j)
@@ -115,28 +193,37 @@ func choose(view: Dictionary) -> Dictionary:
 					if hard_offensive and int(e.state.turn)>=4 and not e.cavalry(n) and not e.headquarters(n):score+=float(settings.get("assault_commitment",0))
 					if e.unit_cell(e.state.units[j])==goal:score+=float(settings.objective_target)
 					if offensive:score+=target_priority(e,j)+float(bridge_targets.get(j,0.0))+operation_target(e,j)
-					if hard_defensive:score+=defence.counterattack_value(e,n,j)
+					if hard_defensive:
+						var counter=defence.counterattack_value(e,n,j)
+						score+=counter+(150.0 if counter>0 else 0.0)
 					offer({"kind":"assault","unit":u.id,"target":e.state.units[j].id},score)
 		var ready_battery=false
 		if e.artillery(n) and not u.deployed and (int(u.ap)>=int(e.weapon(n).deployment_ap)+int(e.weapon(n).ap) or (hard_planning or offensive) and int(u.ap)>=int(e.weapon(n).deployment_ap)):
 			u.deployed=true;u.ap-=int(e.weapon(n).deployment_ap)
 			if best_fire(e,n)>0:
-				ready_battery=(hard_offensive or hard_defensive) and e.enemy_distance(n,start)>1 and threat(e,n)<maxf(100,float(u.strength)*0.35) and (hard_defensive or not has_bridge_mission(e,n) or bridge_fire(e,n)>0)
+				ready_battery=(hard_offensive or hard_defensive) and not withdrawing and e.enemy_distance(n,start)>1 and threat(e,n)<maxf(100,float(u.strength)*0.35) and (hard_defensive or not has_bridge_mission(e,n) or bridge_fire(e,n)>0)
 				offer({"kind":"deploy","unit":u.id},float(settings.deploy)+(45 if offensive else 0)+(300.0 if ready_battery else 0.0))
 			elif (hard_planning or offensive) and best_fire(e,n,true)>0:
 				# At a 3-AP command limit, a French battery can deploy now and fire next turn.
 				offer({"kind":"deploy","unit":u.id},0.8*float(settings.deploy)+(45 if offensive else 0))
 			u.deployed=false;u.ap+=int(e.weapon(n).deployment_ap)
-		if e.entrench_status(n)=="ok" and (start==goal or (not offensive and e.enemy_distance(n,start)<=int(e.weapon(n).range))):
+		if not withdrawing and e.entrench_status(n)=="ok" and (start==goal or (not offensive and e.enemy_distance(n,start)<=int(e.weapon(n).range)) or hard_defensive and defence.prepared_position(e,n,start,goal)):
 			offer({"kind":"entrench","unit":u.id},float(settings.entrench_goal if start==goal else settings.entrench)+(120.0 if hard_defensive and not e.artillery(n) and not e.cavalry(n) and not e.headquarters(n) and (start==goal or float(e.pack.terrains[e.pack.map.tiles[start]].fire_received)<=0.65) else 0.0))
+		if hard_defensive and not withdrawing and e.entrench_status(n)=="ok" and defence.prepared_position(e,n,start,goal):
+			offer({"kind":"entrench","unit":u.id},290.0 if e.formation(n)!="column" else 200.0)
 		if ready_battery:continue
+		# Keep a safe productive gun in place even after its firing AP are spent.
+		# No cooldown or immunity: each new observation rechecks real danger.
+		if hard_defensive and e.artillery(n) and not withdrawing:
+			if best_fire(e,n,true)>0:continue
+			if float(u.get("casualties",0))/maxf(1.0,float(u.initial_strength))>=float(e.pack.rules.morale.major_losses) and float(e.pack.terrains[e.pack.map.tiles[start]].fire_received)<=0.65:continue
 		# The objective's garrison stays in place; other troops can support it.
 		var clear_entry=false
 		if hard_planning and e.enemy_distance(n,start)>2:
 			for incoming in view.get("own_reinforcements",[]):
 				if int(incoming.arrival_turn)<=int(e.state.turn)+1 and start==e.index(Vector2i(int(incoming.cell[0]),int(incoming.cell[1]))):clear_entry=true
-		if hard_defensive and defence.release_cavalry_garrison(e,n):clear_entry=true
-		if start==goal and not clear_entry and (not e.strict_links() or u.get("command_ok",true) and u.get("supply_ok",true)):continue
+		if hard_defensive and (defence.release_cavalry_garrison(e,n) or e.artillery(n) and best_fire(e,n,true)<=0):clear_entry=true
+		if start==goal and not clear_entry and not withdrawing and (not e.strict_links() or u.get("command_ok",true) and u.get("supply_ok",true)):continue
 		var original_ap=int(u.ap);var original_deployed=bool(u.deployed)
 		var current_threat=threat(e,n);var current_cover=float(e.pack.terrains[e.pack.map.tiles[start]].fire_received)
 		var current_fire=best_fire(e,n,true)
@@ -144,7 +231,8 @@ func choose(view: Dictionary) -> Dictionary:
 		var battery_anchor=infantry_distance(e,n,start) if hard_offensive and e.artillery(n) else 0
 		# A battery with a useful lane waits for its next shot instead of using its
 		# remaining AP to limber and drift toward the objective like infantry.
-		if (offensive or hard_defensive) and original_deployed and current_fire>0 and e.enemy_distance(n,start)>1 and current_threat<maxf(100,float(u.strength)*0.35) and (not has_bridge_mission(e,n) or current_bridge>0):continue
+		if (offensive or hard_defensive) and not withdrawing and original_deployed and current_fire>0 and e.enemy_distance(n,start)>1 and current_threat<maxf(100,float(u.strength)*0.35) and (not has_bridge_mission(e,n) or current_bridge>0):continue
+		if hard_defensive and e.artillery(n) and original_deployed and current_fire>0 and not withdrawing and (FrenchBatteries.nearest(e,defence,start)>=3 or FrenchBatteries.screen(e,defence,n,start)):continue
 		if original_deployed:
 			if int(u.ap)<=int(e.weapon(n).deployment_ap):continue
 			u.deployed=false;u.ap-=int(e.weapon(n).deployment_ap)
@@ -196,6 +284,7 @@ func choose(view: Dictionary) -> Dictionary:
 			var next_fire=best_fire(e,n,true)
 			if next_fire>current_fire:score+=(next_fire-current_fire)*float(settings.firing_lane)
 			var immediate_fire=best_fire(e,n)
+			if hard_defensive and not withdrawing and not e.headquarters(n) and not e.artillery(n) and immediate_fire>0:score+=85.0
 			if immediate_fire>0:score+=float(settings.move_then_fire)
 			if offensive and not e.headquarters(n):
 				if e.artillery(n):
@@ -219,6 +308,9 @@ func choose(view: Dictionary) -> Dictionary:
 				var support_distance=infantry_distance(e,n,dest)
 				score-=maxi(0,support_distance-3)*80.0
 				if next_fire<=0 and support_distance>battery_anchor:score-=120.0
+			if hard_defensive and defence.guards.has(n):
+				follow_assault=move_assault_target(e,n,true)
+				if not follow_assault.is_empty():score+=250.0
 			var danger=threat(e,n)
 			if hard_defensive:
 				var defence_score=defence.movement(e,n,start,dest,goal,current_fire,next_fire,current_threat,danger,restores_link)
@@ -226,6 +318,10 @@ func choose(view: Dictionary) -> Dictionary:
 					e.set_planning_cell(n,[e.cell(start).x,e.cell(start).y]);u.ap=move_ap
 					continue
 				score+=defence_score
+				# Keep the PA for an available salvo unless an actual withdrawal,
+				# liaison restoration or empty Wœrth garrison requires the move.
+				var garrison_entry=defence.garrisons.has(n) and dest==goal and e.unit_at(goal)<0
+				if not withdrawing and not restores_link and not garrison_entry and not e.artillery(n) and not e.cavalry(n) and not e.headquarters(n) and current_fire>0 and int(u.ap)<int(e.weapon(n).ap) and cover>=current_cover and danger>=current_threat and next_fire<=current_fire:score-=120.0+current_fire*1.5
 			if hard_planning and offensive and e.artillery(n) and current_bridge<=0 and preserves_links and e.enemy_distance(n,dest)>1 and danger<=current_threat:
 				var next_bridge=bridge_fire(e,n)
 				if next_bridge>0:score+=2.0*float(settings.capture)+next_bridge
@@ -258,6 +354,11 @@ func choose(view: Dictionary) -> Dictionary:
 	if ranked.is_empty():return {"kind":"end"}
 	ranked.sort_custom(func(a,b):return float(a.score)>float(b.score))
 	var action=ranked[0].action
+	if hard_defensive and action.kind=="fire":
+		var shooter=e.unit_index(action.unit)
+		if not e.artillery(shooter) and not e.cavalry(shooter) and not e.headquarters(shooter):
+			var target=FrenchFirePlan.rifle_target(e,defence,shooter,settings)
+			if not target.is_empty():action.target=target
 	if action.kind=="limber" and action.has("path"):
 		var n=e.unit_index(action.unit)
 		relocation={"unit":action.unit,"path":action.path.duplicate(),"turn":e.state.turn,"side":e.state.side,"ap":int(e.state.units[n].ap)-int(e.weapon(n).deployment_ap)}
@@ -267,22 +368,42 @@ func choose(view: Dictionary) -> Dictionary:
 		relocation={"kind":"assault_approach","unit":action.unit,"target":ranked[0].assault_target,"path":action.path.duplicate(),"turn":e.state.turn,"side":e.state.side,"ap":int(e.state.units[n].ap)-cost}
 	return action
 
+func counter_order(e,action: Dictionary) -> Dictionary:
+	if action.kind=="move":
+		var n=e.unit_index(action.unit);var target=str(action.counter_target);action.erase("counter_target")
+		relocation={"kind":"defensive_counter","unit":action.unit,"target":target,"path":action.path.duplicate(),"turn":e.state.turn,"side":e.state.side,"ap":int(e.state.units[n].ap)-e.path_cost(action.path,n)}
+	return action
+
 func continue_relocation(e) -> Dictionary:
 	if relocation.is_empty():return {}
 	var plan=relocation;relocation={}
 	var n=e.unit_index(str(plan.unit))
 	if n<0 or not e.can_act(n) or int(e.state.turn)!=int(plan.turn) or int(e.state.side)!=int(plan.side):return {}
 	var u=e.state.units[n]
+	if str(plan.get("kind",""))=="defensive_counter":
+		var target=e.unit_index(str(plan.target))
+		if not hard_defensive or not u.get("command_ok",true) or not u.get("supply_ok",true) or target<0 or e.unit_cell(u)!=int(plan.path[-1]) or int(u.ap)!=int(plan.ap) or e.assault_status(n,target)!="ok" or defence.needs_withdrawal(e,n,e.unit_cell(u)) or FrenchCounter.relevance(e,defence,target)<=0:return {}
+		var dug=bool(u.get("entrenched",false));u.entrenched=false;var forecast=assault_forecast(e,n,target);u.entrenched=dug
+		if float(forecast.ratio)>=float(forecast.minimum) and float(forecast.response)+e.defence_power_against(target,n)*float(e.pack.rules.assault.loss_rate)<=float(u.strength)*0.25:return {"kind":"assault","unit":u.id,"target":e.state.units[target].id}
+		return {}
 	if str(plan.get("kind",""))=="assault_approach":
 		var target=e.unit_index(str(plan.target))
-		if not hard_offensive or target<0 or e.unit_cell(u)!=int(plan.path[-1]) or int(u.ap)!=int(plan.ap) or e.assault_status(n,target)!="ok":return {}
+		if not (hard_offensive or hard_defensive and target>=0 and defence.rear_targets.has(target)) or target<0 or e.unit_cell(u)!=int(plan.path[-1]) or int(u.ap)!=int(plan.ap) or e.assault_status(n,target)!="ok":return {}
 		var forecast=assault_forecast(e,n,target)
 		if float(forecast.ratio)>=float(forecast.minimum):return {"kind":"assault","unit":u.id,"target":e.state.units[target].id}
+		return {}
+	if str(plan.get("kind",""))=="rifle_lane":
+		if not hard_defensive or e.unit_cell(u)!=int(plan.path[-1]) or int(u.ap)!=int(plan.ap) or defence.needs_withdrawal(e,n,e.unit_cell(u)):return {}
+		if defence.garrisons.has(n) or defence.guards.has(n) or defence.battery_screens.has(n):return {}
+		var target=FrenchFirePlan.rifle_target(e,defence,n,settings)
+		if not target.is_empty():return {"kind":"fire","unit":u.id,"target":target}
 		return {}
 	if u.deployed or int(u.ap)!=int(plan.ap) or e.unit_cell(u)!=int(plan.path[0]):return {}
 	# Rebuild through the new observation: a revealed enemy may invalidate the old path.
 	var dest=int(plan.path[-1]);var reach=e.reach(n)
 	if not reach.costs.has(dest) or e.unit_at(dest)>=0:return {}
+	if hard_defensive and defence.encirclement_risk(e,n,dest)>defence.encirclement_risk(e,n,e.unit_cell(u)):return {}
+	if hard_defensive and e.artillery(n) and defence.battery_exposed(e,n,dest):return {}
 	var path=[dest]
 	while reach.parents.has(path[0]):path.push_front(reach.parents[path[0]])
 	if path.size()<2:return {}
@@ -473,6 +594,11 @@ func group_distance(e,n: int,pos: int) -> float:
 	return total/maxi(1,count)
 
 func mission_goal(e,n: int,fields: Dictionary) -> int:
+	# Silent French guns follow an observed engagement supported by infantry,
+	# instead of remaining assigned to an unproductive objective sector.
+	if hard_defensive and e.artillery(n) and not defence.needs_withdrawal(e,n,e.unit_cell(e.state.units[n])):
+		var firing_support=FrenchBatteries.anchor(e,defence,n)
+		if firing_support>=0:return firing_support
 	if hard_defensive and defence!=null and defence.goal(n)>=0:return defence.goal(n)
 	if hard_offensive and e.artillery(n):
 		var support_goal=battery_support_goal(e,n)
@@ -618,11 +744,12 @@ func assault_forecast(e,n: int,j: int) -> Dictionary:
 	if hard_planning and offensive and not e.cavalry(n) and e.state.units[j].morale in ["shaken","routed"] and friends_near(e,n,e.unit_cell(e.state.units[j]))>=1:minimum=maxf(1.05,minimum-0.15)
 	if hard_offensive and not e.cavalry(n) and not e.headquarters(n) and friends_near(e,n,e.unit_cell(e.state.units[j]))>=2 and int(e.state.turn)>=4 and float(u.strength)>=float(u.initial_strength)*0.35:minimum=minf(minimum,1.15 if e.state.units[j].get("entrenched",false) else 1.10)
 	return {"response":response,"ratio":power/maxf(1,e.defence_power_against(j,n)),"minimum":minimum}
-func move_assault_target(e,n: int) -> String:
+func move_assault_target(e,n: int,rear_only: bool=false) -> String:
 	if e.cavalry(n) or e.headquarters(n) or int(e.state.units[n].ap)<e.assault_cost(n):return ""
 	for cell in e.neighbours(e.unit_cell(e.state.units[n])):
 		var j=e.unit_at(cell)
 		if j<0 or int(e.state.units[j].side)==int(e.state.side) or e.assault_status(n,j)!="ok":continue
+		if rear_only and not defence.rear_targets.has(j):continue
 		var f=assault_forecast(e,n,j)
 		if float(f.ratio)>=float(f.minimum):return str(e.state.units[j].id)
 	return ""

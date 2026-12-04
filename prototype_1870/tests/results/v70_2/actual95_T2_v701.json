@@ -1,0 +1,868 @@
+{
+  "actions": [
+    {
+      "action": {
+        "kind": "deploy",
+        "unit": "art_fr_Pellé0"
+      },
+      "ms": 1006,
+      "side": 0,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "fire",
+        "target": "pru_40",
+        "unit": "art_fr_Pellé0"
+      },
+      "ms": 68,
+      "side": 0,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "move",
+        "path": [
+          99,
+          130,
+          131,
+          161,
+          191,
+          221
+        ],
+        "unit": "art_fr_Ducrot0"
+      },
+      "ms": 129,
+      "side": 0,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "entrench",
+        "unit": "fr_1"
+      },
+      "ms": 2457,
+      "side": 0,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "entrench",
+        "unit": "fr_5"
+      },
+      "ms": 2391,
+      "side": 0,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "move",
+        "path": [
+          250,
+          251
+        ],
+        "unit": "fr_4"
+      },
+      "ms": 2292,
+      "side": 0,
+      "turn": 2
+    },
+    {
+      "action": {
+        "formation": "skirmish",
+        "kind": "formation",
+        "unit": "fr_4"
+      },
+      "ms": 2091,
+      "side": 0,
+      "turn": 2
+    },
+    {
+      "action": {
+        "formation": "skirmish",
+        "kind": "formation",
+        "unit": "fr_8"
+      },
+      "ms": 2002,
+      "side": 0,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "entrench",
+        "unit": "fr_2"
+      },
+      "ms": 1867,
+      "side": 0,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "entrench",
+        "unit": "fr_10"
+      },
+      "ms": 1935,
+      "side": 0,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "move",
+        "path": [
+          284,
+          314,
+          344,
+          313
+        ],
+        "unit": "fr_8"
+      },
+      "ms": 3189,
+      "side": 0,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "move",
+        "path": [
+          344,
+          314,
+          284,
+          253,
+          223
+        ],
+        "unit": "fr_8"
+      },
+      "ms": 2609,
+      "side": 0,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "move",
+        "path": [
+          130,
+          101,
+          132,
+          162,
+          192,
+          222,
+          252
+        ],
+        "unit": "fr_3"
+      },
+      "ms": 3312,
+      "side": 0,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "fire",
+        "target": "pru_36",
+        "unit": "fr_9"
+      },
+      "ms": 3482,
+      "side": 0,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "fire",
+        "target": "pru_36",
+        "unit": "fr_9"
+      },
+      "ms": 2002,
+      "side": 0,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "move",
+        "path": [
+          68,
+          39,
+          70,
+          71
+        ],
+        "unit": "qg_fr_Ducrot"
+      },
+      "ms": 1404,
+      "side": 0,
+      "turn": 2
+    },
+    {
+      "action": {
+        "formation": "line",
+        "kind": "formation",
+        "unit": "fr_2"
+      },
+      "ms": 1262,
+      "side": 0,
+      "turn": 2
+    },
+    {
+      "action": {
+        "formation": "line",
+        "kind": "formation",
+        "unit": "fr_10"
+      },
+      "ms": 1175,
+      "side": 0,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "move",
+        "path": [
+          131,
+          161,
+          192,
+          222,
+          223,
+          254
+        ],
+        "unit": "fr_7"
+      },
+      "ms": 1181,
+      "side": 0,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "move",
+        "path": [
+          133,
+          134
+        ],
+        "unit": "qg_fr_Pellé"
+      },
+      "ms": 1149,
+      "side": 0,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "entrench",
+        "unit": "qg_fr_Pellé"
+      },
+      "ms": 969,
+      "side": 0,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "move",
+        "path": [
+          132,
+          162,
+          192,
+          222,
+          223,
+          253,
+          282
+        ],
+        "unit": "fr_6"
+      },
+      "ms": 1003,
+      "side": 0,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "move",
+        "path": [
+          134,
+          164
+        ],
+        "unit": "qg_fr_Pellé"
+      },
+      "ms": 1799,
+      "side": 0,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "end"
+      },
+      "ms": 1647,
+      "side": 0,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "fire",
+        "target": "fr_9",
+        "unit": "art_pr_Sandrart0"
+      },
+      "ms": 4752,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "fire",
+        "target": "fr_9",
+        "unit": "art_pr_Sandrart0"
+      },
+      "ms": 4959,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "fire",
+        "target": "fr_9",
+        "unit": "art_pr_Schmidt1"
+      },
+      "ms": 4820,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "fire",
+        "target": "fr_9",
+        "unit": "art_pr_Schmidt1"
+      },
+      "ms": 3388,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "deploy",
+        "unit": "reserve_art_11"
+      },
+      "ms": 2287,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "fire",
+        "target": "fr_9",
+        "unit": "reserve_art_11"
+      },
+      "ms": 4376,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "deploy",
+        "unit": "reserve_art_10"
+      },
+      "ms": 4084,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "fire",
+        "target": "fr_9",
+        "unit": "pru_42"
+      },
+      "ms": 4759,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "fire",
+        "target": "fr_9",
+        "unit": "pru_42"
+      },
+      "ms": 4538,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "fire",
+        "target": "fr_4",
+        "unit": "reserve_art_10"
+      },
+      "ms": 4645,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "move",
+        "path": [
+          441,
+          442,
+          412,
+          382,
+          351,
+          350,
+          319,
+          348,
+          347
+        ],
+        "unit": "pru_54"
+      },
+      "ms": 4787,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "move",
+        "path": [
+          522,
+          492,
+          462
+        ],
+        "unit": "qg_pr_Sandrart"
+      },
+      "ms": 2223,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "move",
+        "path": [
+          434,
+          464
+        ],
+        "unit": "art_pr_Sandrart1"
+      },
+      "ms": 4198,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "deploy",
+        "unit": "art_pr_Sandrart1"
+      },
+      "ms": 3788,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "fire",
+        "target": "fr_9",
+        "unit": "art_pr_Sandrart1"
+      },
+      "ms": 2295,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "entrench",
+        "unit": "qg_pr_Schmidt"
+      },
+      "ms": 2999,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "move",
+        "path": [
+          462,
+          492
+        ],
+        "unit": "qg_pr_Sandrart"
+      },
+      "ms": 1901,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "limber",
+        "path": [
+          497,
+          467,
+          468,
+          438
+        ],
+        "unit": "art_pr_Schmidt0"
+      },
+      "ms": 1971,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "move",
+        "path": [
+          497,
+          467,
+          468,
+          438
+        ],
+        "unit": "art_pr_Schmidt0"
+      },
+      "ms": 9,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "move",
+        "path": [
+          495,
+          496
+        ],
+        "unit": "qg_pr_Schmidt"
+      },
+      "ms": 1852,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "formation": "skirmish",
+        "kind": "formation",
+        "unit": "pru_38"
+      },
+      "ms": 1777,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "formation": "skirmish",
+        "kind": "formation",
+        "unit": "pru_40"
+      },
+      "ms": 1660,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "formation": "skirmish",
+        "kind": "formation",
+        "unit": "pru_41"
+      },
+      "ms": 1636,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "formation": "skirmish",
+        "kind": "formation",
+        "unit": "pru_43"
+      },
+      "ms": 1563,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "formation": "skirmish",
+        "kind": "formation",
+        "unit": "pru_52"
+      },
+      "ms": 1572,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "rest",
+        "unit": "art_pr_Schmidt0"
+      },
+      "ms": 1410,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "move",
+        "path": [
+          345,
+          315
+        ],
+        "unit": "pru_52"
+      },
+      "ms": 1399,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "move",
+        "path": [
+          492,
+          462
+        ],
+        "unit": "qg_pr_Sandrart"
+      },
+      "ms": 1410,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "move",
+        "path": [
+          341,
+          372,
+          343,
+          374,
+          345
+        ],
+        "unit": "pru_36"
+      },
+      "ms": 1273,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "move",
+        "path": [
+          318,
+          317
+        ],
+        "unit": "pru_55"
+      },
+      "ms": 1130,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "move",
+        "path": [
+          496,
+          495
+        ],
+        "unit": "qg_pr_Schmidt"
+      },
+      "ms": 1062,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "move",
+        "path": [
+          317,
+          318,
+          289
+        ],
+        "unit": "pru_55"
+      },
+      "ms": 1138,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "move",
+        "path": [
+          289,
+          319,
+          318
+        ],
+        "unit": "pru_55"
+      },
+      "ms": 905,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "move",
+        "path": [
+          495,
+          496
+        ],
+        "unit": "qg_pr_Schmidt"
+      },
+      "ms": 909,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "move",
+        "path": [
+          318,
+          317
+        ],
+        "unit": "pru_55"
+      },
+      "ms": 913,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "move",
+        "path": [
+          496,
+          495
+        ],
+        "unit": "qg_pr_Schmidt"
+      },
+      "ms": 895,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "move",
+        "path": [
+          317,
+          318
+        ],
+        "unit": "pru_55"
+      },
+      "ms": 736,
+      "side": 1,
+      "turn": 2
+    },
+    {
+      "action": {
+        "kind": "end"
+      },
+      "ms": 721,
+      "side": 1,
+      "turn": 2
+    }
+  ],
+  "checks": 127,
+  "complete": true,
+  "elapsed_ms": 162460,
+  "failures": 0,
+  "finished": false,
+  "history": [],
+  "last_turn": 2,
+  "phases": [
+    {
+      "acting_units": 14,
+      "available_units": 14,
+      "cannon": 1,
+      "cannon_losses": 90,
+      "choose_ms": 42421,
+      "french": {
+        "batteries": 2,
+        "covered": 2,
+        "deployed_batteries": 1,
+        "double_cut": 0,
+        "entrenched": 4,
+        "hq": 2,
+        "living": 14,
+        "routed": 0,
+        "strength": 17096
+      },
+      "losses": [
+        104,
+        142
+      ],
+      "objectives": {
+        "elsasshausen": 0,
+        "froeschwiller": 0,
+        "niederwald": 0
+      },
+      "orders": {
+        "deploy": 1,
+        "end": 1,
+        "entrench": 5,
+        "fire": 3,
+        "formation": 4,
+        "move": 10,
+        "unused_ap_quarters": 41
+      },
+      "phase_ms": 53422,
+      "prisoners": [
+        0,
+        0
+      ],
+      "rifle": 2,
+      "rifle_losses": 52,
+      "side": 0,
+      "starting_ap_quarters": 224,
+      "turn": 2
+    },
+    {
+      "acting_units": 17,
+      "available_units": 19,
+      "cannon": 7,
+      "cannon_losses": 320,
+      "choose_ms": 90740,
+      "french": {
+        "batteries": 5,
+        "covered": 5,
+        "deployed_batteries": 1,
+        "double_cut": 0,
+        "entrenched": 4,
+        "hq": 4,
+        "living": 37,
+        "routed": 0,
+        "strength": 36431
+      },
+      "losses": [
+        519,
+        171
+      ],
+      "objectives": {
+        "elsasshausen": 0,
+        "froeschwiller": 0,
+        "niederwald": 0
+      },
+      "orders": {
+        "deploy": 3,
+        "end": 1,
+        "entrench": 1,
+        "fire": 9,
+        "formation": 5,
+        "limber": 1,
+        "move": 17,
+        "rest": 1,
+        "unused_ap_quarters": 93
+      },
+      "phase_ms": 109029,
+      "prisoners": [
+        0,
+        0
+      ],
+      "rifle": 2,
+      "rifle_losses": 95,
+      "side": 1,
+      "starting_ap_quarters": 304,
+      "turn": 2
+    }
+  ],
+  "policy": "v701",
+  "protocol": "V70.1Hard versus V70.2Hard, fixed active V43.17PrussianHard, same sanitized information and native rules. Sector: synthetic21 original-stat units on original map with declared changed positions/arrivals. Full_t2: original95-unit checkpoint. Not a human replay.",
+  "result": {
+    "level": "pending",
+    "margin": 61.8081185510428,
+    "parts": [
+      [
+        60.0,
+        2.0,
+        0.036
+      ],
+      [
+        0.0,
+        0.0,
+        0.22788144895719
+      ]
+    ],
+    "reason": "weighted",
+    "totals": [
+      62.036,
+      0.22788144895719
+    ],
+    "winner": -1
+  },
+  "scenario": "full_t2",
+  "seed": 669381,
+  "start_turn": 2,
+  "starting_hash": "034ce798907c5662a238c30df19867db42038565424622b46ccf7c82a00b381c",
+  "style": 0,
+  "units": 95
+}

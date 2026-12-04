@@ -1,0 +1,188 @@
+{
+  "sector_215238": {
+    "units": 21,
+    "start_turn": 1,
+    "last_turn": 12,
+    "seed": 215238,
+    "style": 1,
+    "common_start_hash": "9ff7cd3a1e8df4617b2812a86710ff7528eb9218b5d7d94b1a5d6e21d49756b6",
+    "v701": {
+      "rifle": 82,
+      "guns": 17,
+      "rifle_loss": 2370,
+      "gun_loss": 716,
+      "losses": [
+        4124,
+        4261
+      ],
+      "prisoners": [
+        0,
+        0
+      ],
+      "guns_alive": 2,
+      "objectives": {
+        "elsasshausen": 1,
+        "froeschwiller": 0,
+        "niederwald": 0
+      },
+      "woerth_first_capture": 3,
+      "checks": 883,
+      "elapsed_ms": 234836,
+      "infantry_entrench_orders": 27,
+      "french_assaults": 0,
+      "turns": 12,
+      "choose_ms": 86155
+    },
+    "v702": {
+      "rifle": 91,
+      "guns": 13,
+      "rifle_loss": 2264,
+      "gun_loss": 450,
+      "losses": [
+        3819,
+        3550
+      ],
+      "prisoners": [
+        0,
+        0
+      ],
+      "guns_alive": 2,
+      "objectives": {
+        "elsasshausen": 1,
+        "froeschwiller": 1,
+        "niederwald": 0
+      },
+      "woerth_first_capture": 6,
+      "checks": 927,
+      "elapsed_ms": 313102,
+      "infantry_entrench_orders": 18,
+      "french_assaults": 0,
+      "turns": 12,
+      "choose_ms": 108912
+    }
+  },
+  "sector_669381": {
+    "units": 21,
+    "start_turn": 1,
+    "last_turn": 8,
+    "seed": 669381,
+    "style": 0,
+    "common_start_hash": "4436e1556685c87a234de1dba2911f4cea549d2c10a0b6479e97f0971068ccc2",
+    "v701": {
+      "rifle": 46,
+      "guns": 12,
+      "rifle_loss": 1642,
+      "gun_loss": 495,
+      "losses": [
+        3098,
+        3057
+      ],
+      "prisoners": [
+        0,
+        0
+      ],
+      "guns_alive": 2,
+      "objectives": {
+        "elsasshausen": 1,
+        "froeschwiller": 0,
+        "niederwald": 0
+      },
+      "woerth_first_capture": 3,
+      "checks": 629,
+      "elapsed_ms": 333514,
+      "infantry_entrench_orders": 22,
+      "french_assaults": 0,
+      "turns": 8,
+      "choose_ms": 116685
+    },
+    "v702": {
+      "rifle": 56,
+      "guns": 12,
+      "rifle_loss": 1669,
+      "gun_loss": 365,
+      "losses": [
+        2701,
+        2516
+      ],
+      "prisoners": [
+        0,
+        0
+      ],
+      "guns_alive": 2,
+      "objectives": {
+        "elsasshausen": 1,
+        "froeschwiller": 0,
+        "niederwald": 0
+      },
+      "woerth_first_capture": 6,
+      "checks": 643,
+      "elapsed_ms": 232503,
+      "infantry_entrench_orders": 13,
+      "french_assaults": 0,
+      "turns": 8,
+      "choose_ms": 73001
+    }
+  },
+  "actual95_T2": {
+    "units": 95,
+    "start_turn": 2,
+    "last_turn": 2,
+    "seed": 669381,
+    "style": 0,
+    "common_start_hash": "034ce798907c5662a238c30df19867db42038565424622b46ccf7c82a00b381c",
+    "v701": {
+      "rifle": 2,
+      "guns": 1,
+      "rifle_loss": 52,
+      "gun_loss": 90,
+      "losses": [
+        519,
+        171
+      ],
+      "prisoners": [
+        0,
+        0
+      ],
+      "guns_alive": 5,
+      "objectives": {
+        "elsasshausen": 0,
+        "froeschwiller": 0,
+        "niederwald": 0
+      },
+      "woerth_first_capture": null,
+      "checks": 127,
+      "elapsed_ms": 162460,
+      "infantry_entrench_orders": 5,
+      "french_assaults": 0,
+      "turns": 1,
+      "choose_ms": 42421
+    },
+    "v702": {
+      "rifle": 2,
+      "guns": 1,
+      "rifle_loss": 108,
+      "gun_loss": 90,
+      "losses": [
+        709,
+        265
+      ],
+      "prisoners": [
+        0,
+        0
+      ],
+      "guns_alive": 5,
+      "objectives": {
+        "elsasshausen": 0,
+        "froeschwiller": 0,
+        "niederwald": 0
+      },
+      "woerth_first_capture": null,
+      "checks": 135,
+      "elapsed_ms": 71636,
+      "infantry_entrench_orders": 5,
+      "french_assaults": 0,
+      "turns": 1,
+      "choose_ms": 27470
+    }
+  }
+}

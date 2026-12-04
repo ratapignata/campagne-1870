@@ -1,0 +1,48 @@
+{
+  "version": "0.8.77",
+  "branch": "v77-artillerie-francaise",
+  "baseline_V76_commit": "6f6dfa6",
+  "source_commit": "d208d1ca55aed37d783333a63696ac4f93dae62a",
+  "gameplay_commit": "0f6beb322474236334bab6dc9b03dff909b6aa49",
+  "normal_france": "Frozen V75 Hard policy, seven modules and profiles",
+  "hard_france": "V77: V76 infantry defence retained; stable firing guns, credible native assault threats and paid cover after major own losses",
+  "prussian_policies": "Both unchanged",
+  "graphisme12_BD2": "Preserved byte for byte",
+  "native_rules": "Unchanged",
+  "apk": {
+    "file": "1870_V77_Graphisme12_BD2.apk",
+    "bytes": 89521736,
+    "sha256": "916b69335dae90403ec02f97b5072dd480a1f9c56f052eb4a8a88823585fb14d",
+    "package": "org.woerth1870.prototype.graphics2dexp",
+    "version": "0.8.77",
+    "code": 23,
+    "same_certificate_as_graphisme12": true,
+    "android_device_tested": false,
+    "emulator_tested": false,
+    "apk_zip_valid": true,
+    "zipalign_valid": true
+  },
+  "sources": {
+    "file": "1870_V77_Graphisme12_BD2_Sources.zip",
+    "bytes": 56595606,
+    "sha256": "64c64c6da752f8b5da406eac25005e95166ea1e5bab427b2e00dc0652cffc769",
+    "every_member_matches_committed_sources": true,
+    "runtime_matches_cold_tested_archive_and_build": true,
+    "runtime_files_compared": 251
+  },
+  "tests": {
+    "godot": "4.5.1.stable.official.f62fdbde1",
+    "suites": 47,
+    "checks": 7317,
+    "menu_BD2_checks": 5,
+    "cached_V75_save_checks": 1310,
+    "technical_checks": 8632,
+    "new_V77_checks": 24,
+    "device_tested": false,
+    "emulator_tested": false
+  },
+  "cold_checks": 196,
+  "simulations": "Two new complete20-turn21-unit sectors, active French and fixed active Prussian V75, styles0/1 seed918536, compared with executed archived V76 references from identical initial states; one French-only T8 checkpoint with95declaredunits. No full95-unit battle or exact human replay.",
+  "remote_publication_performed": false,
+  "known_limit": "Experimental; limited two-sector comparison; artillery survival and firing differences reported explicitly; no Android device test."
+}

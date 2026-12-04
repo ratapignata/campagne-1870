@@ -1,182 +1,25 @@
-# Prototype courant : V43.15
+# 1870 — V77 Graphisme12 + BD2
 
-- [Télécharger l’APK V43.15](https://github.com/ratapignata/campagne-1870/raw/refs/heads/main/releases/1870_v0.8.43.15.apk)
-- [Sources complètes V43.15](releases/1870_v0.8.43.15_Sources.zip)
-- [Changements](releases/VERSION_0843_15.md), [tests et comparaisons](releases/TESTS_V43_15.md), [référence tactique](releases/REFERENCE_IA_V43.md)
+V77 d’essai — Graphisme 12 et introduction BD 2.
 
-**Pour jouer les Prussiens contre une défense française renforcée : sélectionner Difficile, puis Prussiens.** L’IA française répartit ses missions entre les objectifs, recherche le couvert, prépare ses formations et ses retranchements, conserve des réserves et contre-attaque les points perdus lorsque le rapport de forces est favorable. Les batteries gardent leurs positions de tir utiles.
+## Téléchargements
 
-L’ossature prussienne V43.14 et les deux politiques Normal sont conservées. Aucun bonus de combat français, aucun changement des effectifs, coûts, portées, ripostes ou règles de sauvegarde. Le calendrier antérieur des renforts prussiens en Difficile reste inchangé.
+- **[Télécharger l’APK Android V77 — 85,4 Mio](https://github.com/ratapignata/campagne-1870/raw/refs/heads/v77-downloads/releases/1870_V77_Graphisme12_BD2.apk)**
+- [Télécharger les sources complètes ZIP](https://github.com/ratapignata/campagne-1870/raw/refs/heads/v77-downloads/releases/1870_V77_Graphisme12_BD2_Sources.zip)
+- [Parcourir les dossiers sources](https://github.com/ratapignata/campagne-1870/tree/v77-publication/prototype_1870)
+- [Tests réellement exécutés](https://github.com/ratapignata/campagne-1870/blob/v77-publication/releases/TESTS_V77.md) et [comparaison V76/V77](https://github.com/ratapignata/campagne-1870/blob/v77-publication/releases/COMPARAISON_IA_V77.md).
+- [Empreintes SHA256](https://github.com/ratapignata/campagne-1870/blob/v77-publication/releases/SHA256_V77.txt).
 
-Comparaison de huit tours chronologiques avec une attaque prussienne active et identique en politique : la nouvelle défense garde **Frœschwiller et Niederwald**, contre Frœschwiller seul pour le témoin. Elle effectue **17 tirs de canon contre 10**, et 3 assauts contre 1. Les Français ont subi davantage de pertes pour défendre plus de terrain ; les pertes prussiennes restent proches. Une seule graine/style sur la grande carte ; calendrier physique commun pour isoler la politique française. Détails et deux graines de franchissement dans le rapport.
+Ces liens donnent accès aux fichiers hébergés dans la branche `v77-downloads` de ce dépôt, sans dépendre de l’environnement cloud ChatGPT. Sur Android, ouvrir le lien APK dans Chrome, puis retrouver `1870_V77_Graphisme12_BD2.apk` dans **Mes fichiers → Téléchargements**.
 
-**2 490 contrôles techniques réussis**, plus **6 901 contrôles de légalité/état** des simulations. APK compilé et signature vérifiée. Aucun nouveau test T1–T20 ni essai physique Android.
+APK0.8.77, code23, même application et certificat que V75/V76. Pour passer de V75/V76 à V77, une mise à jour conserve le stockage de l’application.
 
-Installer comme mise à jour **sans désinstaller**, pour conserver les sauvegardes.
+## Changements et résultats
 
----
+**Normal français = V75 figée.** Difficile français : meilleure distinction entre proximité et danger réel pour les batteries, maintien des positions utiles, recul avec marge de sécurité et recherche d’abri après pertes majeures. Soutien de Niederwald et contre-attaques V76 conservés. Les deux modes prussiens, Graphisme12, BD2 et règles de combat sont conservés. Aucun bonus de dégâts, de PA ou de renseignement ajouté.
 
-# Archive : V43.14
+Deux secteurs de20 tours/21 unités avec défense française active contre Prusse active figée, mêmes conditions initiales par paire : **23 et26 tirs de canon en V77, contre21 et14 en V76**, pertes directes infligées par l’artillerie **841 et736 contre636 et553**. Les deux batteries et les deux QG survivent dans chaque secteur. Les captures d’objectifs et pertes générales restent mixtes : une défense universellement supérieure n’est pas validée.
 
-- [Télécharger l’APK V43.14](https://github.com/ratapignata/campagne-1870/raw/refs/heads/main/releases/1870_v0.8.43.14.apk)
-- [Sources complètes V43.14](releases/1870_v0.8.43.14_Sources.zip)
-- [Changements](releases/VERSION_0843_14.md), [tests exécutés](releases/TESTS_V43_14.md) et [référence d’IA conservée](releases/REFERENCE_IA_V43.md)
+**8 632 contrôles techniques réussis**, plus196 contrôles répétés sur archive extraite sans cache. Un contrôle distinct d’une seule phase française T8 utilise95 unités déclarées. Ces essais ne sont ni une nouvelle bataille complète de95 unités ni le rejeu exact d’une partie humaine.
 
-**Ossature et agressivité V43.13 conservées.** Les fiches Cmd./Ravit. expliquent la double coupure, le QG et les plafonds de PA. Les nouvelles coupures sont documentées dans le journal sans révéler les ennemis cachés. Le rapport final présente objectifs, pertes, prisonniers, capitulations, chronologie et calcul 60/20/20.
-
-En Difficile prussien : une batterie sans ligne de tir peut quitter une garnison devenue inutile pour soutenir un combat observé ; les mouvements individuels abandonnant les deux liaisons sans soutien sous menace visible sont évités. Normal inchangé, aucun nouveau bonus de combat ni modification des règles.
-
-2 560 contrôles techniques réussis, plus 944 contrôles de légalité/état dans la comparaison de reprise T11–T12. Sur ces deux tours : 28 tirs de canon et 10 assauts dans chaque version, trois objectifs conservés. Pas de nouvelle campagne complète T1–T20 ni de test physique Android. APK compilé et signature vérifiée.
-
-Installer comme mise à jour **sans désinstaller** pour conserver la partie. Aucun nouveau départ nécessaire pour les améliorations ; les anciennes dispositions d’objectifs restent respectées.
-
----
-
-# Archive : V43.13
-
-- [Télécharger l’APK V43.13](https://github.com/ratapignata/campagne-1870/raw/refs/heads/main/releases/1870_v0.8.43.13.apk)
-- [Sources complètes V43.13](releases/1870_v0.8.43.13_Sources.zip)
-- [Changements](releases/VERSION_0843_13.md), [tests](releases/TESTS_V43_13.md) et [comparaison Normal / Difficile](releases/COMPARAISON_NORMAL_DIFFICILE_V43_13.md)
-
-**Nouvelles parties : Frœschwiller 3, Wœrth 2, Niederwald 1.** Elsasshausen redevient un village sans objectif. Les anciennes parties conservent leurs anciens objectifs et leurs scores.
-
-Le Normal garde son IA V43.11. Le Difficile stabilise ses batteries en position de tir et conserve les PA d’approche pour lancer les assauts favorables. Comparaison de dix tours sur les mêmes nouveaux objectifs : **144 tirs de canon et 29 assauts en Difficile, contre 117 et 15 en Normal**. Trois objectifs prussiens en fin T8 en Difficile ; Frœschwiller reste français fin T10 en Normal. Une seule graine/style, défense française active de test ; aucune garantie universelle ni simulation de vingt tours.
-
-2 522 contrôles techniques réussis et 4 564 contrôles de légalité/état des deux simulations. Avertissement ObjectDB restant à la fermeture du test UI, documenté dans les tests. APK signé, aucun essai physique Android. Installer sans désinstaller ; démarrer une nouvelle partie pour déplacer l’objectif 2 à Wœrth.
-
----
-
-# Archive : V43.12
-
-- [Télécharger l’APK V43.12](https://github.com/ratapignata/campagne-1870/raw/refs/heads/main/releases/1870_v0.8.43.12.apk)
-- [Sources complètes V43.12](releases/1870_v0.8.43.12_Sources.zip)
-- [Changements](releases/VERSION_0843_12.md), [tests](releases/TESTS_V43_12.md) et [analyse comparative](releases/ANALYSE_IA_V43_12.md)
-
-**Normal reprend le Difficile apprécié de V43.11**, avec son calendrier habituel. Nouveau Difficile : axes Wœrth–Frœschwiller et aile droite française, tirs préparatoires et priorité aux assauts favorables dès T8. Renforts prussiens un tour plus tôt en Difficile, dates françaises inchangées. Balles d’infanterie noires avec contour discret ; canon conservé.
-
-Comparaison chronologique contrôlée : Wœrth occupé T4 contre T9, Frœschwiller contrôlé T8 contre T10. 207 tirs contre 190 ; infanterie 116 contre 79, canon 90 contre 111 ; sept assauts contre neuf au total, mais quatre contre deux au T8. Le gain n’est donc pas uniforme. Elsasshausen reste français en fin T10 dans le nouveau test ; détails, pertes et méthode de rejeu/continuation dans le rapport. Le calendrier avancé contribue au résultat ; aucune validation globale de l’équilibre sur 20 tours.
-
-2 492 contrôles techniques réussis et 2 117 contrôles de rejeu/continuation. APK compilé et signature vérifiée, aucun essai physique Android. Installer sans désinstaller pour conserver les données.
-
----
-
-# Archive : V43.11
-
-- [Télécharger l’APK V43.11](https://github.com/ratapignata/campagne-1870/raw/refs/heads/main/releases/1870_v0.8.43.11.apk)
-- [Sources complètes V43.11](releases/1870_v0.8.43.11_Sources.zip)
-- [Changements](releases/VERSION_0843_11.md) et [tests](releases/TESTS_V43_11.md)
-- [Test depuis le début : Wœrth pris au T9 et tenu fin T10](audit_v43/V43_11_T10/RAPPORT.md)
-- [Comparaison IA Wœrth](releases/IA_WOERTH_V43_11.md) et [vérification Spachbach](releases/SPACHBACH_V43_11.md)
-
-Difficile : préparation d’artillerie des passages et repositionnement légal. Comparaison depuis T12 : Wœrth occupé au T13 contre T14, avec davantage de pertes prussiennes ; ce n’est pas une validation globale de l’équilibre. Normal inchangé. Projectiles d’infanterie plus visibles ; canon inchangé. Texte de Spachbach repositionné, village et rivière inchangés ; référence historique originale non accessible pour une nouvelle vérification indépendante.
-
-489 contrôles de non-régression et rendu réussis, plus 1 056 contrôles de légalité dans la comparaison. APK signé, aucun essai physique Android. Installer sans désinstaller pour conserver la partie.
-
----
-
-# Archive : V43.10
-
-- [Télécharger l’APK V43.10](https://github.com/ratapignata/campagne-1870/raw/refs/heads/main/releases/1870_v0.8.43.10.apk)
-- [Sources complètes V43.10](releases/1870_v0.8.43.10_Sources.zip)
-- [Changements](releases/VERSION_0843_10.md) et [tests réellement exécutés](releases/TESTS_V43_10.md)
-- [Diagnostic réel T12 et comparaison IA](releases/DIAGNOSTIC_IA_T12_V43_10.md)
-- [Avis sur Wœrth comme objectif et la fusion](releases/PROPOSITIONS_OBJECTIFS_FUSION_V43_10.md)
-
-Redditions confirmées nommées dans le journal ; noms RI sans suffixe de QG ; effet du canon V43.8 rétabli et nouvelle animation de volée d’infanterie. Correction locale en Difficile : un assaut d’infanterie déjà accepté n’est plus abandonné pour refaire les munitions. La comparaison T12 passe d’un à deux assauts, mais le verrou de Wœrth et les limites de mobilité subsistent ; ce n’est pas une validation globale de l’IA.
-
-Les objectifs actuels sont conservés et aucune fusion n’est ajoutée. Cavalerie en village à 1,25 et autres règles conservées. 431 contrôles réussis, APK signé, aucun essai physique Android. Installer sans désinstaller.
-
----
-
-# Archive : V43.9
-
-- [Télécharger l’APK V43.9](https://github.com/ratapignata/campagne-1870/raw/refs/heads/main/releases/1870_v0.8.43.9.apk)
-- [Sources complètes V43.9](releases/1870_v0.8.43.9_Sources.zip)
-- [Changements, tests et limites](releases/VERSION_0843_9.md)
-
-Noms de l’infanterie prussienne précisés (régiments et bataillons), ligne d’arme retirée aussi pour l’artillerie et la cavalerie, fiche réorganisée avec textes plus grands. Bille d’artillerie noire avec contour gris et traînée sombre. Règles et IA inchangées, réglage de cavalerie à 1,25 et sauvegardes conservés. 246 vérifications réussies ; aucun essai physique Android. Installer sans désinstaller.
-
----
-
-# Archive : V43.8
-
-- [Télécharger l’APK V43.8](https://github.com/ratapignata/campagne-1870/raw/refs/heads/main/releases/1870_v0.8.43.8.apk)
-- [Sources complètes V43.8](releases/1870_v0.8.43.8_Sources.zip)
-- [Changements et vérifications](releases/VERSION_0843_8.md)
-- [Partie réelle T20 : diagnostic du flanc droit et propositions IA](audit_v43/ANALYSE_PARTIE_T20_FLANC_DROIT.md)
-
-Nom et portée du fusil retirés de la fiche des fantassins et QG, sans modifier le tir. Cavalerie en village à 1,25 conservée. IA de production inchangée ; diagnostic et proposition de débordement séparés. 85 vérifications réussies ; aucun essai Android physique. Installer sans désinstaller.
-
----
-
-# Archive : V43.7
-
-- [Télécharger l’APK V43.7](https://github.com/ratapignata/campagne-1870/raw/refs/heads/main/releases/1870_v0.8.43.7.apk)
-- [Sources complètes V43.7](releases/1870_v0.8.43.7_Sources.zip)
-- [Règle validée, tests et compatibilité](releases/VERSION_0843_7.md)
-
-Défense de cavalerie en village réduite de 1,50 à 1,25 pour les deux camps, conformément à la validation utilisateur. Infanterie à 1,50, charge à 2 PA, tirs et ripostes conservés. Sauvegardes précédentes compatibles. 4 825 vérifications réussies. APK compilé et signé, aucun essai physique Android. Installer par-dessus sans désinstaller.
-
----
-
-# Archive : V43.6
-
-- [Télécharger l’APK V43.6](https://github.com/ratapignata/campagne-1870/raw/refs/heads/main/releases/1870_v0.8.43.6.apk)
-- [Sources complètes V43.6](releases/1870_v0.8.43.6_Sources.zip)
-- [Correction de l’export, tests et limites](releases/VERSION_0843_6.md)
-
-Correction d’un faux échec d’export après écriture sur Android ; relecture intégrale obligatoire conservée. 67 vérifications réussies. Aucun test physique Android. Installer par-dessus sans désinstaller. Corrections V43.5 conservées, aucune modification de l’IA ou des règles.
-
----
-
-# Archive : V43.5
-
-- [Télécharger l’APK V43.5](https://github.com/ratapignata/campagne-1870/raw/refs/heads/main/releases/1870_v0.8.43.5.apk)
-- [Sources complètes V43.5](releases/1870_v0.8.43.5_Sources.zip)
-- [Changements, tests et limites](releases/VERSION_0843_5.md)
-
-Contour rouge de même taille que le vert fluo. Correction de la coupure logistique causée par un ennemi totalement encerclé sur ses six hexagones voisins. Chiffre de force conservé. 200 vérifications réussies ; aucun essai Android physique. Installer par-dessus sans désinstaller.
-
----
-
-# Archive : V43.4
-
-- [Télécharger l’APK V43.4](https://github.com/ratapignata/campagne-1870/raw/refs/heads/main/releases/1870_v0.8.43.4.apk)
-- [Sources complètes V43.4](releases/1870_v0.8.43.4_Sources.zip)
-- [Changements et vérifications](releases/VERSION_0843_4.md)
-
-Seul le numéro d’unité en haut à droite est retiré. Le chiffre de force reste en bas du pion. Installer sans désinstaller l’application. Règles et IA inchangées.
-
----
-
-# Archive : V43.3 — pions sans numéros
-
-- [Télécharger l’APK V43.3](https://github.com/ratapignata/campagne-1870/raw/refs/heads/main/releases/1870_v0.8.43.3.apk)
-- [Sources complètes V43.3](releases/1870_v0.8.43.3_Sources.zip)
-- [Changements et vérifications](releases/VERSION_0843_3.md)
-
-Numéros d’unité et chiffres d’effectif retirés des pions ; effectifs consultables dans les fiches. Export de sauvegarde et corrections précédentes conservés. Aucun changement de comportement de l’IA. Installer sans désinstaller l’ancienne version. APK compilé et signé ; aucun essai sur appareil physique.
-
----
-
-# 1870 : Frœschwiller-Wœrth — V43.2
-
-**V43.2 ajoute l’export de la partie courante en JSON. Le comportement de l’IA et toutes les règles V43.1 sont conservés.**
-
-- **[Télécharger l’APK V43.2](https://github.com/ratapignata/campagne-1870/raw/refs/heads/main/releases/1870_v0.8.43.2.apk)**
-- **[Sources complètes V43.2](https://github.com/ratapignata/campagne-1870/raw/refs/heads/main/releases/1870_v0.8.43.2_Sources.zip)**
-- [Utilisation et changements](releases/VERSION_0843_2.md)
-- [Tests exécutés et limites](releases/TESTS_V43_2.md)
-- **[Audit complet de l’IA Difficile V43](audit_v43/AUDIT_IA_V43.md)**
-- [Diagnostic : sources de test, traces et données](releases/1870_V43_Diagnostic_IA_2026-10-21.zip)
-- [Empreintes SHA256](releases/SHA256SUMS.txt)
-
-Pour transmettre une partie : installer la mise à jour sans désinstaller l’ancienne application, reprendre la partie, ouvrir **Menu → Exporter la sauvegarde**, choisir **Téléchargements**, puis **Enregistrer**. Joindre ensuite le fichier JSON depuis **Mes fichiers / Fichiers → Téléchargements**.
-
-Export natif disponible à partir d’Android 10 avec Godot 4.5.1. L’original et sa copie de secours sont conservés. Le JSON inclut toute la partie, les informations cachées et les paramètres IA, pour permettre un diagnostic exact.
-
-11 suites : **6 103 contrôles fonctionnels réussis**, dont 28 sur l’export. Archive propre extraite et export retesté : 28/28. APK 0.8.43.2, code 59, signature et alignement vérifiés, même certificat de développement que V43.1. Aucun essai physique Android ; le sélecteur Android doit encore être essayé sur appareil.
-
-Raoult entre sur un voisin libre et praticable si un ennemi occupe son entrée. Charge 2 PA, variante B 0,90, ripostes, isolement, commandement, ravitaillement, 20 tours, score 60/20/20, objectifs 3/2/1, 95 000 Allemands/50 unités : inchangés. Normal/Difficile, aucun bouton TIRER, aucun bonus IA.
-
-Sources Godot 4.5.1 dans `prototype_1870`. Le diagnostic de l’IA Difficile est terminé : 20 tours des 95 unités contre une défense française mobile, 1 936 contrôles réussis. Au T12, 17 unités restent sans commande et 106,25 PA sont inutilisés ; les Prussiens finissent par prendre le dernier objectif au T19 et gagnent 82,42 contre 16,65. Congestion de progression, choix de tirs avant assaut et sécurisation des conquêtes sont détaillés dans le rapport. Ce n’est pas une reproduction de la partie personnelle du joueur. Aucune correction du comportement IA n’est appliquée à cet APK ; l’accord de l’utilisateur est attendu. Les versions précédentes restent archivées dans `releases` et l’historique Git.
+APK réellement compilé et signé. **Aucun essai physique Android ni émulateur revendiqué.** Version expérimentale ; les rapports détaillent les limites. V75, V76 et la branche principale sont conservées.
