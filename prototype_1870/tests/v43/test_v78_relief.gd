@@ -50,4 +50,10 @@ func _initialize():
  check(Relief.choose(p,d).is_empty(),"another actual objective garrison cannot be borrowed for relief")
  e=relief_fixture();view=observed(e);var twin=view.duplicate(true);view.state.ai_difficulty="medium";twin.state.ai_difficulty="hard";var old=NormalV75.new();old.profiles=profiles
  check(bot().choose(view)==old.choose(twin),"Normal still returns exactly the independent V75 order")
+ # A cut known from the own-unit report must not disappear just because
+ # its hidden cause is absent from the observed planning board.
+ e=relief_fixture();view=observed(e);view.state.units[0].supply_ok=false;p=Planning.new(view.pack,view.state);d=Defence.new();d.prepare(p,Links.strict_networks(p,0))
+ check(d.origin_links[0].unknown_supply and Relief.choose(p,d).is_empty(),"no relief into an own objective already known to be unsupplied under fog")
+ e=relief_fixture();view=observed(e);view.state.units[0].command_ok=false;p=Planning.new(view.pack,view.state);d=Defence.new();d.prepare(p,Links.strict_networks(p,0))
+ check(d.origin_links[0].unknown_command and Relief.choose(p,d).is_empty(),"same command group cannot pretend to restore an unexplained command cut merely by swapping its garrison")
  print("V78 GARRISON RELIEF ",checks-failures,"/",checks);quit(1 if failures else 0)

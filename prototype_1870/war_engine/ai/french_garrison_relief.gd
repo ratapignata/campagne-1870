@@ -38,10 +38,12 @@ static func exhausted(e,n: int) -> bool:
 static func reserve(e,d,goal: int,old: int=-1) -> Dictionary:
  var best={};var value=-INF;var saved=0
  if old>=0:
+  if not d.origin_links[old].supply_ok:return {}
   saved=e.state.units[old].strength;e.state.units[old].strength=0;e.planning_occupants.erase(goal)
  for n in d.origin_links:
   var u=e.state.units[n];var start=e.unit_cell(u)
   if n==old or not Infantry.infantry(e,n) or not e.can_act(n) or u.morale!="stable" or e.formation(n)=="column":continue
+  if old>=0 and d.origin_links[old].get("unknown_command",false) and str(u.get("command_group",""))==str(e.state.units[old].get("command_group","")):continue
   if old>=0 and float(u.strength)<float(saved)*1.5:continue
   if float(u.strength)<maxf(1000.0,float(u.initial_strength)*(1.0-float(e.pack.rules.morale.major_losses))) or not u.get("command_ok",true) or not u.get("supply_ok",true):continue
   if not e.objective_at(start).is_empty() or e.distance(start,goal)>3:continue
@@ -69,7 +71,7 @@ static func choose(e,d) -> Dictionary:
    # visible after saving/reloading between the two normal moves.
    var former=false
    for n in d.origin_links:
-    if exhausted(e,n) and e.distance(e.unit_cell(e.state.units[n]),goal)<=2:former=true;break
+    if exhausted(e,n) and d.origin_links[n].supply_ok and e.distance(e.unit_cell(e.state.units[n]),goal)<=2:former=true;break
    if former:candidate=reserve(e,d,goal)
   elif int(e.state.units[old].side)==int(e.state.side) and exhausted(e,old) and e.can_act(old):
    var replacement=reserve(e,d,goal,old)
