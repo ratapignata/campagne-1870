@@ -1,6 +1,7 @@
 extends RefCounted
 # Decisions consume a sanitized observation only. No access to the live engine.
 const Rules=preload("res://war_engine/ai/planning_engine.gd")
+const Collective=preload("res://war_engine/ai/french_collective.gd")
 const FrenchCounter=preload("res://war_engine/ai/french_counterattacks.gd")
 const FrenchNiederwald=preload("res://war_engine/ai/french_niederwald.gd")
 const FrenchPrepared=preload("res://war_engine/ai/french_prepared_defence.gd")
@@ -74,6 +75,18 @@ func choose(view: Dictionary) -> Dictionary:
 		if int(e.state.units[j].side)!=int(e.state.side) and e.state.units[j].morale!="routed":
 			var pos=e.unit_cell(e.state.units[j])
 			enemy_screen[pos]=6 if e.state.units[j].get("entrenched",false) else 3
+	if hard_defensive and Collective.emergency(view):
+		var targets=Collective.cutting_targets(e,defence)
+		var response=Collective.counter(e,defence,self,targets)
+		if response.is_empty():response=Collective.headquarters(e,defence)
+		if response.is_empty():response=Collective.reconnect_battery(e,defence)
+		if response.is_empty():response=Collective.regroup(e,defence)
+		if not response.is_empty():
+			relocation={}
+			if response.kind=="limber":
+				var gun=e.unit_index(response.unit)
+				relocation={"unit":response.unit,"path":response.path.duplicate(),"turn":e.state.turn,"side":e.state.side,"ap":int(e.state.units[gun].ap)-int(e.weapon(gun).deployment_ap)}
+			return response
 	if hard_defensive:
 		var protection=FrenchPrepared.headquarters_escape(e,defence)
 		if protection.is_empty():protection=FrenchPrepared.corridor_escape(e,defence)
