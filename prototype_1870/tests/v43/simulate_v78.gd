@@ -27,7 +27,7 @@ func _initialize():
     var view=e.observation(0)
     if load("res://war_engine/ai/french_collective.gd").emergency(view):
      var p=load("res://war_engine/ai/planning_engine.gd").new(view.pack,view.state);var d=load("res://war_engine/ai/french_defence.gd").new();d.prepare(p,load("res://war_engine/core/support.gd").strict_networks(p,0))
-     if not load("res://war_engine/ai/french_collective.gd").reconnect_battery(p,d).is_empty():prefix_valid=false;break
+     if not load("res://war_engine/ai/french_collective.gd").reconnect_battery(p,d).is_empty() or not load("res://war_engine/ai/french_collective.gd").cutting_targets(p,d).is_empty():prefix_valid=false;break
    check(dispatch(e,row.action) and e.validate(e.state),"recorded chronological prefix uses native legal orders")
   if prefix_valid:
    check(previous.actions[-1].action.kind=="end","resume at a completed phase; no in-phase AI continuation is carried across")
@@ -37,7 +37,7 @@ func _initialize():
    var prior_ms=0
    for phase in previous.phases:prior_ms+=int(phase.phase_ms)
    clock-=prior_ms
-   print("RESUME VERIFIED ",previous.actions.size()," native orders; new battery branch inactive throughout prefix")
+   print("RESUME VERIFIED ",previous.actions.size()," native orders; new battery branch and changed relief-fire branch inactive throughout prefix")
   else:
    e=Rules.new(data);e.new_game(1,"hard");e.state.seed=seed_value;e.state.ai_style=style
    print("PREFIX REJECTED: new policy could differ; restarting from actual scenario initial state")

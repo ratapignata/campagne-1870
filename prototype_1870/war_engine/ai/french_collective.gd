@@ -50,16 +50,9 @@ static func counter(e,d,brain,targets: Dictionary) -> Dictionary:
    if float(forecast.ratio)<float(forecast.minimum) or loss>float(u.strength)*0.25:continue
    var score=float(targets[j])-loss*2.0
    if score>value:value=score;best={"kind":"assault","unit":u.id,"target":e.state.units[j].id}
- # A real legal volley may remove the blocker without leaving a strongpoint.
- if not best.is_empty():return best
- for n in d.origin_links:
-  if not e.can_act(n) or e.headquarters(n) or e.cavalry(n):continue
-  for j in targets:
-   if e.fire_status(n,j)!="ok":continue
-   var loss=brain.mean_loss(e,n,j)
-   if loss<=0:continue
-   var score=loss+minf(100.0,float(targets[j])/50.0)
-   if score>value:value=score;best={"kind":"fire","unit":e.state.units[n].id,"target":e.state.units[j].id}
+ # Keep firing decisions in the existing fire plans, after urgent escapes.
+ # A hopeless attempt to shoot down a large blocker must not consume the PA
+ # required to move the formations it is isolating.
  return best
 
 # A safe HQ destination must serve its actual command group. Running to the
