@@ -1,5 +1,6 @@
 extends "res://war_engine/ai/v75_normal_ai.gd"
 # French Hard: V75 reference decisions plus narrow, native-legal safeguards.
+const Relief=preload("res://war_engine/ai/french_garrison_relief.gd")
 const Collective=preload("res://war_engine/ai/french_collective.gd")
 const CurrentDefence=preload("res://war_engine/ai/french_defence.gd")
 const CurrentSector=preload("res://war_engine/ai/french_sector_plan.gd")
@@ -19,6 +20,7 @@ func urgent(e,d) -> Dictionary:
   if action.is_empty():action=Collective.regroup(e,d)
  if action.is_empty():action=Nieder.occupy(e,d)
  if action.is_empty():action=Counter.choose(e,d,self,true)
+ if action.is_empty():action=Relief.choose(e,d)
  if not action.is_empty():return action
  # Keep the specific low-crew shelter correction without importing the whole
  # V77 battery movement policy into healthy V75 batteries.
@@ -33,6 +35,7 @@ func urgent(e,d) -> Dictionary:
  return action
 func needs_preparation(view: Dictionary) -> bool:
  if Collective.emergency(view):return true
+ if Relief.possible(view):return true
  # Only prepare optional local counters when a visible enemy is near a gun/HQ.
  for ally in view.state.units:
   if int(ally.side)!=0:continue
