@@ -16,6 +16,13 @@ func _initialize():
   var action=brain.choose(observed(e));check(action.kind=="fire" and action.unit=="fr_9" and dispatch(e,action),"each native two-PA volley is actually executed")
  check(e.state.units[0].ap==0 and e.state.shots==2 and e.validate(e.state),"two volleys cost four PA, with real ammunition, casualties and reactions")
  check(before==original,"caller observation remains unchanged")
+ # Depletion keeps its native penalty, but a useful three-hex volley must
+ # not be suppressed by an extra AI-only ammunition recovery preference.
+ e=small(["fr_9","pru_36","qg_fr_Pellé"],[[10,3],[10,6],[9,1]])
+ e.state.units[0].ammo_level=2;brain=bot()
+ for k in range(2):
+  var shot=brain.choose(observed(e));check(shot.kind=="fire" and dispatch(e,shot),"productive depleted-ammunition infantry volley precedes optional recovery")
+ check(e.state.units[0].ap==0 and e.state.units[0].ammo_level==2 and is_equal_approx(e.ammo_factor(0),0.65),"extra real firing retains the native depletion penalty and pays all PA")
  # A covered reserve with only two PA left retains its last legal volley.
  e=small(["fr_9","pru_36","qg_fr_Pellé"],[[10,3],[10,6],[9,1]])
  e.pack.map.tiles[e.unit_cell(e.state.units[0])]="village";e.state.units[0].ap=8

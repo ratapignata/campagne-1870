@@ -154,8 +154,8 @@ static func recapture(e,d,brain) -> Dictionary:
 
 # Use real opportunities before optional movement and before digging would
 # consume the final volley. Still dig first when both actions are affordable.
-# A depleted regiment conserves ammunition at long range, but may fight at
-# close range. No free reload, extra shot, accuracy or damage is introduced.
+# Prefer a still-productive depleted-ammunition volley to optional recovery.
+# No free reload, extra shot, accuracy or damage is introduced.
 static func volley(e,d,settings: Dictionary) -> Dictionary:
  var best={};var value=-INF
  for n in d.origin_links:
@@ -164,7 +164,6 @@ static func volley(e,d,settings: Dictionary) -> Dictionary:
   var target=Fire.rifle_target(e,d,n,settings)
   if target.is_empty():continue
   var j=e.unit_index(target);var distance=e.distance(start,e.unit_cell(e.state.units[j]))
-  if int(u.get("ammo_level",0))>=2 and distance>2 and e.rest_status(n)=="ok":continue
   var loss=Fire.expected_loss(e,n,j);var response=Fire.expected_loss(e,j,n,float(e.pack.rules.combat.reaction_factor)) if e.reaction_status(j,n)=="ok" else 0.0
   if loss<10.0 or response>=float(u.strength)*0.3 or response>loss*1.5:continue
   # Rejected withdrawals must not be replaced with stationary open-field fire.
