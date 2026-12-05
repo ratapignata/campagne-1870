@@ -1,0 +1,18 @@
+{
+  "suites": 50,
+  "checks": 7387,
+  "passed_suites": 50,
+  "failed_suites": 0,
+  "full_campaign_gameplay_commit": "4cc1e4d",
+  "final_gameplay_commit": "c1c01b4",
+  "reexecuted_french_suites_after_last_ammunition_preference_change": [
+    "v43/test_v79",
+    "v43/test_v75",
+    "v43/test_v702",
+    "v43/test_v704",
+    "v43/test_v705",
+    "v43/test_v76_normal"
+  ],
+  "reexecuted_checks": 518,
+  "scope_of_final_change": "removes only an additional rifle recovery preference; unaffected native rules, graphics, Normal and Prussian policies remain byte-identical"
+}
