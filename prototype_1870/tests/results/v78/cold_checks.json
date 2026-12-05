@@ -1,0 +1,37 @@
+[
+  {
+    "test": "v43/test_v76_normal",
+    "exit": 0,
+    "passed": true,
+    "seconds": 38.264,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV76 NORMAL V75 118/118\n"
+  },
+  {
+    "test": "v43/test_v78",
+    "exit": 0,
+    "passed": true,
+    "seconds": 3.984,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV78 HQ COVERAGE { \"kind\": \"move\", \"unit\": \"qg_fr_Pellé\", \"path\": [40, 41, 72, 102, 132, 162, 192] } -> { \"kind\": \"move\", \"unit\": \"qg_fr_Pellé\", \"path\": [40, 41, 72, 102, 132, 162, 192] }\nV78 GUN RECONNECTION { \"kind\": \"limber\", \"unit\": \"art_fr_Pellé0\", \"path\": [370, 340] }\nV78 COLLECTIVE DEFENCE 24/24\n"
+  },
+  {
+    "test": "v43/test_v77_batteries",
+    "exit": 0,
+    "passed": true,
+    "seconds": 4.776,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV77 BATTERY FIRE 24/24\n"
+  },
+  {
+    "test": "intro_bd/test_resume_direct",
+    "exit": 0,
+    "passed": true,
+    "seconds": 3.607,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nDIRECT RESUME 9/9\n"
+  },
+  {
+    "test": "v43/test_v78_relief",
+    "exit": 0,
+    "passed": true,
+    "seconds": 4.208,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nRELIEF RESERVE { \"kind\": \"move\", \"unit\": \"fr_9\", \"path\": [130, 131, 161] }\nRELIEF RETIRE { \"kind\": \"move\", \"unit\": \"fr_8\", \"path\": [161, 160] }\nRELIEF ENTER { \"kind\": \"move\", \"unit\": \"fr_9\", \"path\": [130, 131, 161] }\nV78 GARRISON RELIEF 19/19\n"
+  }
+]

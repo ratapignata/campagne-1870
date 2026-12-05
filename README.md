@@ -1,25 +1,37 @@
-# 1870 — V77 Graphisme12 + BD2
+# 1870 — V78 Graphisme12 + BD2
 
-V77 d’essai — Graphisme 12 et introduction BD 2.
+V78 d’essai — Graphisme 12 et introduction BD 2.
 
 ## Téléchargements
 
-- **[Télécharger l’APK Android V77 — 85,4 Mio](https://github.com/ratapignata/campagne-1870/raw/refs/heads/v77-downloads/releases/1870_V77_Graphisme12_BD2.apk)**
-- [Télécharger les sources complètes ZIP](https://github.com/ratapignata/campagne-1870/raw/refs/heads/v77-downloads/releases/1870_V77_Graphisme12_BD2_Sources.zip)
-- [Parcourir les dossiers sources](https://github.com/ratapignata/campagne-1870/tree/v77-publication/prototype_1870)
-- [Tests réellement exécutés](https://github.com/ratapignata/campagne-1870/blob/v77-publication/releases/TESTS_V77.md) et [comparaison V76/V77](https://github.com/ratapignata/campagne-1870/blob/v77-publication/releases/COMPARAISON_IA_V77.md).
-- [Empreintes SHA256](https://github.com/ratapignata/campagne-1870/blob/v77-publication/releases/SHA256_V77.txt).
+- **[Télécharger l’APK Android V78 — 85,4 Mio](https://github.com/ratapignata/campagne-1870/raw/refs/heads/v78-downloads/releases/1870_V78_Graphisme12_BD2.apk)**
+- [Télécharger les sources complètes ZIP — 54,2 Mio](https://github.com/ratapignata/campagne-1870/raw/refs/heads/v78-downloads/releases/1870_V78_Graphisme12_BD2_Sources.zip)
+- [Parcourir les dossiers sources](https://github.com/ratapignata/campagne-1870/tree/v78-publication/prototype_1870)
+- [Rapport comparatif V75/V78](https://github.com/ratapignata/campagne-1870/blob/v78-publication/releases/COMPARAISON_IA_V78.md)
+- [Tests réellement exécutés](https://github.com/ratapignata/campagne-1870/blob/v78-publication/releases/TESTS_V78.md)
+- [Changements](https://github.com/ratapignata/campagne-1870/blob/v78-publication/releases/VERSION_V78.md) et [empreintes SHA256](https://github.com/ratapignata/campagne-1870/blob/v78-publication/releases/SHA256_V78.txt).
 
-Ces liens donnent accès aux fichiers hébergés dans la branche `v77-downloads` de ce dépôt, sans dépendre de l’environnement cloud ChatGPT. Sur Android, ouvrir le lien APK dans Chrome, puis retrouver `1870_V77_Graphisme12_BD2.apk` dans **Mes fichiers → Téléchargements**.
+Ces fichiers sont hébergés dans ce dépôt GitHub et restent accessibles indépendamment de l’environnement cloud ChatGPT. Sur Android, ouvrir le lien APK dans Chrome, puis retrouver **1870_V78_Graphisme12_BD2.apk** dans **Mes fichiers → Téléchargements**.
 
-APK0.8.77, code23, même application et certificat que V75/V76. Pour passer de V75/V76 à V77, une mise à jour conserve le stockage de l’application.
+APK 0.8.78, code Android 24, même application et même certificat que V77. Installer par-dessus V77, sans désinstaller, pour conserver le stockage de l’application. Une ancienne sauvegarde conserve son niveau enregistré ; commencer une nouvelle partie en Normal pour retrouver la politique V75.
 
-## Changements et résultats
+## Changements
 
-**Normal français = V75 figée.** Difficile français : meilleure distinction entre proximité et danger réel pour les batteries, maintien des positions utiles, recul avec marge de sécurité et recherche d’abri après pertes majeures. Soutien de Niederwald et contre-attaques V76 conservés. Les deux modes prussiens, Graphisme12, BD2 et règles de combat sont conservés. Aucun bonus de dégâts, de PA ou de renseignement ajouté.
+**Normal français = V75 conservée.** Le Difficile français affecte des unités plus fortes aux objectifs et peut relever une garnison faible avec une réserve existante. Les deux déplacements paient leurs PA ; aucun effectif n’est créé. Les dégagements, protections des QG et des batteries restent soumis aux liaisons et aux informations autorisées. La relève refuse les fausses prévisions de reconnexion sous brouillard.
 
-Deux secteurs de20 tours/21 unités avec défense française active contre Prusse active figée, mêmes conditions initiales par paire : **23 et26 tirs de canon en V77, contre21 et14 en V76**, pertes directes infligées par l’artillerie **841 et736 contre636 et553**. Les deux batteries et les deux QG survivent dans chaque secteur. Les captures d’objectifs et pertes générales restent mixtes : une défense universellement supérieure n’est pas validée.
+Les deux modes prussiens, Graphisme 12, BD 2 et les règles de combat sont conservés : charge de cavalerie à 2 PA, ripostes, commandement, ravitaillement, isolement, 20 tours, score 60/20/20 et objectifs 3/2/1 inchangés. Aucun bonus de dégâts, de PA ou de renseignement ajouté.
 
-**8 632 contrôles techniques réussis**, plus196 contrôles répétés sur archive extraite sans cache. Un contrôle distinct d’une seule phase française T8 utilise95 unités déclarées. Ces essais ne sont ni une nouvelle bataille complète de95 unités ni le rejeu exact d’une partie humaine.
+## Résultats et limites
 
-APK réellement compilé et signé. **Aucun essai physique Android ni émulateur revendiqué.** Version expérimentale ; les rapports détaillent les limites. V75, V76 et la branche principale sont conservées.
+Quatre batailles complètes de 95 unités et 20 tours servent au comparatif : deux par politique française, avec adversaire prussien actif, mêmes conditions initiales dans chaque paire et règles natives identiques. Les ordres et les observations sont contrôlés, puis les pertes et le score sont recalculés indépendamment depuis les états finaux.
+
+- L’écart de score français s’améliore dans les deux essais : **+4,23 et +1,13 points**.
+- Au total, l’artillerie française effectue **83 tirs contre 72 (+15 %)** et inflige **3 315 pertes directes contre 2 573 (+29 %)**.
+- Les prisonniers français passent de **7 572 à 4 438 (−41 %)**. Les cinq QG survivent dans chaque essai, contre cinq et quatre en V75.
+- Les pertes militaires prussiennes augmentent dans un essai et diminuent dans l’autre. Niederwald tombe un tour plus tôt dans un cas et un tour plus tard dans l’autre ; la survie des batteries n’est pas uniformément meilleure. Les Prussiens gagnent encore les deux batailles.
+
+Deux graines ne prouvent pas une supériorité contre tous les joueurs. Ces simulations ne sont pas un rejeu exact de la partie humaine exportée. Les rapports présentent aussi les candidats précédents rejetés ou mixtes, sans les confondre avec la version livrée.
+
+**49 suites de non-régression réussies (7 360 contrôles)**, 2 611 contrôles sur des copies de sauvegardes V75/V77 et 194 contrôles sur une archive extraite sans cache. Sources et APK correspondent aux fichiers vérifiés.
+
+APK Release réellement compilé et signé. **Aucun essai physique Android ni émulateur n’a été réalisé.** V75, V76, V77 et la branche principale sont conservées.

@@ -1,6 +1,7 @@
 extends RefCounted
 # Decisions consume a sanitized observation only. No access to the live engine.
 const Rules=preload("res://war_engine/ai/planning_engine.gd")
+const FrenchHard78=preload("res://war_engine/ai/french_hard_v78.gd")
 const FrenchCounter=preload("res://war_engine/ai/french_counterattacks.gd")
 const FrenchNiederwald=preload("res://war_engine/ai/french_niederwald.gd")
 const FrenchPrepared=preload("res://war_engine/ai/french_prepared_defence.gd")
@@ -30,6 +31,7 @@ var enemy_screen: Dictionary={}
 var bridge_targets: Dictionary={}
 var normal_brain
 var french_normal_brain
+var french_hard_brain
 var operation_goals: Dictionary={}
 var hard_offensive=false
 var battery_targets: Dictionary={}
@@ -47,6 +49,16 @@ func choose(view: Dictionary) -> Dictionary:
 		var french_view=view.duplicate(true);french_view.state.ai_difficulty="hard"
 		var decision=french_normal_brain.choose(french_view)
 		relocation=french_normal_brain.relocation.duplicate(true)
+		return decision
+	# French Hard extends the measured V75 reference, independently of Normal.
+	if difficulty=="hard" and int(view.state.side)==0 and str(view.pack.id)=="regimental_trial_v43":
+		if french_hard_brain==null:
+			french_hard_brain=FrenchHard78.new()
+			french_hard_brain.profiles=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles_v75.json"))
+		french_hard_brain.relocation=relocation.duplicate(true)
+		var decision=french_hard_brain.choose(view)
+		relocation=french_hard_brain.relocation.duplicate(true);defence=french_hard_brain.defence
+		settings=french_hard_brain.settings;hard_defensive=true;hard_planning=true;hard_offensive=false;offensive=false
 		return decision
 	# Normal is exactly the former V43.11 Hard policy, including relocation state.
 	if difficulty=="medium":

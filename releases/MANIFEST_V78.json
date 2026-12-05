@@ -1,0 +1,60 @@
+{
+  "version": "0.8.78",
+  "version_code": 24,
+  "branch": "v78-france-defense",
+  "baseline_V77_commit": "13066cd",
+  "gameplay_commit": "660c79ebf3b21554730cfa81fa8d24335f10bb54",
+  "source_commit": "788c1a597d03160c6dde8be3f3eb69be2f8ac79c",
+  "normal_france": "Frozen V75 Hard policy, seven modules and profiles, parity verified",
+  "hard_france": "V75 ordinary decisions with targeted native gun/Niederwald/counter safeguards, collective relief and paid replacement of weak objective garrisons; E3 rejected and 2ac mixed after complete benchmarks",
+  "prussian_policies": "Both unchanged",
+  "graphisme12_BD2": "Preserved byte for byte",
+  "native_rules_scenario_weapons_arrivals": "Unchanged byte for byte",
+  "apk": {
+    "file": "1870_V78_Graphisme12_BD2.apk",
+    "bytes": 89542765,
+    "sha256": "f3eb842028a247d9ea9be7ac260039d7378f59224ed9af35208ec3cff0961f4f",
+    "package": "org.woerth1870.prototype.graphics2dexp",
+    "version": "0.8.78",
+    "code": 24,
+    "same_certificate_as_graphisme12": true,
+    "android_device_tested": false,
+    "emulator_tested": false,
+    "apk_zip_valid": true,
+    "zipalign_valid": true,
+    "export_mode": "release"
+  },
+  "sources": {
+    "file": "1870_V78_Graphisme12_BD2_Sources.zip",
+    "bytes": 56867904,
+    "sha256": "b817a4b0eb4b1808c8401246d577bbb06d76f548962151562f68e79bb1684bf6",
+    "all_members_match_committed_sources": true,
+    "runtime_matches_cold_tested_archive_and_build_inputs": true,
+    "runtime_files_compared": 260
+  },
+  "tests": {
+    "suites": 49,
+    "checks": 7360,
+    "passed_suites": 49,
+    "failed_suites": 0,
+    "final_gameplay_commit": "660c79ebf3b21554730cfa81fa8d24335f10bb54",
+    "all_suites_executed_on_final_garrison_candidate": true
+  },
+  "cold_checks": 194,
+  "save_compatibility_versions": [
+    "V75",
+    "V77"
+  ],
+  "simulations": "Four complete chronological native95-unit20-turn battles; two paired seeds/styles, fixed active independent V75 PrussianHard, identical initial state per pair. Not human replays. Unchanged prefixes verified by actually rechoosing French decisions; changed phases restarted from exact native snapshots. Earlier E3 and 2ac candidates separately documented on complete comparisons; eight distinct finished games including the two shared V75 references.",
+  "comparison_summary": {
+    "mean_PR_loss_gain": 390,
+    "mean_FR_score_gain": 1.082105,
+    "mean_FR_margin_gain": 2.6823245,
+    "mean_FR_prisoner_change": -1567,
+    "all_games_higher_PR_losses": false,
+    "all_games_higher_FR_score": true,
+    "all_games_better_FR_margin": true
+  },
+  "remote_publication_performed_during_preparation": false,
+  "known_limit": "Two pairs do not prove universal difficulty against human players; see comparison. No Android device or emulator test."
+}
