@@ -1,0 +1,65 @@
+{
+  "version": "0.8.79",
+  "branch": "v79-france-defense",
+  "baseline_V78_commit": "27f6c5a",
+  "final_gameplay_commit": "c1c01b4",
+  "source_commit": "87d0237c2dbe7c7ae5dad07ea93933f2feea6748",
+  "normal": "Frozen V75 French policy; Prussian policies unchanged",
+  "graphics12_BD2": "Preserved",
+  "native_rules_scenario_weapons_objectives_arrivals": "Byte-identical to V78",
+  "apk": {
+    "file": "1870_V79_Graphisme12_BD2.apk",
+    "bytes": 89555407,
+    "sha256": "748bf4199f14f4a2db5178c4a5aed777eb37120139f9fb5332b0176c8b989e26",
+    "package": "org.woerth1870.prototype.graphics2dexp",
+    "version": "0.8.79",
+    "code": 25,
+    "export_mode": "release",
+    "same_certificate_as_graphisme12": true,
+    "android_device_tested": false,
+    "emulator_tested": false,
+    "apk_zip_valid": true,
+    "zipalign_valid": true
+  },
+  "sources": {
+    "file": "1870_V79_Graphisme12_BD2_Sources.zip",
+    "bytes": 57043088,
+    "sha256": "40b67518e77e676c63acf3da5dfdc9a54ee2ac989e02b3a1cc69c128702dc082",
+    "members": 1649,
+    "all_members_match_committed_sources": true,
+    "runtime_files_matching_cold_built_tested_code": 264
+  },
+  "checks": {
+    "suites": 50,
+    "checks": 7387,
+    "passed_suites": 50,
+    "failed_suites": 0,
+    "full_campaign_gameplay_commit": "4cc1e4d",
+    "final_gameplay_commit": "c1c01b4",
+    "reexecuted_french_suites_after_last_ammunition_preference_change": [
+      "v43/test_v79",
+      "v43/test_v75",
+      "v43/test_v702",
+      "v43/test_v704",
+      "v43/test_v705",
+      "v43/test_v76_normal"
+    ],
+    "reexecuted_checks": 518,
+    "scope_of_final_change": "removes only an additional rifle recovery preference; unaffected native rules, graphics, Normal and Prussian policies remain byte-identical"
+  },
+  "cold_final_checks": 2587,
+  "V78_save_compatibility_checks": 1248,
+  "complete_20_turn_simulations": "Seven synthetic21-unit sector battles including two superseded development candidates; two paired seeds for delivered V79 vs V75 Normal, extra V78 reference in first seed. No new complete95-unit20-turn battle.",
+  "large_scenario_test": "One native95-unit French phase from chronological T8 fixture,146 checks,20 rifle shots and2 cannon shots; partial battle only",
+  "measured_gains": "Higher Prussian casualties and French score in both final sectors; two batteries survive each final sector versus zero and one in Normal",
+  "known_limits": [
+    "Infantry volume target not achieved globally in sectors:136/137 versus157/150 in Normal.",
+    "First Wœrth capture unchanged atT6 in both sectors.",
+    "French remaining strength lower in both sectors.",
+    "Two seeds do not prove universal difficulty against human players.",
+    "Short headless forced exit with music may warn about two Vorbis resources, reproduced in V78.",
+    "No physical Android or emulator test."
+  ],
+  "remote_publication_performed": false,
+  "personal_exports_included": false
+}
