@@ -170,7 +170,10 @@ static func volley(e,d,settings: Dictionary) -> Dictionary:
   # Rejected withdrawals must not be replaced with stationary open-field fire.
   if not u.get("entrenched",false) and float(e.pack.terrains[e.pack.map.tiles[start]].fire_received)>0.65 and e.objective_at(start).is_empty() and d.encirclement_risk(e,n,start)>=2.0:continue
   var order={"kind":"fire","unit":u.id,"target":target}
-  if e.entrench_status(n)=="ok" and float(e.pack.terrains[e.pack.map.tiles[start]].fire_received)<=0.65 and int(u.ap)>=int(e.pack.rules.entrenchment.ap)+int(e.weapon(n).ap):order={"kind":"entrench","unit":u.id}
+  if e.entrench_status(n)=="ok" and float(e.pack.terrains[e.pack.map.tiles[start]].fire_received)<=0.65:
+   var both=int(u.ap)>=int(e.pack.rules.entrenchment.ap)+int(e.weapon(n).ap)
+   var fresh_garrison=not e.objective_at(start).is_empty() and float(u.strength)>=1000.0 and distance>=2
+   if both or fresh_garrison:order={"kind":"entrench","unit":u.id}
   var score=loss-response+d.target_value(e,n,j)
   if distance<=2:score+=20.0
   if score>value:value=score;best=order

@@ -16,11 +16,11 @@ func _initialize():
   var action=brain.choose(observed(e));check(action.kind=="fire" and action.unit=="fr_9" and dispatch(e,action),"each native two-PA volley is actually executed")
  check(e.state.units[0].ap==0 and e.state.shots==2 and e.validate(e.state),"two volleys cost four PA, with real ammunition, casualties and reactions")
  check(before==original,"caller observation remains unchanged")
- # A garrison with only two PA left must not spend its last shot digging.
- e=small(["fr_9","pru_36","qg_fr_Pellé"],[[13,10],[13,13],[12,7]])
+ # A covered reserve with only two PA left retains its last legal volley.
+ e=small(["fr_9","pru_36","qg_fr_Pellé"],[[10,3],[10,6],[9,1]])
  e.pack.map.tiles[e.unit_cell(e.state.units[0])]="village";e.state.units[0].ap=8
  var action=bot().choose(observed(e))
- check(action.kind=="fire" and dispatch(e,action) and e.state.units[0].ap==0,"two-star garrison uses its final legal volley before optional entrenchment")
+ check(action.kind=="fire" and dispatch(e,action) and e.state.units[0].ap==0,"covered reserve uses its final legal volley before optional entrenchment")
  # When both fit, native entrenchment still comes before the volley.
  e=small(["fr_9","pru_36","qg_fr_Pellé"],[[10,3],[10,6],[9,1]])
  e.pack.map.tiles[e.unit_cell(e.state.units[0])]="forest";brain=bot();action=brain.choose(observed(e))

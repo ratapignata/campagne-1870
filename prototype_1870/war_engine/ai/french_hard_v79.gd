@@ -34,6 +34,8 @@ func urgent(e,d) -> Dictionary:
  if action.is_empty():
   var artillery=CurrentArtillery.choose(e,d,true)
   if not artillery.is_empty() and artillery.kind in ["fire","deploy"]:action=artillery
+ if action.is_empty():action=CurrentSector.cover_battery(e,d)
+ if action.is_empty():action=Plan79.Fire.clear_lane(e,d)
  if action.is_empty():action=Plan79.recapture(e,d,self)
  if action.is_empty():action=Plan79.volley(e,d,profiles.hard)
  return action
