@@ -1,4 +1,5 @@
 extends "res://war_engine/ai/french_hard_v78.gd"
+const RiflePositions=preload("res://war_engine/ai/french_rifle_positions.gd")
 const Plan79=preload("res://war_engine/ai/french_plan_v79.gd")
 
 func needs_preparation(view: Dictionary) -> bool:
@@ -38,4 +39,5 @@ func urgent(e,d) -> Dictionary:
  if action.is_empty():action=Plan79.Fire.clear_lane(e,d)
  if action.is_empty():action=Plan79.recapture(e,d,self)
  if action.is_empty():action=Plan79.volley(e,d,profiles.hard)
+ if action.is_empty():action=RiflePositions.choose(e,d)
  return action

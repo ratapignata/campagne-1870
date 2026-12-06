@@ -1,6 +1,7 @@
 extends "res://tests/v43/simulate_v70.gd"
 const Hard78=preload("res://war_engine/ai/french_hard_v78.gd")
 const Initial79=preload("res://tests/reference_v79_initial/french_hard_v79.gd")
+const Fire79=preload("res://tests/reference_v79_fire/french_hard_v79.gd")
 const Reference75=preload("res://tests/reference_v75/tactical_ai.gd")
 func sector():
  var p=data.duplicate(true);p.units=[]
@@ -17,7 +18,7 @@ func _initialize():
  if kind in ["full_t2","full_t5","full_t8"]:
   var checkpoint=int(kind.trim_prefix("full_t"));e.state=JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/v701/v70_ai_T%d.json"%checkpoint));e.normalize()
  else:e.new_game(1,"hard");e.state.seed=seed_value;e.state.ai_style=style
- var initial=e.state.duplicate(true);var french=Reference75.new() if policy=="v75" else Hard78.new() if policy=="v78" else Initial79.new() if policy=="v79" else bot();french.profiles=profiles;var prussian=Reference75.new();prussian.profiles=profiles
+ var initial=e.state.duplicate(true);var french=Reference75.new() if policy=="v75" else Hard78.new() if policy=="v78" else Initial79.new() if policy=="v79" else Fire79.new() if policy=="v79_fire" else bot();french.profiles=profiles;var prussian=Reference75.new();prussian.profiles=profiles
  check(e.validate(e.state),"initial state valid")
  var report={"policy":policy,"scenario":kind,"units":e.state.units.size(),"seed":e.state.seed,"style":e.state.ai_style,"start_turn":e.state.turn,"last_turn":last,"starting_hash":JSON.stringify(initial).sha256_text(),"protocol":"V75 Normal reference versus V78 and V79 French Hard, fixed active V75PrussianHard, same sanitized information and native rules. Sector: synthetic21 original-stat units on original map with declared changed positions/arrivals. Full_t8: original95-unit chronological simulation checkpoint, French activation only. Full: chronological95-unit actual initial scenario, all native arrivals, active fixed Prussian V75. Not a human replay.","phases":[],"actions":[],"complete":false}
  var clock=Time.get_ticks_msec()
