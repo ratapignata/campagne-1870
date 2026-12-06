@@ -36,6 +36,9 @@ func _initialize():
  e=small(["fr_1","fr_9","fr_7","fr_14","qg_fr_Ducrot","qg_fr_Pellé","qg_fr_Raoult","pru_36"],[[11,5],[10,4],[13,10],[18,6],[9,1],[10,1],[17,3],[15,7]])
  e.state.units[1].done=false;e.pack.map.tiles[e.unit_cell(e.state.units[0])]="village"
  var initial_force=e.initial_force(0);brain=bot();action=brain.choose(observed(e))
+ if action.kind=="fire":
+  check(action.unit=="fr_1" and dispatch(e,action) and e.validate(e.state),"small garrison may pay a covering volley before its already planned relief")
+  action=brain.choose(observed(e))
  check(e.state.units[0].initial_strength==700 and action.kind=="move" and action.unit=="fr_1","undersized real 700-man garrison can yield the high-value point to a larger local regiment")
  if action.kind=="move" and action.unit=="fr_1":
   check(dispatch(e,action),"small original garrison retires legally")
