@@ -2,15 +2,15 @@
   "version": "0.8.79",
   "branch": "v79-france-defense",
   "baseline_V78_commit": "27f6c5a",
-  "final_gameplay_commit": "c1c01b4",
-  "source_commit": "87d0237c2dbe7c7ae5dad07ea93933f2feea6748",
+  "final_gameplay_commit": "92a87bdf643a482f015fa41c855e71bad0c7c55d",
+  "source_commit": "e83215e573b16a27ece13d8b84e9d3492ecec4bd",
   "normal": "Frozen V75 French policy; Prussian policies unchanged",
   "graphics12_BD2": "Preserved",
   "native_rules_scenario_weapons_objectives_arrivals": "Byte-identical to V78",
   "apk": {
     "file": "1870_V79_Graphisme12_BD2.apk",
-    "bytes": 89555407,
-    "sha256": "748bf4199f14f4a2db5178c4a5aed777eb37120139f9fb5332b0176c8b989e26",
+    "bytes": 89559694,
+    "sha256": "81d1c158a60c2a2a8b35ae83166ba12083561d8d23f285ff6d7ba2de3b2f0c11",
     "package": "org.woerth1870.prototype.graphics2dexp",
     "version": "0.8.79",
     "code": 25,
@@ -23,39 +23,49 @@
   },
   "sources": {
     "file": "1870_V79_Graphisme12_BD2_Sources.zip",
-    "bytes": 57043088,
-    "sha256": "40b67518e77e676c63acf3da5dfdc9a54ee2ac989e02b3a1cc69c128702dc082",
-    "members": 1649,
+    "bytes": 57361647,
+    "sha256": "8245a82c550d231afe775d41909c26fcf540d449d2008f60c9a8fcc1b991664d",
+    "members": 1686,
     "all_members_match_committed_sources": true,
-    "runtime_files_matching_cold_built_tested_code": 264
+    "runtime_files_matching_cold_built_tested_code": 266
   },
   "checks": {
-    "suites": 50,
-    "checks": 7387,
-    "passed_suites": 50,
+    "suites": 52,
+    "checks": 7430,
     "failed_suites": 0,
-    "full_campaign_gameplay_commit": "4cc1e4d",
-    "final_gameplay_commit": "c1c01b4",
-    "reexecuted_french_suites_after_last_ammunition_preference_change": [
-      "v43/test_v79",
-      "v43/test_v75",
-      "v43/test_v702",
-      "v43/test_v704",
-      "v43/test_v705",
-      "v43/test_v76_normal"
-    ],
-    "reexecuted_checks": 518,
-    "scope_of_final_change": "removes only an additional rifle recovery preference; unaffected native rules, graphics, Normal and Prussian policies remain byte-identical"
+    "full_campaign_gameplay_commit": "92a87bdf643a482f015fa41c855e71bad0c7c55d",
+    "relief_assertion_adapted_then_rerun": true,
+    "cold_suites": 6,
+    "cold_checks": 2626,
+    "repeat_checks_not_added_to_primary_count": true
   },
-  "cold_final_checks": 2587,
   "V78_save_compatibility_checks": 1248,
-  "complete_20_turn_simulations": "Seven synthetic21-unit sector battles including two superseded development candidates; two paired seeds for delivered V79 vs V75 Normal, extra V78 reference in first seed. No new complete95-unit20-turn battle.",
-  "large_scenario_test": "One native95-unit French phase from chronological T8 fixture,146 checks,20 rifle shots and2 cannon shots; partial battle only",
-  "measured_gains": "Higher Prussian casualties and French score in both final sectors; two batteries survive each final sector versus zero and one in Normal",
+  "complete_20_turn_simulations": 17,
+  "complete_20_turn_simulations_of_delivered_policy": 4,
+  "simulation_scope": "Synthetic sectors of21 and26 original-stat units; two paired seeds. Active fixed V75 PrussianHard. No new complete95-unit20-turn chronological battle or exact replay of human decisions. All results including adverse comparisons included.",
+  "large_scenario_test": {
+    "units": 95,
+    "start_turn": 8,
+    "french_phases": 1,
+    "checks": 144,
+    "rifle_shots": 22,
+    "cannon_shots": 2,
+    "complete_battle": false,
+    "reference_activations_at_identical_T8": {
+      "Normal_V75": {
+        "rifle_shots": 22,
+        "cannon_shots": 4
+      },
+      "superseded_ec83324": {
+        "rifle_shots": 20,
+        "cannon_shots": 2
+      }
+    }
+  },
   "known_limits": [
-    "Infantry volume target not achieved globally in sectors:136/137 versus157/150 in Normal.",
-    "First Wœrth capture unchanged atT6 in both sectors.",
-    "French remaining strength lower in both sectors.",
+    "Global infantry fire volume target not achieved versus Normal in these sectors.",
+    "Defence results remain mixed; cannot claim greater overall difficulty in every situation.",
+    "Batteries survive better in21-unit tests; reserve-rich sector results are also included without selection.",
     "Two seeds do not prove universal difficulty against human players.",
     "Short headless forced exit with music may warn about two Vorbis resources, reproduced in V78.",
     "No physical Android or emulator test."
