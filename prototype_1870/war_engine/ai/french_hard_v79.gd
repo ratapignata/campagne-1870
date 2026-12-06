@@ -40,4 +40,5 @@ func urgent(e,d) -> Dictionary:
  if action.is_empty():action=Plan79.recapture(e,d,self)
  if action.is_empty():action=Plan79.volley(e,d,profiles.hard)
  if action.is_empty():action=RiflePositions.choose(e,d)
- return action
+ var cover=Plan79.covering_volley(e,d,action)
+ return action if cover.is_empty() else cover

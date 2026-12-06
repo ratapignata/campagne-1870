@@ -36,8 +36,17 @@ func _initialize():
  view=observed(e);stamp=view.duplicate(true);p=Planning.new(view.pack,view.state);d=Defence.new();d.prepare(p,Links.strict_networks(p,0));planned=p.state.duplicate(true)
  check(e.state.units[1].supply_ok and d.corridor_alerts.has(1),"visible rear pressure triggers anticipation before double isolation")
  old=former().choose(view);brain=bot();action=brain.choose(view)
+ # V79 may cover this already chosen short escape with a paid volley.
+ # Require the actual escape afterwards, retaining every original assertion.
+ if action.kind=="fire":
+  check(action.unit=="fr_17" and view==stamp and p.state==planned,"only the withdrawing wood formation may use a covering volley")
+  check(dispatch(e,action) and e.validate(e.state),"covering volley is a real paid native shot")
+  var remaining=int(e.state.units[1].ap);action=brain.choose(observed(e))
+  check(action.kind=="move" and action.unit=="fr_17" and e.path_cost(action.path,1)<=remaining,"short corridor retreat remains executable after the volley")
+  view=observed(e);stamp=view.duplicate(true)
  check(action.kind=="move" and action.unit=="fr_17" and view==stamp and p.state==planned,"threatened wood formation gets a real escape without mutating inputs")
- check(dispatch(e,action) and e.state.units[1].ap>=int(e.weapon(1).ap) and e.state.units[1].ap<16,"short corridor evacuation preserves the paid rifle budget")
+ var paid_rifle=e.state.shots>0
+ check(dispatch(e,action) and (paid_rifle or e.state.units[1].ap>=int(e.weapon(1).ap)) and e.state.units[1].ap<16,"short corridor evacuation preserves or has already spent the paid rifle budget")
  check(e.state.units[0].cell==[18,6] and e.state.objective_owners.niederwald==0,"single threatened flank does not automatically abandon the Niederwald garrison")
  var after=Links.strict_report(e,1,Links.strict_networks(e,0));check(after.supply_ok and not after.encircled and e.validate(e.state),"escaped formation remains supplied and legally connected")
  e=small(["fr_15","fr_17","fr_7","qg_fr_Raoult","pru_37"],[[18,6],[19,5],[15,3],[15,2],[18,9]])

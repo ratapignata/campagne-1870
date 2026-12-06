@@ -177,3 +177,28 @@ static func volley(e,d,settings: Dictionary) -> Dictionary:
   if distance<=2:score+=20.0
   if score>value:value=score;best=order
  return best
+
+# A productive volley may precede an already chosen short withdrawal.
+# The full chosen route must remain affordable, predicted native reaction
+# losses must be limited, and a known third-party interceptor excludes it.
+# Re-evaluate the withdrawal after the native shot; never grant free AP.
+static func covering_volley(e,d,move: Dictionary) -> Dictionary:
+ if move.is_empty() or move.kind!="move" or move.has("counter_target"):return {}
+ var n=e.unit_index(move.unit)
+ if n<0 or not Infantry.infantry(e,n) or not e.can_act(n):return {}
+ var u=e.state.units[n];var start=e.unit_cell(u)
+ if u.morale!="stable":return {}
+ var withdrawing=d.needs_withdrawal(e,n,start) or not u.get("command_ok",true) or not u.get("supply_ok",true)
+ if not withdrawing and (e.objective_at(start).is_empty() or not Relief.exhausted(e,n)):return {}
+ var cost=e.path_cost(move.path,n)
+ if cost<=0 or int(u.ap)<int(e.weapon(n).ap)+cost:return {}
+ var best={};var value=-INF
+ for j in Fire.targets(e,n):
+  var response=Fire.expected_loss(e,j,n,float(e.pack.rules.combat.reaction_factor)) if e.reaction_status(j,n)=="ok" else 0.0
+  var interceptor=e.first_interceptor(n,j)
+  if interceptor>=0 and interceptor!=j:continue
+  var loss=Fire.expected_loss(e,n,j)
+  if loss<10.0 or response>=float(u.strength)*0.25 or response>loss*1.5:continue
+  var score=loss+d.target_value(e,n,j)
+  if score>value:value=score;best={"kind":"fire","unit":u.id,"target":e.state.units[j].id}
+ return best

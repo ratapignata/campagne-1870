@@ -1,0 +1,10455 @@
+{
+	"new_order": {
+		"kind": "fire",
+		"target": "pru_42",
+		"unit": "fr_9"
+	},
+	"old_order": {
+		"kind": "move",
+		"path": [
+			282.0,
+			251.0
+		],
+		"unit": "fr_9"
+	},
+	"pack": {
+		"ai": {
+			"adjacent_threat": 14.0,
+			"assault": 110.0,
+			"assault_min_ratio": 1.15,
+			"attacking_side": 1.0,
+			"capture": 100.0,
+			"charge_min_ratio": 1.15,
+			"cover": 8.0,
+			"entrench_objective": 112.0,
+			"entrench_position": 60.0,
+			"fire": 90.0,
+			"firing_position": 18.0,
+			"formation_column_goal_distance": 5.0,
+			"formation_column_min_ap": 12.0,
+			"formation_cover_threshold": 0.85,
+			"formation_priority": 86.0,
+			"formation_safe_distance": 5.0,
+			"goal_progress": 12.0,
+			"rally": 130.0
+		},
+		"description_key": "v43_detail",
+		"historical_note": "Variante technique V42 lot 8 : total imposé 95 000, 50 unités allemandes. Effectifs, identités et rattachements des renforts non validés historiquement.",
+		"historical_references": {
+			"chassepot": [
+				"https://archives-nationales-travail.culture.gouv.fr/Decouvrir/Dossiers-du-mois/La-guerre-de-1870-un-desastre-economique-et-social",
+				"https://www.cheminsdememoire.gouv.fr/fr/le-fusil-chassepot"
+			],
+			"krupp": [
+				"https://www.6aout1870.com/docHisto.php?nom=declaration",
+				"https://www.napoleon.org/histoire-des-2-empires/articles/une-chronique-de-christophe-pommier-pourquoi-la-france-ne-sest-elle-pas-equipee-de-canons-krupp-avant-1870/"
+			]
+		},
+		"historical_status": "PROVISIONAL_GAMEPLAY_NOT_VERIFIED",
+		"id": "regimental_trial_v43",
+		"initial_owner": 0.0,
+		"map": {
+			"elevations": [
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				1.0,
+				1.0,
+				1.0,
+				2.0,
+				1.0,
+				2.0,
+				1.0,
+				2.0,
+				1.0,
+				2.0,
+				1.0,
+				2.0,
+				1.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				1.0,
+				2.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				1.0,
+				2.0,
+				2.0,
+				2.0,
+				1.0,
+				2.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				1.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				1.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				2.0,
+				1.0,
+				2.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				1.0,
+				2.0,
+				1.0,
+				2.0,
+				2.0,
+				2.0,
+				1.0,
+				1.0,
+				0.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				1.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0,
+				2.0
+			],
+			"elsasshausen_morsbronn_route": [
+				135.0,
+				136.0,
+				107.0,
+				108.0,
+				79.0,
+				110.0,
+				111.0,
+				141.0,
+				171.0,
+				201.0,
+				232.0,
+				233.0,
+				264.0,
+				265.0,
+				296.0,
+				297.0,
+				328.0
+			],
+			"height": 20.0,
+			"labels": [
+				{
+					"cell": [
+						11.0,
+						5.0
+					],
+					"text": "Frœschwiller"
+				},
+				{
+					"cell": [
+						13.0,
+						10.0
+					],
+					"text": "Wœrth"
+				},
+				{
+					"cell": [
+						3.0,
+						7.0
+					],
+					"text": "Langensoultzbach"
+				},
+				{
+					"cell": [
+						6.0,
+						3.0
+					],
+					"text": "Nehwiller"
+				},
+				{
+					"cell": [
+						15.0,
+						4.0
+					],
+					"text": "Elsasshausen"
+				},
+				{
+					"cell": [
+						17.0,
+						11.0
+					],
+					"text": "Spachbach"
+				},
+				{
+					"cell": [
+						22.0,
+						14.0
+					],
+					"text": "Gunstett"
+				},
+				{
+					"cell": [
+						28.0,
+						10.0
+					],
+					"text": "Morsbronn"
+				},
+				{
+					"cell": [
+						9.0,
+						15.0
+					],
+					"text": "Gœrsdorf"
+				},
+				{
+					"cell": [
+						22.0,
+						7.0
+					],
+					"text": "Albrechtshäuser"
+				},
+				{
+					"cell": [
+						18.0,
+						6.0
+					],
+					"text": "Niederwald"
+				},
+				{
+					"arrow_cell": [
+						5.0,
+						0.0
+					],
+					"cell": [
+						6.0,
+						2.0
+					],
+					"text": "Vers Reichshoffen"
+				}
+			],
+			"neighbor_distance_m": 350.0,
+			"north_left": true,
+			"river_edges": [
+				{
+					"a": 311.0,
+					"b": 341.0,
+					"bridge": false
+				},
+				{
+					"a": 313.0,
+					"b": 343.0,
+					"bridge": false
+				},
+				{
+					"a": 315.0,
+					"b": 345.0,
+					"bridge": false
+				},
+				{
+					"a": 335.0,
+					"b": 365.0,
+					"bridge": false
+				},
+				{
+					"a": 337.0,
+					"b": 367.0,
+					"bridge": false
+				},
+				{
+					"a": 337.0,
+					"b": 368.0,
+					"bridge": false
+				},
+				{
+					"a": 338.0,
+					"b": 368.0,
+					"bridge": false
+				},
+				{
+					"a": 339.0,
+					"b": 368.0,
+					"bridge": false
+				},
+				{
+					"a": 339.0,
+					"b": 369.0,
+					"bridge": false
+				},
+				{
+					"a": 339.0,
+					"b": 370.0,
+					"bridge": false
+				},
+				{
+					"a": 340.0,
+					"b": 341.0,
+					"bridge": false
+				},
+				{
+					"a": 340.0,
+					"b": 370.0,
+					"bridge": false
+				},
+				{
+					"a": 341.0,
+					"b": 342.0,
+					"bridge": false
+				},
+				{
+					"a": 342.0,
+					"b": 343.0,
+					"bridge": false
+				},
+				{
+					"a": 342.0,
+					"b": 372.0,
+					"bridge": false
+				},
+				{
+					"a": 343.0,
+					"b": 344.0,
+					"bridge": false,
+					"bridge_from_turn": 4.0,
+					"name_key": "bridge_woerth"
+				},
+				{
+					"a": 344.0,
+					"b": 345.0,
+					"bridge": false
+				},
+				{
+					"a": 344.0,
+					"b": 374.0,
+					"bridge": false
+				},
+				{
+					"a": 345.0,
+					"b": 346.0,
+					"bridge": false
+				},
+				{
+					"a": 346.0,
+					"b": 376.0,
+					"bridge": false
+				},
+				{
+					"a": 347.0,
+					"b": 376.0,
+					"bridge": false
+				},
+				{
+					"a": 347.0,
+					"b": 377.0,
+					"bridge": false
+				},
+				{
+					"a": 347.0,
+					"b": 378.0,
+					"bridge": false
+				},
+				{
+					"a": 348.0,
+					"b": 378.0,
+					"bridge": false
+				},
+				{
+					"a": 349.0,
+					"b": 378.0,
+					"bridge": false
+				},
+				{
+					"a": 349.0,
+					"b": 379.0,
+					"bridge": false
+				},
+				{
+					"a": 349.0,
+					"b": 380.0,
+					"bridge": false
+				},
+				{
+					"a": 350.0,
+					"b": 380.0,
+					"bridge": false
+				},
+				{
+					"a": 351.0,
+					"b": 380.0,
+					"bridge": false
+				},
+				{
+					"a": 351.0,
+					"b": 381.0,
+					"bridge": false
+				},
+				{
+					"a": 363.0,
+					"b": 393.0,
+					"bridge": false
+				},
+				{
+					"a": 363.0,
+					"b": 394.0,
+					"bridge": false
+				},
+				{
+					"a": 364.0,
+					"b": 365.0,
+					"bridge": false
+				},
+				{
+					"a": 364.0,
+					"b": 394.0,
+					"bridge": false
+				},
+				{
+					"a": 365.0,
+					"b": 366.0,
+					"bridge": false
+				},
+				{
+					"a": 366.0,
+					"b": 367.0,
+					"bridge": false
+				},
+				{
+					"a": 366.0,
+					"b": 396.0,
+					"bridge": false
+				},
+				{
+					"a": 381.0,
+					"b": 382.0,
+					"bridge": false
+				},
+				{
+					"a": 382.0,
+					"b": 412.0,
+					"bridge": true
+				},
+				{
+					"a": 383.0,
+					"b": 412.0,
+					"bridge": false
+				},
+				{
+					"a": 383.0,
+					"b": 413.0,
+					"bridge": false
+				},
+				{
+					"a": 387.0,
+					"b": 417.0,
+					"bridge": false
+				},
+				{
+					"a": 390.0,
+					"b": 420.0,
+					"bridge": false
+				},
+				{
+					"a": 391.0,
+					"b": 420.0,
+					"bridge": false
+				},
+				{
+					"a": 391.0,
+					"b": 421.0,
+					"bridge": false
+				},
+				{
+					"a": 391.0,
+					"b": 422.0,
+					"bridge": false
+				},
+				{
+					"a": 392.0,
+					"b": 393.0,
+					"bridge": false
+				},
+				{
+					"a": 392.0,
+					"b": 422.0,
+					"bridge": false
+				},
+				{
+					"a": 413.0,
+					"b": 414.0,
+					"bridge": false
+				},
+				{
+					"a": 414.0,
+					"b": 444.0,
+					"bridge": false
+				},
+				{
+					"a": 415.0,
+					"b": 444.0,
+					"bridge": false
+				},
+				{
+					"a": 415.0,
+					"b": 445.0,
+					"bridge": false
+				},
+				{
+					"a": 415.0,
+					"b": 446.0,
+					"bridge": false
+				},
+				{
+					"a": 416.0,
+					"b": 417.0,
+					"bridge": false
+				},
+				{
+					"a": 416.0,
+					"b": 446.0,
+					"bridge": false
+				},
+				{
+					"a": 417.0,
+					"b": 418.0,
+					"bridge": false
+				},
+				{
+					"a": 418.0,
+					"b": 448.0,
+					"bridge": false
+				},
+				{
+					"a": 419.0,
+					"b": 448.0,
+					"bridge": false
+				},
+				{
+					"a": 419.0,
+					"b": 449.0,
+					"bridge": false
+				}
+			],
+			"road_edges": [
+				[
+					5.0,
+					35.0
+				],
+				[
+					12.0,
+					13.0
+				],
+				[
+					12.0,
+					42.0
+				],
+				[
+					13.0,
+					14.0
+				],
+				[
+					14.0,
+					15.0
+				],
+				[
+					15.0,
+					16.0
+				],
+				[
+					35.0,
+					65.0
+				],
+				[
+					41.0,
+					42.0
+				],
+				[
+					42.0,
+					72.0
+				],
+				[
+					65.0,
+					95.0
+				],
+				[
+					72.0,
+					102.0
+				],
+				[
+					79.0,
+					108.0
+				],
+				[
+					79.0,
+					110.0
+				],
+				[
+					95.0,
+					96.0
+				],
+				[
+					95.0,
+					125.0
+				],
+				[
+					96.0,
+					97.0
+				],
+				[
+					97.0,
+					128.0
+				],
+				[
+					99.0,
+					128.0
+				],
+				[
+					99.0,
+					130.0
+				],
+				[
+					101.0,
+					130.0
+				],
+				[
+					101.0,
+					132.0
+				],
+				[
+					102.0,
+					132.0
+				],
+				[
+					103.0,
+					132.0
+				],
+				[
+					103.0,
+					133.0
+				],
+				[
+					107.0,
+					108.0
+				],
+				[
+					107.0,
+					136.0
+				],
+				[
+					110.0,
+					111.0
+				],
+				[
+					111.0,
+					141.0
+				],
+				[
+					125.0,
+					154.0
+				],
+				[
+					131.0,
+					132.0
+				],
+				[
+					131.0,
+					161.0
+				],
+				[
+					132.0,
+					162.0
+				],
+				[
+					133.0,
+					134.0
+				],
+				[
+					134.0,
+					135.0
+				],
+				[
+					135.0,
+					136.0
+				],
+				[
+					141.0,
+					171.0
+				],
+				[
+					154.0,
+					184.0
+				],
+				[
+					162.0,
+					192.0
+				],
+				[
+					171.0,
+					201.0
+				],
+				[
+					183.0,
+					184.0
+				],
+				[
+					183.0,
+					213.0
+				],
+				[
+					192.0,
+					222.0
+				],
+				[
+					201.0,
+					232.0
+				],
+				[
+					222.0,
+					223.0
+				],
+				[
+					223.0,
+					253.0
+				],
+				[
+					232.0,
+					233.0
+				],
+				[
+					233.0,
+					264.0
+				],
+				[
+					253.0,
+					284.0
+				],
+				[
+					264.0,
+					265.0
+				],
+				[
+					265.0,
+					296.0
+				],
+				[
+					284.0,
+					314.0
+				],
+				[
+					296.0,
+					297.0
+				],
+				[
+					297.0,
+					326.0
+				],
+				[
+					297.0,
+					328.0
+				],
+				[
+					313.0,
+					344.0
+				],
+				[
+					314.0,
+					344.0
+				],
+				[
+					315.0,
+					344.0
+				],
+				[
+					315.0,
+					346.0
+				],
+				[
+					317.0,
+					318.0
+				],
+				[
+					317.0,
+					346.0
+				],
+				[
+					318.0,
+					319.0
+				],
+				[
+					319.0,
+					350.0
+				],
+				[
+					321.0,
+					350.0
+				],
+				[
+					321.0,
+					352.0
+				],
+				[
+					323.0,
+					324.0
+				],
+				[
+					323.0,
+					352.0
+				],
+				[
+					323.0,
+					353.0
+				],
+				[
+					324.0,
+					325.0
+				],
+				[
+					325.0,
+					326.0
+				],
+				[
+					343.0,
+					344.0
+				],
+				[
+					343.0,
+					372.0
+				],
+				[
+					353.0,
+					382.0
+				],
+				[
+					372.0,
+					402.0
+				],
+				[
+					382.0,
+					412.0
+				],
+				[
+					402.0,
+					432.0
+				],
+				[
+					412.0,
+					442.0
+				],
+				[
+					431.0,
+					432.0
+				],
+				[
+					431.0,
+					461.0
+				],
+				[
+					432.0,
+					433.0
+				],
+				[
+					433.0,
+					464.0
+				],
+				[
+					439.0,
+					440.0
+				],
+				[
+					439.0,
+					468.0
+				],
+				[
+					440.0,
+					441.0
+				],
+				[
+					441.0,
+					442.0
+				],
+				[
+					459.0,
+					460.0
+				],
+				[
+					460.0,
+					461.0
+				],
+				[
+					464.0,
+					465.0
+				],
+				[
+					465.0,
+					495.0
+				],
+				[
+					467.0,
+					468.0
+				],
+				[
+					467.0,
+					497.0
+				],
+				[
+					495.0,
+					496.0
+				],
+				[
+					496.0,
+					497.0
+				],
+				[
+					496.0,
+					526.0
+				],
+				[
+					526.0,
+					556.0
+				],
+				[
+					556.0,
+					557.0
+				],
+				[
+					556.0,
+					586.0
+				],
+				[
+					557.0,
+					588.0
+				]
+			],
+			"road_exits": [
+				{
+					"cell": [
+						5.0,
+						0.0
+					],
+					"direction": [
+						0.0,
+						-1.0
+					]
+				}
+			],
+			"roads_note": "Tracés candidats de l’atelier11 ; raccords des chariots ajoutés pour cet essai.",
+			"show_relief": false,
+			"supply_road_paths": [
+				{
+					"cells": [
+						41.0,
+						42.0
+					],
+					"historical_status": "ADAPTATION_GAMEPLAY",
+					"side": 0.0
+				},
+				{
+					"cells": [
+						588.0,
+						557.0,
+						556.0
+					],
+					"historical_status": "ADAPTATION_GAMEPLAY",
+					"side": 1.0
+				}
+			],
+			"tiles": [
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"plain",
+				"plain",
+				"plain",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"plain",
+				"village",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"forest",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"village",
+				"plain",
+				"forest",
+				"forest",
+				"forest",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"forest",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"village",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"forest",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"forest",
+				"forest",
+				"forest",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"village",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"forest",
+				"forest",
+				"forest",
+				"plain",
+				"village",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"plain",
+				"plain",
+				"forest",
+				"forest",
+				"forest",
+				"cultivated",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"forest",
+				"forest",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"cultivated",
+				"plain",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"village",
+				"plain",
+				"plain",
+				"cultivated",
+				"cultivated",
+				"forest",
+				"plain",
+				"cultivated",
+				"plain",
+				"cultivated",
+				"cultivated",
+				"plain",
+				"plain",
+				"plain",
+				"cultivated",
+				"village",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"village",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"plain",
+				"cultivated",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"cultivated",
+				"plain",
+				"cultivated",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"plain",
+				"cultivated",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"plain",
+				"cultivated",
+				"plain",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"forest",
+				"plain",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"plain",
+				"cultivated",
+				"plain",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"village",
+				"cultivated",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"village",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"cultivated",
+				"plain",
+				"cultivated",
+				"plain",
+				"plain",
+				"plain",
+				"cultivated",
+				"cultivated",
+				"plain",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"cultivated",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"cultivated",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"forest",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain",
+				"plain"
+			],
+			"view": {
+				"focus_cell": [
+					16.0,
+					9.0
+				],
+				"zoom": 0.72
+			},
+			"width": 30.0
+		},
+		"music": {
+			"combat_volume_db": -32.0,
+			"path": "res://assets/sounds/slow_world.ogg",
+			"volume_db": -25.0
+		},
+		"objective": {
+			"cell": [
+				11.0,
+				5.0
+			],
+			"points": 3.0
+		},
+		"objectives": [
+			{
+				"cell": [
+					11.0,
+					5.0
+				],
+				"id": "froeschwiller",
+				"initial_owner": 0.0,
+				"name_key": "goal_historical_froeschwiller",
+				"points": 3.0
+			},
+			{
+				"cell": [
+					13.0,
+					10.0
+				],
+				"id": "elsasshausen",
+				"initial_owner": 0.0,
+				"name_key": "goal_historical_woerth",
+				"points": 2.0
+			},
+			{
+				"cell": [
+					18.0,
+					6.0
+				],
+				"id": "niederwald",
+				"initial_owner": 0.0,
+				"name_key": "goal_historical_niederwald",
+				"points": 1.0
+			}
+		],
+		"previous_objectives": [
+			{
+				"cell": [
+					11.0,
+					5.0
+				],
+				"id": "froeschwiller",
+				"initial_owner": 0.0,
+				"name_key": "goal_historical_froeschwiller",
+				"points": 3.0
+			},
+			{
+				"cell": [
+					15.0,
+					4.0
+				],
+				"id": "elsasshausen",
+				"initial_owner": 0.0,
+				"name_key": "goal_historical_elsasshausen",
+				"points": 2.0
+			},
+			{
+				"cell": [
+					18.0,
+					6.0
+				],
+				"id": "niederwald",
+				"initial_owner": 0.0,
+				"name_key": "goal_historical_niederwald",
+				"points": 1.0
+			}
+		],
+		"rules": {
+			"ap": 16.0,
+			"assault": {
+				"ap": 12.0,
+				"battery_deployed": 0.6,
+				"battery_limbered": 0.4,
+				"infantry_strength_exponent": 0.9,
+				"infantry_strength_reference": 1000.0,
+				"loser_loss": 1.4,
+				"loss_rate": 0.09,
+				"routed_factor": 0.25,
+				"shaken_factor": 0.75,
+				"variance": 0.08
+			},
+			"combat": {
+				"battery_target_factor": 0.42,
+				"reaction_factor": 0.65,
+				"reactions": 1.0
+			},
+			"enemy_entry_adjacent_reinforcements": true,
+			"entrenchment": {
+				"ap": 8.0,
+				"assault_defence": 1.25,
+				"fire_received": 0.75
+			},
+			"fog": {
+				"artillery_range": 4.0,
+				"cavalry_range": 6.0,
+				"concealment_range": 2.0,
+				"enabled": true,
+				"estimate_step": 250.0,
+				"exact_adjacent": true,
+				"height_bonus": 1.0,
+				"identified_estimate_step": 100.0,
+				"identify_cover_range": 1.0,
+				"identify_range": 2.0,
+				"infantry_range": 4.0,
+				"public_objective": true
+			},
+			"formations": {
+				"change_ap": 4.0,
+				"default": "line",
+				"initial": "column",
+				"types": {
+					"column": {
+						"assault_attack": 0.9,
+						"assault_defence": 0.9,
+						"fire": 0.65,
+						"fire_received": 1.25,
+						"move": 0.75
+					},
+					"line": {
+						"assault_attack": 1.0,
+						"assault_defence": 1.0,
+						"fire": 1.0,
+						"fire_received": 1.0,
+						"move": 1.0
+					},
+					"skirmish": {
+						"assault_attack": 0.7,
+						"assault_defence": 0.85,
+						"fire": 0.85,
+						"fire_received": 0.8,
+						"move": 1.0
+					}
+				}
+			},
+			"line_of_fire": {
+				"elevated_artillery_overhead": true,
+				"friendly_clearance": 0.2,
+				"open_ground_relief_tolerance": true,
+				"plain_relief_tolerance": true,
+				"sight_height": 0.4,
+				"unit_height": 0.4
+			},
+			"minutes": 30.0,
+			"morale": {
+				"loss_shock": 100.0,
+				"major_losses": 0.4,
+				"quiet_recovery": 35.0,
+				"rally_ap": 8.0,
+				"rally_distance": 3.0,
+				"rally_shaken": 48.0,
+				"rally_stable": 80.0,
+				"retreat_steps": 2.0,
+				"routed_below": 40.0,
+				"shaken_below": 65.0,
+				"shaken_fire": 0.7,
+				"single_shock": 0.4
+			},
+			"river": {
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"infantry_extra_ap": 8.0,
+				"repairs": false
+			},
+			"roads_follow_edges": true,
+			"start_hour": 8.0,
+			"support": {
+				"ammo_factors": [
+					1.0,
+					1.0,
+					0.65
+				],
+				"blocked_retreat_shock": 5.0,
+				"cavalry_command_radius": 12.0,
+				"command_detour": 2.0,
+				"command_radius": 10.0,
+				"command_requires_bridge": true,
+				"enabled": true,
+				"fixed_hq": true,
+				"isolated_ap": 8.0,
+				"isolated_recovery_factor": 0.5,
+				"isolation_shaken_turns": 2.0,
+				"isolation_surrender_turns": 3.0,
+				"preferred_hq": {
+					"fr_Conseil-Dumesnil": "qg_fr_Conseil-Dumesnil",
+					"fr_Ducrot": "qg_fr_Ducrot",
+					"fr_Lartigue": "qg_fr_Lartigue",
+					"fr_Pellé": "qg_fr_Pellé",
+					"fr_Raoult": "qg_fr_Raoult",
+					"pr_Gersdorff": "qg_pr_Gersdorff",
+					"pr_Sandrart": "qg_pr_Sandrart",
+					"pr_Schachtmeyer": "qg_pr_Schachtmeyer",
+					"pr_Schmidt": "qg_pr_Schmidt"
+				},
+				"rally_extra_ap": 0.0,
+				"rear_columns": [
+					0.0,
+					29.0
+				],
+				"rear_rows": [
+					0.0,
+					19.0
+				],
+				"recovery_mode": "no_voluntary_attack",
+				"salvos_per_level": 3.0,
+				"separate_hq": true,
+				"strict_links": true,
+				"supply_detour": 3.0,
+				"supply_requires_bridge": true,
+				"supply_sources": [
+					[
+						[
+							11.0,
+							1.0
+						]
+					],
+					[
+						[
+							18.0,
+							19.0
+						]
+					]
+				],
+				"uncommanded_ap_penalty": 4.0
+			},
+			"turns": 20.0,
+			"undo_player_discovery_only": true,
+			"victory": {
+				"draw_margin": 5.0,
+				"duration": 20.0,
+				"final_control": 60.0,
+				"major_loss_advantage": 0.1,
+				"major_margin": 25.0,
+				"major_requires_objective": true,
+				"military": 20.0
+			}
+		},
+		"save_compatibility": "regimental_trial0829",
+		"save_migrations": {
+			"1032f35599f4b4c914e1de063b1a5432a2a3645f43eccdb5b1d18f3d8811c91d": {
+				"objective_layout": "v4312",
+				"turns": 20.0
+			},
+			"5a69f33d1e4704966eb00ed1f643fa91463ecca1427419b5af9ce36d290f9b57": {
+				"turns": 20.0
+			},
+			"6a44f0421df5983355ea59792e27ed67a9e9ac89def0c295b8ebdfab2a12574b": {
+				"objective_layout": "v4312",
+				"turns": 20.0
+			},
+			"86ef1097843ff7b3fd2ba0d1c2cb3791502a221010e8d0faaa07257f9d4c0c3c": {
+				"objective_layout": "v4312",
+				"turns": 20.0
+			},
+			"9b7f2605c70b9095b0f5f002b4dbccaa1db8ef5817af2284ab5ca9160a051f67": {
+				"objective_layout": "v4312",
+				"turns": 20.0
+			},
+			"d8109880a4629d07e5e744537be9b05aa90f4213ebe130051f5db157d7652898": {
+				"objective_layout": "v4312",
+				"turns": 20.0
+			}
+		},
+		"scale_note": "Carte abstraite de test : aucune conversion des hexagones en mètres validée.",
+		"scenario_status": "V42 LOT 8 - VARIANTE EXPERIMENTALE NON VALIDEE HISTORIQUEMENT",
+		"simulation_adaptations": {
+			"arrival": "Tours 1/3/4/5 de test ; pas chronologie attestée",
+			"artillery": "Groupes abstraits sans identité de batterie historique",
+			"cavalry_command": "Rattachement aux QG infanterie pour cet essai",
+			"positions": "Zones de déploiement de test",
+			"scope": "France + Ve/XIe corps uniquement ; pas de scénario complet",
+			"strength": "Valeurs de test, non effectifs historiques",
+			"woerth_bridge": "Ouverture automatique tour 4 (9 h 30), adaptation et non horaire attesté."
+		},
+		"sounds": {
+			"assault": "res://assets/sounds/assault.wav",
+			"cannon": "res://assets/sounds/cannon.wav",
+			"cannon_alt": "res://assets/sounds/cannon_alt.wav",
+			"rifle": "res://assets/sounds/rifle.wav",
+			"rifle_alt": "res://assets/sounds/rifle_alt.wav"
+		},
+		"terrains": {
+			"bridge": {
+				"assault_defence": 1.0,
+				"blocks_fire": false,
+				"color": "b2bca8",
+				"cost": 4.0,
+				"elevation": 0.0,
+				"fire_received": 1.0,
+				"obstacle_height": 0.0,
+				"visibility_key": "visibility_open"
+			},
+			"cultivated": {
+				"assault_defence": 1.1,
+				"blocks_fire": false,
+				"color": "cbbc94",
+				"cost": 6.0,
+				"elevation": 0.0,
+				"fire_received": 0.85,
+				"obstacle_height": 0.0,
+				"visibility_key": "visibility_open"
+			},
+			"forest": {
+				"assault_defence": 1.3,
+				"blocks_fire": true,
+				"color": "9aaf87",
+				"cost": 8.0,
+				"elevation": 0.0,
+				"fire_received": 0.65,
+				"obstacle_height": 1.5,
+				"visibility_key": "visibility_cover"
+			},
+			"hill": {
+				"assault_defence": 1.2,
+				"blocks_fire": true,
+				"color": "c7c59e",
+				"cost": 6.0,
+				"elevation": 2.0,
+				"fire_received": 0.85,
+				"obstacle_height": 0.0,
+				"visibility_key": "visibility_height"
+			},
+			"meadow": {
+				"assault_defence": 1.0,
+				"blocks_fire": false,
+				"color": "d7d6b6",
+				"cost": 4.0,
+				"elevation": 0.0,
+				"fire_received": 1.0,
+				"obstacle_height": 0.0,
+				"visibility_key": "visibility_open"
+			},
+			"offmap": {
+				"assault_defence": 1.0,
+				"blocks_fire": false,
+				"color": "bcc1ac",
+				"cost": -1.0,
+				"elevation": 0.0,
+				"fire_received": 1.0,
+				"obstacle_height": 0.0,
+				"visibility_key": "visibility_open"
+			},
+			"plain": {
+				"assault_defence": 1.0,
+				"blocks_fire": false,
+				"color": "d7d6b6",
+				"cost": 4.0,
+				"elevation": 0.0,
+				"fire_received": 1.0,
+				"obstacle_height": 0.0,
+				"visibility_key": "visibility_open"
+			},
+			"road": {
+				"assault_defence": 1.0,
+				"blocks_fire": false,
+				"color": "dcd7b6",
+				"cost": 2.0,
+				"elevation": 0.0,
+				"fire_received": 1.0,
+				"obstacle_height": 0.0,
+				"visibility_key": "visibility_open"
+			},
+			"village": {
+				"assault_defence": 1.5,
+				"blocks_fire": true,
+				"color": "d6c7a6",
+				"cost": 6.0,
+				"elevation": 0.0,
+				"fire_received": 0.55,
+				"obstacle_height": 1.0,
+				"visibility_key": "visibility_cover"
+			},
+			"water": {
+				"assault_defence": 1.0,
+				"blocks_fire": false,
+				"color": "8bafae",
+				"cost": -1.0,
+				"elevation": 0.0,
+				"fire_received": 1.0,
+				"obstacle_height": 0.0,
+				"visibility_key": "visibility_open"
+			}
+		},
+		"unit_types": {
+			"cavalry": {
+				"ap": 16.0,
+				"assault_attack": 1.6,
+				"assault_defence": 1.0,
+				"charge_ap": 8.0,
+				"charge_terrain": {
+					"bridge": 0.65,
+					"cultivated": 0.65,
+					"forest": 0.55,
+					"hill": 0.75,
+					"meadow": 1.0,
+					"plain": 1.0,
+					"road": 1.0,
+					"village": 0.55
+				},
+				"fire_received": 1.2,
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"movement_costs": {
+					"bridge": 4.0,
+					"cultivated": 6.0,
+					"forest": 8.0,
+					"hill": 4.0,
+					"meadow": 2.0,
+					"plain": 2.0,
+					"road": 1.0,
+					"village": 6.0
+				},
+				"orderly_infantry_defence": 1.2,
+				"terrain_assault_defence": {
+					"village": 1.25
+				}
+			},
+			"hq": {
+				"ap": 16.0,
+				"historical_status": "ADAPTATION_GAMEPLAY"
+			}
+		},
+		"units": [
+			{
+				"arrival_turn": 1,
+				"cell": [
+					11,
+					5
+				],
+				"command_group": "fr_Pellé",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": "fr_7",
+				"id": "fr_7",
+				"initial_strength": 1400.0,
+				"name_key": "reg_fr_7",
+				"number": 7.0,
+				"side": 0.0,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"weapon": "chassepot"
+			},
+			{
+				"arrival_turn": 1,
+				"cell": [
+					12,
+					6
+				],
+				"command_group": "fr_Pellé",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": "fr_8",
+				"id": "fr_8",
+				"initial_strength": 1400.0,
+				"name_key": "reg_fr_8",
+				"number": 8.0,
+				"side": 0.0,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"weapon": "chassepot"
+			},
+			{
+				"arrival_turn": 1,
+				"cell": [
+					12,
+					8
+				],
+				"command_group": "fr_Pellé",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": "fr_9",
+				"id": "fr_9",
+				"initial_strength": 2000.0,
+				"name_key": "reg_fr_9",
+				"number": 9.0,
+				"side": 0.0,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"weapon": "chassepot"
+			},
+			{
+				"arrival_turn": 1,
+				"cell": [
+					14,
+					8
+				],
+				"command_group": "fr_Pellé",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": "fr_10",
+				"id": "fr_10",
+				"initial_strength": 2000.0,
+				"name_key": "reg_fr_10",
+				"number": 10.0,
+				"side": 0.0,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"weapon": "chassepot"
+			},
+			{
+				"arrival_turn": 1,
+				"cell": [
+					18,
+					6
+				],
+				"command_group": "fr_Raoult",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": "fr_14",
+				"id": "fr_14",
+				"initial_strength": 2000.0,
+				"name_key": "reg_fr_14",
+				"number": 14.0,
+				"side": 0.0,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"weapon": "chassepot"
+			},
+			{
+				"arrival_turn": 1,
+				"cell": [
+					17,
+					7
+				],
+				"command_group": "fr_Raoult",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": "fr_15",
+				"id": "fr_15",
+				"initial_strength": 2000.0,
+				"name_key": "reg_fr_15",
+				"number": 15.0,
+				"side": 0.0,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"weapon": "chassepot"
+			},
+			{
+				"arrival_turn": 1,
+				"cell": [
+					11,
+					3
+				],
+				"command_group": "fr_Pellé",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": null,
+				"id": "qg_fr_Pellé",
+				"initial_strength": 250.0,
+				"name_key": "reg_qg_fr_Pellé",
+				"number": 37.0,
+				"side": 0.0,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"weapon": "escort_chassepot"
+			},
+			{
+				"arrival_turn": 1,
+				"cell": [
+					15,
+					4
+				],
+				"command_group": "fr_Raoult",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": null,
+				"id": "qg_fr_Raoult",
+				"initial_strength": 250.0,
+				"name_key": "reg_qg_fr_Raoult",
+				"number": 39.0,
+				"side": 0.0,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"weapon": "escort_chassepot"
+			},
+			{
+				"arrival_turn": 1,
+				"cell": [
+					11,
+					7
+				],
+				"command_group": "fr_Pellé",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": null,
+				"id": "art_fr_Pellé0",
+				"initial_strength": 250.0,
+				"name_key": "reg_art_fr_Pellé0",
+				"number": 38.0,
+				"side": 0.0,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"weapon": "french_rifled"
+			},
+			{
+				"arrival_turn": 1,
+				"cell": [
+					16,
+					6
+				],
+				"command_group": "fr_Raoult",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": null,
+				"id": "art_fr_Raoult0",
+				"initial_strength": 250.0,
+				"name_key": "reg_art_fr_Raoult0",
+				"number": 40.0,
+				"side": 0.0,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"weapon": "french_rifled"
+			},
+			{
+				"arrival_turn": 1,
+				"cell": [
+					12,
+					13
+				],
+				"command_group": "pr_Sandrart",
+				"historical_status": "PROVISIONAL_GAMEPLAY_NOT_VERIFIED",
+				"historical_unit_id": "pru_36",
+				"id": "pru_36",
+				"initial_strength": 2900.0,
+				"name_key": "reg_pru_36",
+				"number": 1.0,
+				"side": 1.0,
+				"simulation_note": "Redistribution de jeu lot 8 ; effectif et rattachement non attestés historiquement.",
+				"weapon": "dreyse"
+			},
+			{
+				"arrival_turn": 1,
+				"cell": [
+					13,
+					13
+				],
+				"command_group": "pr_Sandrart",
+				"historical_status": "PROVISIONAL_GAMEPLAY_NOT_VERIFIED",
+				"historical_unit_id": "pru_37",
+				"id": "pru_37",
+				"initial_strength": 2900.0,
+				"name_key": "reg_pru_37",
+				"number": 2.0,
+				"side": 1.0,
+				"simulation_note": "Redistribution de jeu lot 8 ; effectif et rattachement non attestés historiquement.",
+				"weapon": "dreyse"
+			},
+			{
+				"arrival_turn": 1,
+				"cell": [
+					14,
+					13
+				],
+				"command_group": "pr_Sandrart",
+				"historical_status": "PROVISIONAL_GAMEPLAY_NOT_VERIFIED",
+				"historical_unit_id": "pru_38",
+				"id": "pru_38",
+				"initial_strength": 2900.0,
+				"name_key": "reg_pru_38",
+				"number": 3.0,
+				"side": 1.0,
+				"simulation_note": "Redistribution de jeu lot 8 ; effectif et rattachement non attestés historiquement.",
+				"weapon": "dreyse"
+			},
+			{
+				"arrival_turn": 1,
+				"cell": [
+					14,
+					14
+				],
+				"command_group": "pr_Sandrart",
+				"historical_status": "PROVISIONAL_GAMEPLAY_NOT_VERIFIED",
+				"historical_unit_id": "pru_39",
+				"id": "pru_39",
+				"initial_strength": 2900.0,
+				"name_key": "reg_pru_39",
+				"number": 4.0,
+				"side": 1.0,
+				"simulation_note": "Redistribution de jeu lot 8 ; effectif et rattachement non attestés historiquement.",
+				"weapon": "dreyse"
+			},
+			{
+				"arrival_turn": 1,
+				"cell": [
+					13,
+					14
+				],
+				"command_group": "pr_Schmidt",
+				"historical_status": "PROVISIONAL_GAMEPLAY_NOT_VERIFIED",
+				"historical_unit_id": "pru_40",
+				"id": "pru_40",
+				"initial_strength": 2900.0,
+				"name_key": "reg_pru_40",
+				"number": 5.0,
+				"side": 1.0,
+				"simulation_note": "Redistribution de jeu lot 8 ; effectif et rattachement non attestés historiquement.",
+				"weapon": "dreyse"
+			},
+			{
+				"arrival_turn": 1,
+				"cell": [
+					11,
+					14
+				],
+				"command_group": "pr_Schmidt",
+				"historical_status": "PROVISIONAL_GAMEPLAY_NOT_VERIFIED",
+				"historical_unit_id": "pru_42",
+				"id": "pru_42",
+				"initial_strength": 2900.0,
+				"name_key": "reg_pru_42",
+				"number": 7.0,
+				"side": 1.0,
+				"simulation_note": "Redistribution de jeu lot 8 ; effectif et rattachement non attestés historiquement.",
+				"weapon": "dreyse"
+			},
+			{
+				"arrival_turn": 1,
+				"cell": [
+					21,
+					7
+				],
+				"command_group": "pr_Sandrart",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": "pru_54",
+				"id": "pru_54",
+				"initial_strength": 400.0,
+				"name_key": "reg_pru_54",
+				"number": 19.0,
+				"side": 1.0,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"weapon": "sabre"
+			},
+			{
+				"arrival_turn": 1,
+				"cell": [
+					12,
+					16
+				],
+				"command_group": "pr_Sandrart",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": null,
+				"id": "qg_pr_Sandrart",
+				"initial_strength": 250.0,
+				"name_key": "reg_qg_pr_Sandrart",
+				"number": 23.0,
+				"side": 1.0,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"weapon": "escort_dreyse"
+			},
+			{
+				"arrival_turn": 1,
+				"cell": [
+					15,
+					16
+				],
+				"command_group": "pr_Schmidt",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": null,
+				"id": "qg_pr_Schmidt",
+				"initial_strength": 250.0,
+				"name_key": "reg_qg_pr_Schmidt",
+				"number": 26.0,
+				"side": 1.0,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"weapon": "escort_dreyse"
+			},
+			{
+				"arrival_turn": 1,
+				"cell": [
+					11,
+					15
+				],
+				"command_group": "pr_Sandrart",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": null,
+				"id": "art_pr_Sandrart0",
+				"initial_strength": 250.0,
+				"name_key": "reg_art_pr_Sandrart0",
+				"number": 24.0,
+				"side": 1.0,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"weapon": "krupp"
+			},
+			{
+				"arrival_turn": 1,
+				"cell": [
+					15,
+					15
+				],
+				"command_group": "pr_Schmidt",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": null,
+				"id": "art_pr_Schmidt0",
+				"initial_strength": 250.0,
+				"name_key": "reg_art_pr_Schmidt0",
+				"number": 27.0,
+				"side": 1.0,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"weapon": "krupp"
+			}
+		],
+		"v42_experimental": {
+			"arrival_schedule": "identique au lot 6, provisoire",
+			"baseline_sha256": "6a022b586ab175afb7d99ca7a0b6d17e4cc54fdc98f63761cb88e704e178273a",
+			"command_assignment": "QG existant le plus proche de la case d’arrivée initiale, distance hexagonale ; rattachement de jeu uniquement",
+			"distribution": "30 unités Dreyse à 2900, 2 Jäger à 1450 ; autres unités inchangées",
+			"status": "PROVISIONAL_GAMEPLAY_NOT_VERIFIED",
+			"target_german_strength": 95000.0
+		},
+		"version": "0.8.43.1",
+		"weapons": {
+			"chassepot": {
+				"ap": 8.0,
+				"base_losses": 110.0,
+				"distance_factors": [
+					1.0,
+					0.6,
+					0.36,
+					0.216
+				],
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"name_key": "weapon_chassepot",
+				"range": 4.0,
+				"reaction_range": 3.0,
+				"variance": 0.1
+			},
+			"dreyse": {
+				"ap": 8.0,
+				"base_losses": 110.0,
+				"distance_factors": [
+					1.0,
+					0.52
+				],
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"name_key": "weapon_dreyse",
+				"range": 2.0,
+				"variance": 0.1
+			},
+			"escort_chassepot": {
+				"ap": 8.0,
+				"base_losses": 16.0,
+				"concealed_as": "chassepot",
+				"distance_factors": [
+					1.0,
+					0.65,
+					0.36
+				],
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"name_key": "weapon_chassepot",
+				"range": 3.0,
+				"unit_type": "hq",
+				"variance": 0.1
+			},
+			"escort_dreyse": {
+				"ap": 8.0,
+				"base_losses": 16.0,
+				"concealed_as": "dreyse",
+				"distance_factors": [
+					1.0,
+					0.5
+				],
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"name_key": "weapon_dreyse",
+				"range": 2.0,
+				"unit_type": "hq",
+				"variance": 0.1
+			},
+			"french_rifled": {
+				"ap": 12.0,
+				"base_losses": 100.0,
+				"deployment_ap": 4.0,
+				"distance_factors": [
+					1.0,
+					0.9,
+					0.72,
+					0.52,
+					0.32,
+					0.18
+				],
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"name_key": "weapon_french_rifled",
+				"range": 6.0,
+				"requires_deployment": true,
+				"short_name_key": "weapon_french_short",
+				"variance": 0.1
+			},
+			"krupp": {
+				"ap": 8.0,
+				"base_losses": 131.0,
+				"deployment_ap": 4.0,
+				"distance_factors": [
+					1.0,
+					0.95,
+					0.85,
+					0.72,
+					0.59,
+					0.45,
+					0.35,
+					0.25
+				],
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"name_key": "weapon_krupp",
+				"range": 8.0,
+				"requires_deployment": true,
+				"variance": 0.1
+			},
+			"sabre": {
+				"ap": 0.0,
+				"can_fire": false,
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"name_key": "weapon_sabre",
+				"range": 0.0,
+				"unit_type": "cavalry"
+			}
+		}
+	},
+	"state": {
+		"active": -1,
+		"ai_difficulty": "hard",
+		"ai_style": 1,
+		"assaults": 1,
+		"battle_history": [
+			{
+				"kind": "capture",
+				"objective": "elsasshausen",
+				"side": 1,
+				"turn": 6
+			}
+		],
+		"command_hq": {
+			"fr_Pellé": "qg_fr_Pellé",
+			"fr_Raoult": "qg_fr_Raoult",
+			"pr_Sandrart": "qg_pr_Sandrart",
+			"pr_Schmidt": "qg_pr_Schmidt"
+		},
+		"contacts": [
+			{
+				"10": {
+					"cell": [
+						14,
+						9
+					],
+					"deployed": false,
+					"entrenched": false,
+					"formation": "skirmish",
+					"high": 2600,
+					"level": 2,
+					"low": 2500,
+					"morale": "stable",
+					"name_key": "reg_pru_36",
+					"number": 1,
+					"turn": 8,
+					"type": "infantry"
+				},
+				"11": {
+					"cell": [
+						15,
+						9
+					],
+					"deployed": false,
+					"entrenched": false,
+					"exact_power": 7,
+					"exact_strength": 1792,
+					"formation": "line",
+					"high": 1800,
+					"level": 2,
+					"low": 1700,
+					"morale": "stable",
+					"name_key": "reg_pru_37",
+					"number": 2,
+					"turn": 8,
+					"type": "infantry"
+				},
+				"12": {
+					"cell": [
+						13,
+						8
+					],
+					"deployed": false,
+					"entrenched": false,
+					"exact_power": 10,
+					"exact_strength": 2876,
+					"formation": "skirmish",
+					"high": 2900,
+					"level": 2,
+					"low": 2800,
+					"morale": "stable",
+					"name_key": "reg_pru_38",
+					"number": 3,
+					"turn": 8,
+					"type": "infantry"
+				},
+				"14": {
+					"cell": [
+						11,
+						11
+					],
+					"deployed": false,
+					"entrenched": false,
+					"formation": "skirmish",
+					"high": 2800,
+					"level": 2,
+					"low": 2700,
+					"morale": "stable",
+					"name_key": "reg_pru_40",
+					"number": 5,
+					"turn": 8,
+					"type": "infantry"
+				},
+				"15": {
+					"cell": [
+						14,
+						10
+					],
+					"deployed": false,
+					"entrenched": false,
+					"exact_power": 9,
+					"exact_strength": 2606,
+					"formation": "skirmish",
+					"high": 2700,
+					"level": 2,
+					"low": 2600,
+					"morale": "stable",
+					"name_key": "reg_pru_42",
+					"number": 7,
+					"turn": 8,
+					"type": "infantry"
+				},
+				"17": {
+					"cell": [
+						13,
+						13
+					],
+					"deployed": false,
+					"entrenched": false,
+					"formation": "unknown",
+					"high": 250,
+					"level": 1,
+					"low": 1,
+					"morale": "unknown",
+					"name_key": "fog_infantry",
+					"number": 0,
+					"turn": 8,
+					"type": "infantry"
+				},
+				"19": {
+					"cell": [
+						12,
+						13
+					],
+					"deployed": false,
+					"entrenched": false,
+					"formation": "unknown",
+					"high": 250,
+					"level": 1,
+					"low": 1,
+					"morale": "unknown",
+					"name_key": "fog_artillery",
+					"number": 0,
+					"turn": 8,
+					"type": "artillery"
+				},
+				"20": {
+					"cell": [
+						15,
+						15
+					],
+					"deployed": false,
+					"entrenched": false,
+					"formation": "unknown",
+					"high": 250,
+					"level": 1,
+					"low": 1,
+					"morale": "unknown",
+					"name_key": "fog_artillery",
+					"number": 0,
+					"turn": 8,
+					"type": "artillery"
+				}
+			},
+			{
+				"0": {
+					"cell": [
+						11,
+						5
+					],
+					"deployed": false,
+					"entrenched": false,
+					"formation": "unknown",
+					"high": 1500,
+					"level": 1,
+					"low": 1250,
+					"morale": "unknown",
+					"name_key": "fog_infantry",
+					"number": 0,
+					"turn": 6,
+					"type": "infantry"
+				},
+				"1": {
+					"cell": [
+						11,
+						9
+					],
+					"deployed": false,
+					"entrenched": false,
+					"formation": "column",
+					"high": 1200,
+					"level": 2,
+					"low": 1100,
+					"morale": "stable",
+					"name_key": "reg_fr_8",
+					"number": 8,
+					"turn": 8,
+					"type": "infantry"
+				},
+				"2": {
+					"cell": [
+						12,
+						9
+					],
+					"deployed": false,
+					"entrenched": false,
+					"exact_power": 10,
+					"exact_strength": 1950,
+					"formation": "skirmish",
+					"high": 2000,
+					"level": 2,
+					"low": 1900,
+					"morale": "stable",
+					"name_key": "reg_fr_9",
+					"number": 9,
+					"turn": 8,
+					"type": "infantry"
+				},
+				"3": {
+					"cell": [
+						11,
+						7
+					],
+					"deployed": false,
+					"entrenched": false,
+					"exact_power": 5,
+					"exact_strength": 826,
+					"formation": "unknown",
+					"high": 1000,
+					"level": 1,
+					"low": 750,
+					"morale": "unknown",
+					"name_key": "fog_infantry",
+					"number": 0,
+					"turn": 8,
+					"type": "infantry"
+				},
+				"5": {
+					"cell": [
+						16,
+						8
+					],
+					"deployed": false,
+					"entrenched": false,
+					"exact_power": 6,
+					"exact_strength": 1170,
+					"formation": "line",
+					"high": 1200,
+					"level": 2,
+					"low": 1100,
+					"morale": "shaken",
+					"name_key": "reg_fr_15",
+					"number": 15,
+					"turn": 8,
+					"type": "infantry"
+				},
+				"6": {
+					"cell": [
+						8,
+						8
+					],
+					"deployed": false,
+					"entrenched": false,
+					"formation": "unknown",
+					"high": 250,
+					"level": 1,
+					"low": 1,
+					"morale": "unknown",
+					"name_key": "fog_infantry",
+					"number": 0,
+					"turn": 6,
+					"type": "infantry"
+				},
+				"8": {
+					"cell": [
+						9,
+						9
+					],
+					"deployed": false,
+					"entrenched": false,
+					"formation": "unknown",
+					"high": 250,
+					"level": 1,
+					"low": 1,
+					"morale": "unknown",
+					"name_key": "fog_artillery",
+					"number": 0,
+					"turn": 8,
+					"type": "artillery"
+				},
+				"9": {
+					"cell": [
+						15,
+						7
+					],
+					"deployed": true,
+					"entrenched": false,
+					"formation": "none",
+					"high": 300,
+					"level": 2,
+					"low": 200,
+					"morale": "stable",
+					"name_key": "reg_art_fr_Raoult0",
+					"number": 40,
+					"turn": 8,
+					"type": "artillery"
+				}
+			}
+		],
+		"events": [
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_art_fr_Pellé0",
+						"fog_infantry"
+					],
+					"1": [
+						"fog_artillery",
+						"reg_pru_36"
+					]
+				},
+				"from": [
+					11,
+					7
+				],
+				"kind": "fire",
+				"loss": 19,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 8,
+				"side": 0,
+				"target": 10,
+				"to": [
+					12,
+					13
+				],
+				"turn": 1
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"fog_artillery",
+						"reg_fr_15"
+					],
+					"1": [
+						"reg_art_pr_Schmidt0",
+						"fog_infantry"
+					]
+				},
+				"from": [
+					15,
+					15
+				],
+				"kind": "fire",
+				"loss": 62,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 20,
+				"side": 1,
+				"target": 5,
+				"to": [
+					15,
+					9
+				],
+				"turn": 1
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_36",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_36",
+						"fog_infantry"
+					]
+				},
+				"from": [
+					12,
+					12
+				],
+				"kind": "fire",
+				"loss": 33,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": true,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 45,
+				"shooter": 10,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 1
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_10",
+						"reg_pru_36"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_36"
+					]
+				},
+				"from": [
+					13,
+					10
+				],
+				"kind": "fire",
+				"loss": 61,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": true,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 14,
+				"shooter": 3,
+				"side": 0,
+				"target": 10,
+				"to": [
+					12,
+					12
+				],
+				"turn": 2
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_7",
+						"fog_cavalry"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_54"
+					]
+				},
+				"from": [
+					11,
+					5
+				],
+				"kind": "fire",
+				"loss": 51,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 0,
+				"side": 0,
+				"target": 16,
+				"to": [
+					14,
+					4
+				],
+				"turn": 2
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_7",
+						"fog_cavalry"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_54"
+					]
+				},
+				"from": [
+					11,
+					5
+				],
+				"kind": "fire",
+				"loss": 44,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 0,
+				"side": 0,
+				"target": 16,
+				"to": [
+					14,
+					4
+				],
+				"turn": 2
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_9",
+						"reg_pru_36"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_36"
+					]
+				},
+				"from": [
+					12,
+					9
+				],
+				"kind": "fire",
+				"loss": 33,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 2,
+				"side": 0,
+				"target": 10,
+				"to": [
+					12,
+					12
+				],
+				"turn": 2
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_9",
+						"reg_pru_36"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_36"
+					]
+				},
+				"from": [
+					12,
+					9
+				],
+				"kind": "fire",
+				"loss": 36,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 2,
+				"side": 0,
+				"target": 10,
+				"to": [
+					12,
+					12
+				],
+				"turn": 2
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_8",
+						"reg_pru_36"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_36"
+					]
+				},
+				"from": [
+					11,
+					9
+				],
+				"kind": "fire",
+				"loss": 24,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 1,
+				"side": 0,
+				"target": 10,
+				"to": [
+					12,
+					12
+				],
+				"turn": 2
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_8",
+						"reg_pru_36"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_36"
+					]
+				},
+				"from": [
+					11,
+					9
+				],
+				"kind": "fire",
+				"loss": 23,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 1,
+				"side": 0,
+				"target": 10,
+				"to": [
+					12,
+					12
+				],
+				"turn": 2
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_15",
+						"reg_pru_39"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_39"
+					]
+				},
+				"from": [
+					15,
+					9
+				],
+				"kind": "fire",
+				"loss": 24,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 5,
+				"side": 0,
+				"target": 13,
+				"to": [
+					14,
+					12
+				],
+				"turn": 2
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_15",
+						"reg_pru_39"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_39"
+					]
+				},
+				"from": [
+					15,
+					9
+				],
+				"kind": "fire",
+				"loss": 24,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 5,
+				"side": 0,
+				"target": 13,
+				"to": [
+					14,
+					12
+				],
+				"turn": 2
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"fog_artillery",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_art_pr_Schmidt0",
+						"fog_infantry"
+					]
+				},
+				"from": [
+					15,
+					15
+				],
+				"kind": "fire",
+				"loss": 24,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 20,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 2
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"fog_artillery",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_art_pr_Schmidt0",
+						"fog_infantry"
+					]
+				},
+				"from": [
+					15,
+					15
+				],
+				"kind": "fire",
+				"loss": 26,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 20,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 2
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"fog_artillery",
+						"reg_fr_15"
+					],
+					"1": [
+						"reg_art_pr_Sandrart0",
+						"fog_infantry"
+					]
+				},
+				"from": [
+					16,
+					15
+				],
+				"kind": "fire",
+				"loss": 66,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 19,
+				"side": 1,
+				"target": 5,
+				"to": [
+					15,
+					9
+				],
+				"turn": 2
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_42",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_42",
+						"fog_infantry"
+					]
+				},
+				"from": [
+					13,
+					12
+				],
+				"kind": "fire",
+				"loss": 23,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": true,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 37,
+				"shooter": 15,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 2
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_42",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_42",
+						"fog_infantry"
+					]
+				},
+				"from": [
+					13,
+					12
+				],
+				"kind": "fire",
+				"loss": 23,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 15,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 2
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_38",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_38",
+						"fog_infantry"
+					]
+				},
+				"from": [
+					15,
+					11
+				],
+				"kind": "fire",
+				"loss": 20,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 12,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 2
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_38",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_38",
+						"fog_infantry"
+					]
+				},
+				"from": [
+					15,
+					11
+				],
+				"kind": "fire",
+				"loss": 18,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 12,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 2
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_39",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_39",
+						"fog_infantry"
+					]
+				},
+				"from": [
+					14,
+					12
+				],
+				"kind": "fire",
+				"loss": 21,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 13,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 2
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_39",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_39",
+						"fog_infantry"
+					]
+				},
+				"from": [
+					14,
+					12
+				],
+				"kind": "fire",
+				"loss": 24,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 13,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 2
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_36",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_36",
+						"fog_infantry"
+					]
+				},
+				"from": [
+					12,
+					12
+				],
+				"kind": "fire",
+				"loss": 21,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 10,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 2
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_36",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_36",
+						"fog_infantry"
+					]
+				},
+				"from": [
+					12,
+					12
+				],
+				"kind": "fire",
+				"loss": 21,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 10,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 2
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_37",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_37",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					13,
+					11
+				],
+				"kind": "fire",
+				"loss": 44,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 11,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 2
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_40",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_40",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					11,
+					11
+				],
+				"kind": "fire",
+				"loss": 21,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 14,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 2
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_art_fr_Raoult0",
+						"reg_pru_39"
+					],
+					"1": [
+						"fog_artillery",
+						"reg_pru_39"
+					]
+				},
+				"from": [
+					13,
+					9
+				],
+				"kind": "fire",
+				"loss": 78,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 9,
+				"side": 0,
+				"target": 13,
+				"to": [
+					14,
+					12
+				],
+				"turn": 3
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_7",
+						"fog_cavalry"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_54"
+					]
+				},
+				"from": [
+					11,
+					5
+				],
+				"kind": "fire",
+				"loss": 51,
+				"new_morale": "shaken",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 0,
+				"side": 0,
+				"target": 16,
+				"to": [
+					13,
+					3
+				],
+				"turn": 3
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_7",
+						"fog_cavalry"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_54"
+					]
+				},
+				"from": [
+					11,
+					5
+				],
+				"kind": "fire",
+				"loss": 47,
+				"new_morale": "shaken",
+				"old_morale": "shaken",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 0,
+				"side": 0,
+				"target": 16,
+				"to": [
+					13,
+					3
+				],
+				"turn": 3
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_10",
+						"reg_pru_37"
+					],
+					"1": [
+						"reg_fr_10",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					13,
+					10
+				],
+				"kind": "fire",
+				"loss": 101,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": true,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 32,
+				"shooter": 3,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 3
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_10",
+						"reg_pru_37"
+					],
+					"1": [
+						"reg_fr_10",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					13,
+					10
+				],
+				"kind": "fire",
+				"loss": 90,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 3,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 3
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_9",
+						"reg_pru_36"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_36"
+					]
+				},
+				"from": [
+					12,
+					9
+				],
+				"kind": "fire",
+				"loss": 36,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 2,
+				"side": 0,
+				"target": 10,
+				"to": [
+					12,
+					12
+				],
+				"turn": 3
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_9",
+						"reg_pru_36"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_36"
+					]
+				},
+				"from": [
+					12,
+					9
+				],
+				"kind": "fire",
+				"loss": 30,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 2,
+				"side": 0,
+				"target": 10,
+				"to": [
+					12,
+					12
+				],
+				"turn": 3
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_8",
+						"reg_pru_37"
+					],
+					"1": [
+						"reg_fr_8",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					11,
+					9
+				],
+				"kind": "fire",
+				"loss": 28,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 1,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 3
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_8",
+						"reg_pru_37"
+					],
+					"1": [
+						"reg_fr_8",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					11,
+					9
+				],
+				"kind": "fire",
+				"loss": 24,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 1,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 3
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_15",
+						"reg_pru_37"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					15,
+					9
+				],
+				"kind": "fire",
+				"loss": 22,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 5,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 3
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_15",
+						"reg_pru_37"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					15,
+					9
+				],
+				"kind": "fire",
+				"loss": 25,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 5,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 3
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"fog_artillery",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_art_pr_Schmidt0",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					15,
+					15
+				],
+				"kind": "fire",
+				"loss": 23,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 20,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 3
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"fog_artillery",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_art_pr_Schmidt0",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					15,
+					15
+				],
+				"kind": "fire",
+				"loss": 25,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 20,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 3
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"fog_artillery",
+						"reg_fr_15"
+					],
+					"1": [
+						"reg_art_pr_Sandrart0",
+						"fog_infantry"
+					]
+				},
+				"from": [
+					16,
+					15
+				],
+				"kind": "fire",
+				"loss": 57,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 19,
+				"side": 1,
+				"target": 5,
+				"to": [
+					15,
+					9
+				],
+				"turn": 3
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"fog_artillery",
+						"reg_fr_15"
+					],
+					"1": [
+						"reg_art_pr_Sandrart0",
+						"fog_infantry"
+					]
+				},
+				"from": [
+					16,
+					15
+				],
+				"kind": "fire",
+				"loss": 60,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 19,
+				"side": 1,
+				"target": 5,
+				"to": [
+					15,
+					9
+				],
+				"turn": 3
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_40",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_40",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					11,
+					11
+				],
+				"kind": "fire",
+				"loss": 22,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": true,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 30,
+				"shooter": 14,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 3
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_40",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_40",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					11,
+					11
+				],
+				"kind": "fire",
+				"loss": 19,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 14,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 3
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_38",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_38",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					15,
+					11
+				],
+				"kind": "fire",
+				"loss": 21,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 12,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 3
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_38",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_38",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					15,
+					11
+				],
+				"kind": "fire",
+				"loss": 20,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 12,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 3
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_37",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_37",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					13,
+					11
+				],
+				"kind": "fire",
+				"loss": 40,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 11,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 3
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_37",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_37",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					13,
+					11
+				],
+				"kind": "fire",
+				"loss": 42,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 11,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 3
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_art_fr_Pellé0",
+						"reg_pru_37"
+					],
+					"1": [
+						"fog_artillery",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					9,
+					9
+				],
+				"kind": "fire",
+				"loss": 53,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 8,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 4
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_7",
+						"fog_cavalry"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_54"
+					]
+				},
+				"from": [
+					11,
+					5
+				],
+				"kind": "fire",
+				"loss": 43,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 0,
+				"side": 0,
+				"target": 16,
+				"to": [
+					12,
+					3
+				],
+				"turn": 4
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_7",
+						"fog_cavalry"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_54"
+					]
+				},
+				"from": [
+					11,
+					5
+				],
+				"kind": "fire",
+				"loss": 52,
+				"new_morale": "shaken",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 0,
+				"side": 0,
+				"target": 16,
+				"to": [
+					12,
+					3
+				],
+				"turn": 4
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_10",
+						"reg_pru_37"
+					],
+					"1": [
+						"reg_fr_10",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					13,
+					10
+				],
+				"kind": "fire",
+				"loss": 74,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": true,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 27,
+				"shooter": 3,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 4
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_10",
+						"reg_pru_37"
+					],
+					"1": [
+						"reg_fr_10",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					13,
+					10
+				],
+				"kind": "fire",
+				"loss": 53,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 3,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 4
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_9",
+						"reg_pru_40"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_40"
+					]
+				},
+				"from": [
+					12,
+					9
+				],
+				"kind": "fire",
+				"loss": 25,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 2,
+				"side": 0,
+				"target": 14,
+				"to": [
+					11,
+					11
+				],
+				"turn": 4
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_9",
+						"reg_pru_40"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_40"
+					]
+				},
+				"from": [
+					12,
+					9
+				],
+				"kind": "fire",
+				"loss": 25,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 2,
+				"side": 0,
+				"target": 14,
+				"to": [
+					11,
+					11
+				],
+				"turn": 4
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_8",
+						"reg_pru_37"
+					],
+					"1": [
+						"reg_fr_8",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					11,
+					9
+				],
+				"kind": "fire",
+				"loss": 25,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 1,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 4
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_8",
+						"reg_pru_37"
+					],
+					"1": [
+						"reg_fr_8",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					11,
+					9
+				],
+				"kind": "fire",
+				"loss": 24,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 1,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 4
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_15",
+						"reg_pru_37"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					15,
+					9
+				],
+				"kind": "fire",
+				"loss": 25,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 5,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 4
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_15",
+						"reg_pru_37"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					15,
+					9
+				],
+				"kind": "fire",
+				"loss": 25,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 5,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 4
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"fog_artillery",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_art_pr_Schmidt0",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					15,
+					15
+				],
+				"kind": "fire",
+				"loss": 24,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 20,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 4
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"fog_artillery",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_art_pr_Schmidt0",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					15,
+					15
+				],
+				"kind": "fire",
+				"loss": 16,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 20,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 4
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_38",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_38",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					15,
+					11
+				],
+				"kind": "fire",
+				"loss": 20,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": true,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 17,
+				"shooter": 12,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 4
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_38",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_38",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					15,
+					11
+				],
+				"kind": "fire",
+				"loss": 20,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 12,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 4
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_40",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_40",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					11,
+					11
+				],
+				"kind": "fire",
+				"loss": 18,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 14,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 4
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_40",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_40",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					11,
+					11
+				],
+				"kind": "fire",
+				"loss": 18,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 14,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 4
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_37",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_37",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					13,
+					11
+				],
+				"kind": "fire",
+				"loss": 39,
+				"new_morale": "shaken",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 11,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 4
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_37",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_37",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					13,
+					11
+				],
+				"kind": "fire",
+				"loss": 25,
+				"new_morale": "shaken",
+				"old_morale": "shaken",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 11,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 4
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_art_fr_Pellé0",
+						"reg_pru_37"
+					],
+					"1": [
+						"fog_artillery",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					9,
+					9
+				],
+				"kind": "fire",
+				"loss": 51,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 8,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 5
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_art_fr_Raoult0",
+						"fog_cavalry"
+					],
+					"1": [
+						"fog_artillery",
+						"reg_pru_54"
+					]
+				},
+				"from": [
+					14,
+					8
+				],
+				"kind": "fire",
+				"loss": 23,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 9,
+				"side": 0,
+				"target": 16,
+				"to": [
+					12,
+					3
+				],
+				"turn": 5
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_7",
+						"fog_cavalry"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_54"
+					]
+				},
+				"from": [
+					11,
+					5
+				],
+				"kind": "fire",
+				"loss": 30,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 0,
+				"side": 0,
+				"target": 16,
+				"to": [
+					12,
+					3
+				],
+				"turn": 5
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_7",
+						"fog_cavalry"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_54"
+					]
+				},
+				"from": [
+					11,
+					5
+				],
+				"kind": "fire",
+				"loss": 30,
+				"new_morale": "shaken",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 0,
+				"side": 0,
+				"target": 16,
+				"to": [
+					12,
+					3
+				],
+				"turn": 5
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "shaken",
+				"attacker_old_morale": "shaken",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_10",
+						"reg_pru_37"
+					],
+					"1": [
+						"reg_fr_10",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					13,
+					10
+				],
+				"kind": "fire",
+				"loss": 33,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": true,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 14,
+				"shooter": 3,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 5
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "shaken",
+				"attacker_old_morale": "shaken",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_10",
+						"reg_pru_37"
+					],
+					"1": [
+						"reg_fr_10",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					13,
+					10
+				],
+				"kind": "fire",
+				"loss": 28,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 3,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 5
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_9",
+						"reg_pru_40"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_40"
+					]
+				},
+				"from": [
+					12,
+					9
+				],
+				"kind": "fire",
+				"loss": 17,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 2,
+				"side": 0,
+				"target": 14,
+				"to": [
+					11,
+					11
+				],
+				"turn": 5
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_9",
+						"reg_pru_40"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_40"
+					]
+				},
+				"from": [
+					12,
+					9
+				],
+				"kind": "fire",
+				"loss": 16,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 2,
+				"side": 0,
+				"target": 14,
+				"to": [
+					11,
+					11
+				],
+				"turn": 5
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_8",
+						"reg_pru_37"
+					],
+					"1": [
+						"reg_fr_8",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					11,
+					9
+				],
+				"kind": "fire",
+				"loss": 17,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 1,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 5
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_8",
+						"reg_pru_37"
+					],
+					"1": [
+						"reg_fr_8",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					11,
+					9
+				],
+				"kind": "fire",
+				"loss": 18,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 1,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 5
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_15",
+						"reg_pru_37"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					15,
+					9
+				],
+				"kind": "fire",
+				"loss": 16,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 5,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 5
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_15",
+						"reg_pru_37"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					15,
+					9
+				],
+				"kind": "fire",
+				"loss": 16,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 5,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 5
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"fog_artillery",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_art_pr_Schmidt0",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					15,
+					15
+				],
+				"kind": "fire",
+				"loss": 17,
+				"new_morale": "shaken",
+				"old_morale": "shaken",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 20,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 5
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"fog_artillery",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_art_pr_Schmidt0",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					15,
+					15
+				],
+				"kind": "fire",
+				"loss": 15,
+				"new_morale": "shaken",
+				"old_morale": "shaken",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 20,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 5
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"fog_artillery",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_art_pr_Sandrart0",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					12,
+					13
+				],
+				"kind": "fire",
+				"loss": 43,
+				"new_morale": "shaken",
+				"old_morale": "shaken",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 19,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 5
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_40",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_40",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					11,
+					11
+				],
+				"kind": "fire",
+				"loss": 17,
+				"new_morale": "shaken",
+				"old_morale": "shaken",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": true,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 8,
+				"shooter": 14,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 5
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_38",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_38",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					15,
+					11
+				],
+				"kind": "fire",
+				"loss": 13,
+				"new_morale": "shaken",
+				"old_morale": "shaken",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 12,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 5
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_38",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_38",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					15,
+					11
+				],
+				"kind": "fire",
+				"loss": 14,
+				"new_morale": "shaken",
+				"old_morale": "shaken",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 12,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 5
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_40",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_40",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					11,
+					11
+				],
+				"kind": "fire",
+				"loss": 11,
+				"new_morale": "shaken",
+				"old_morale": "shaken",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 14,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 5
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_37",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_37",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					13,
+					11
+				],
+				"kind": "fire",
+				"loss": 23,
+				"new_morale": "shaken",
+				"old_morale": "shaken",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 11,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 5
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_37",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_37",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					13,
+					11
+				],
+				"kind": "fire",
+				"loss": 22,
+				"new_morale": "shaken",
+				"old_morale": "shaken",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 11,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 5
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_art_fr_Pellé0",
+						"reg_pru_37"
+					],
+					"1": [
+						"fog_artillery",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					9,
+					9
+				],
+				"kind": "fire",
+				"loss": 49,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 8,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 6
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": true,
+				"fog_names": {
+					"0": [
+						"reg_fr_7",
+						"fog_enemy_generic"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_54"
+					]
+				},
+				"from": [
+					11,
+					5
+				],
+				"kind": "fire",
+				"loss": 29,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 0,
+				"side": 0,
+				"target": 16,
+				"to": [
+					11,
+					3
+				],
+				"turn": 6
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "shaken",
+				"attacker_old_morale": "shaken",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_10",
+						"reg_pru_37"
+					],
+					"1": [
+						"reg_fr_10",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					13,
+					10
+				],
+				"kind": "fire",
+				"loss": 25,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": true,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 15,
+				"shooter": 3,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 6
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "shaken",
+				"attacker_old_morale": "shaken",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_10",
+						"reg_pru_37"
+					],
+					"1": [
+						"reg_fr_10",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					13,
+					10
+				],
+				"kind": "fire",
+				"loss": 28,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 3,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 6
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_9",
+						"reg_pru_40"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_40"
+					]
+				},
+				"from": [
+					12,
+					9
+				],
+				"kind": "fire",
+				"loss": 18,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 2,
+				"side": 0,
+				"target": 14,
+				"to": [
+					11,
+					11
+				],
+				"turn": 6
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_9",
+						"reg_pru_40"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_40"
+					]
+				},
+				"from": [
+					12,
+					9
+				],
+				"kind": "fire",
+				"loss": 19,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 2,
+				"side": 0,
+				"target": 14,
+				"to": [
+					11,
+					11
+				],
+				"turn": 6
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_8",
+						"reg_pru_37"
+					],
+					"1": [
+						"reg_fr_8",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					11,
+					9
+				],
+				"kind": "fire",
+				"loss": 17,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 1,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 6
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_8",
+						"reg_pru_37"
+					],
+					"1": [
+						"reg_fr_8",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					11,
+					9
+				],
+				"kind": "fire",
+				"loss": 18,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 1,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 6
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_15",
+						"reg_pru_37"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					15,
+					9
+				],
+				"kind": "fire",
+				"loss": 14,
+				"new_morale": "shaken",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 5,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 6
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_15",
+						"reg_pru_37"
+					],
+					"1": [
+						"fog_infantry",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					15,
+					9
+				],
+				"kind": "fire",
+				"loss": 16,
+				"new_morale": "shaken",
+				"old_morale": "shaken",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 5,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 6
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"fog_artillery",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_art_pr_Sandrart0",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					12,
+					13
+				],
+				"kind": "fire",
+				"loss": 48,
+				"new_morale": "shaken",
+				"old_morale": "shaken",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 19,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 6
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"fog_artillery",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_art_pr_Sandrart0",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					12,
+					13
+				],
+				"kind": "fire",
+				"loss": 43,
+				"new_morale": "shaken",
+				"old_morale": "shaken",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 19,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 6
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"fog_artillery",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_art_pr_Schmidt0",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					15,
+					15
+				],
+				"kind": "fire",
+				"loss": 14,
+				"new_morale": "shaken",
+				"old_morale": "shaken",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 20,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 6
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"fog_artillery",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_art_pr_Schmidt0",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					15,
+					15
+				],
+				"kind": "fire",
+				"loss": 16,
+				"new_morale": "shaken",
+				"old_morale": "shaken",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 20,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 6
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_38",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_38",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					15,
+					11
+				],
+				"kind": "fire",
+				"loss": 13,
+				"new_morale": "shaken",
+				"old_morale": "shaken",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": true,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 7,
+				"shooter": 12,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 6
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_38",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_38",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					15,
+					11
+				],
+				"kind": "fire",
+				"loss": 13,
+				"new_morale": "shaken",
+				"old_morale": "shaken",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 12,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 6
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_40",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_40",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					11,
+					11
+				],
+				"kind": "fire",
+				"loss": 13,
+				"new_morale": "shaken",
+				"old_morale": "shaken",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 14,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 6
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_40",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_40",
+						"reg_fr_10"
+					]
+				},
+				"from": [
+					11,
+					11
+				],
+				"kind": "fire",
+				"loss": 12,
+				"new_morale": "shaken",
+				"old_morale": "shaken",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 14,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 6
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "shaken",
+				"attacker_old_morale": "shaken",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"fog_infantry",
+						"reg_fr_10"
+					],
+					"1": [
+						"reg_pru_37",
+						"fog_infantry"
+					]
+				},
+				"from": [
+					13,
+					11
+				],
+				"kind": "fire",
+				"loss": 14,
+				"new_morale": "routed",
+				"old_morale": "shaken",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [
+					313,
+					283,
+					253
+				],
+				"return_loss": 0,
+				"shooter": 11,
+				"side": 1,
+				"target": 3,
+				"to": [
+					13,
+					10
+				],
+				"turn": 6
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_42",
+						"reg_fr_15"
+					],
+					"1": [
+						"reg_pru_42",
+						"reg_fr_15"
+					]
+				},
+				"from": [
+					14,
+					10
+				],
+				"kind": "fire",
+				"loss": 94,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": true,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 23,
+				"shooter": 15,
+				"side": 1,
+				"target": 5,
+				"to": [
+					15,
+					9
+				],
+				"turn": 6
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_36",
+						"reg_fr_15"
+					],
+					"1": [
+						"reg_pru_36",
+						"reg_fr_15"
+					]
+				},
+				"from": [
+					15,
+					10
+				],
+				"kind": "fire",
+				"loss": 82,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 10,
+				"side": 1,
+				"target": 5,
+				"to": [
+					15,
+					9
+				],
+				"turn": 6
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_art_fr_Raoult0",
+						"reg_pru_42"
+					],
+					"1": [
+						"fog_artillery",
+						"reg_pru_42"
+					]
+				},
+				"from": [
+					15,
+					7
+				],
+				"kind": "fire",
+				"loss": 59,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 9,
+				"side": 0,
+				"target": 15,
+				"to": [
+					14,
+					10
+				],
+				"turn": 7
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_art_fr_Pellé0",
+						"fog_infantry"
+					],
+					"1": [
+						"fog_artillery",
+						"reg_pru_37"
+					]
+				},
+				"from": [
+					9,
+					9
+				],
+				"kind": "fire",
+				"loss": 55,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 8,
+				"side": 0,
+				"target": 11,
+				"to": [
+					13,
+					11
+				],
+				"turn": 7
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_9",
+						"reg_pru_42"
+					],
+					"1": [
+						"reg_fr_9",
+						"reg_pru_42"
+					]
+				},
+				"from": [
+					12,
+					9
+				],
+				"kind": "fire",
+				"loss": 28,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": true,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 20,
+				"shooter": 2,
+				"side": 0,
+				"target": 15,
+				"to": [
+					14,
+					10
+				],
+				"turn": 7
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_9",
+						"reg_pru_42"
+					],
+					"1": [
+						"reg_fr_9",
+						"reg_pru_42"
+					]
+				},
+				"from": [
+					12,
+					9
+				],
+				"kind": "fire",
+				"loss": 30,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 2,
+				"side": 0,
+				"target": 15,
+				"to": [
+					14,
+					10
+				],
+				"turn": 7
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_8",
+						"reg_pru_42"
+					],
+					"1": [
+						"reg_fr_8",
+						"reg_pru_42"
+					]
+				},
+				"from": [
+					11,
+					9
+				],
+				"kind": "fire",
+				"loss": 15,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 1,
+				"side": 0,
+				"target": 15,
+				"to": [
+					14,
+					10
+				],
+				"turn": 7
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_8",
+						"reg_pru_42"
+					],
+					"1": [
+						"reg_fr_8",
+						"reg_pru_42"
+					]
+				},
+				"from": [
+					11,
+					9
+				],
+				"kind": "fire",
+				"loss": 12,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 1,
+				"side": 0,
+				"target": 15,
+				"to": [
+					14,
+					10
+				],
+				"turn": 7
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_fr_15",
+						"reg_pru_42"
+					],
+					"1": [
+						"reg_fr_15",
+						"reg_pru_42"
+					]
+				},
+				"from": [
+					15,
+					9
+				],
+				"kind": "fire",
+				"loss": 41,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 5,
+				"side": 0,
+				"target": 15,
+				"to": [
+					14,
+					10
+				],
+				"turn": 7
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"fog_artillery",
+						"reg_fr_15"
+					],
+					"1": [
+						"reg_art_pr_Schmidt0",
+						"reg_fr_15"
+					]
+				},
+				"from": [
+					15,
+					15
+				],
+				"kind": "fire",
+				"loss": 35,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 20,
+				"side": 1,
+				"target": 5,
+				"to": [
+					15,
+					9
+				],
+				"turn": 7
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"fog_artillery",
+						"reg_fr_15"
+					],
+					"1": [
+						"reg_art_pr_Schmidt0",
+						"reg_fr_15"
+					]
+				},
+				"from": [
+					15,
+					15
+				],
+				"kind": "fire",
+				"loss": 35,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 20,
+				"side": 1,
+				"target": 5,
+				"to": [
+					15,
+					9
+				],
+				"turn": 7
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"fog_artillery",
+						"reg_fr_8"
+					],
+					"1": [
+						"reg_art_pr_Sandrart0",
+						"reg_fr_8"
+					]
+				},
+				"from": [
+					12,
+					13
+				],
+				"kind": "fire",
+				"loss": 92,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 19,
+				"side": 1,
+				"target": 1,
+				"to": [
+					11,
+					9
+				],
+				"turn": 7
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": true,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"fog_artillery",
+						"reg_fr_8"
+					],
+					"1": [
+						"reg_art_pr_Sandrart0",
+						"reg_fr_8"
+					]
+				},
+				"from": [
+					12,
+					13
+				],
+				"kind": "fire",
+				"loss": 107,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 19,
+				"side": 1,
+				"target": 1,
+				"to": [
+					11,
+					9
+				],
+				"turn": 7
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_42",
+						"reg_fr_15"
+					],
+					"1": [
+						"reg_pru_42",
+						"reg_fr_15"
+					]
+				},
+				"from": [
+					14,
+					10
+				],
+				"kind": "fire",
+				"loss": 68,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": true,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 31,
+				"shooter": 15,
+				"side": 1,
+				"target": 5,
+				"to": [
+					15,
+					9
+				],
+				"turn": 7
+			},
+			{
+				"advance": [
+					315,
+					285
+				],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_37",
+						"reg_fr_15"
+					],
+					"1": [
+						"reg_pru_37",
+						"reg_fr_15"
+					]
+				},
+				"from": [
+					15,
+					10
+				],
+				"kind": "assault",
+				"loss": 228,
+				"new_morale": "shaken",
+				"old_morale": "stable",
+				"outcome": "taken",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [
+					285,
+					255,
+					256
+				],
+				"return_loss": 138,
+				"shooter": 11,
+				"side": 1,
+				"target": 5,
+				"to": [
+					15,
+					9
+				],
+				"turn": 7
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_40",
+						"reg_fr_8"
+					],
+					"1": [
+						"reg_pru_40",
+						"reg_fr_8"
+					]
+				},
+				"from": [
+					11,
+					11
+				],
+				"kind": "fire",
+				"loss": 33,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": true,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 13,
+				"shooter": 14,
+				"side": 1,
+				"target": 1,
+				"to": [
+					11,
+					9
+				],
+				"turn": 7
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_40",
+						"reg_fr_8"
+					],
+					"1": [
+						"reg_pru_40",
+						"reg_fr_8"
+					]
+				},
+				"from": [
+					11,
+					11
+				],
+				"kind": "fire",
+				"loss": 32,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 14,
+				"side": 1,
+				"target": 1,
+				"to": [
+					11,
+					9
+				],
+				"turn": 7
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_42",
+						"reg_fr_9"
+					],
+					"1": [
+						"reg_pru_42",
+						"reg_fr_9"
+					]
+				},
+				"from": [
+					14,
+					10
+				],
+				"kind": "fire",
+				"loss": 30,
+				"new_morale": "stable",
+				"old_morale": "stable",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": true,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 18,
+				"shooter": 15,
+				"side": 1,
+				"target": 2,
+				"to": [
+					12,
+					9
+				],
+				"turn": 7
+			},
+			{
+				"advance": [],
+				"attacker_eliminated": false,
+				"attacker_new_morale": "stable",
+				"attacker_old_morale": "stable",
+				"attacker_prisoners": 0,
+				"attacker_retreat": [],
+				"cannon": false,
+				"eliminated": false,
+				"fog_names": {
+					"0": [
+						"reg_pru_36",
+						"reg_fr_15"
+					],
+					"1": [
+						"reg_pru_36",
+						"reg_fr_15"
+					]
+				},
+				"from": [
+					14,
+					9
+				],
+				"kind": "fire",
+				"loss": 43,
+				"new_morale": "shaken",
+				"old_morale": "shaken",
+				"outcome": "exchange",
+				"prisoners": 0,
+				"reaction": false,
+				"reaction_cannon": false,
+				"retreat": [],
+				"return_loss": 0,
+				"shooter": 10,
+				"side": 1,
+				"target": 5,
+				"to": [
+					16,
+					8
+				],
+				"turn": 7
+			}
+		],
+		"finished": false,
+		"human_side": 1,
+		"loss_history": [
+			{
+				"losses": [
+					95,
+					64
+				],
+				"prisoners": [
+					0,
+					0
+				],
+				"turn": 1
+			},
+			{
+				"losses": [
+					461,
+					421
+				],
+				"prisoners": [
+					0,
+					0
+				],
+				"turn": 2
+			},
+			{
+				"losses": [
+					822,
+					983
+				],
+				"prisoners": [
+					0,
+					0
+				],
+				"turn": 3
+			},
+			{
+				"losses": [
+					1029,
+					1424
+				],
+				"prisoners": [
+					0,
+					0
+				],
+				"turn": 4
+			},
+			{
+				"losses": [
+					1218,
+					1727
+				],
+				"prisoners": [
+					0,
+					0
+				],
+				"turn": 5
+			},
+			{
+				"losses": [
+					1595,
+					1990
+				],
+				"prisoners": [
+					0,
+					0
+				],
+				"turn": 6
+			},
+			{
+				"losses": [
+					2318,
+					2430
+				],
+				"prisoners": [
+					0,
+					0
+				],
+				"turn": 7
+			}
+		],
+		"moves": 80,
+		"objective_owners": {
+			"elsasshausen": 1,
+			"froeschwiller": 0,
+			"niederwald": 0
+		},
+		"owner": 0,
+		"reinforcements_arrived": 0,
+		"revealed": [
+			[
+				20,
+				19,
+				15,
+				11,
+				14,
+				10
+			],
+			[]
+		],
+		"scores": [
+			38,
+			4
+		],
+		"seed": 929344,
+		"shots": 123,
+		"side": 0,
+		"support_events": [
+			{
+				"cell": [
+					21,
+					7
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": -1,
+					"command_ok": false,
+					"command_reason": "distance",
+					"hq_id": "qg_pr_Sandrart",
+					"supply_ok": true,
+					"supply_reason": "ok"
+				},
+				"name_key": "reg_pru_54",
+				"prisoners": 0,
+				"serial": 1,
+				"side": 1,
+				"turn": 1,
+				"unit": "pru_54"
+			},
+			{
+				"cell": [
+					11,
+					5
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 3,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Pellé",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_fr_7",
+				"prisoners": 0,
+				"serial": 2,
+				"side": 0,
+				"turn": 2,
+				"unit": "fr_7"
+			},
+			{
+				"cell": [
+					11,
+					9
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 6,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Pellé",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_fr_8",
+				"prisoners": 0,
+				"serial": 3,
+				"side": 0,
+				"turn": 2,
+				"unit": "fr_8"
+			},
+			{
+				"cell": [
+					12,
+					9
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 6,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Pellé",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_fr_9",
+				"prisoners": 0,
+				"serial": 4,
+				"side": 0,
+				"turn": 2,
+				"unit": "fr_9"
+			},
+			{
+				"cell": [
+					13,
+					10
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 8,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Pellé",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_fr_10",
+				"prisoners": 0,
+				"serial": 5,
+				"side": 0,
+				"turn": 2,
+				"unit": "fr_10"
+			},
+			{
+				"cell": [
+					18,
+					6
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 1,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Raoult",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_fr_14",
+				"prisoners": 0,
+				"serial": 6,
+				"side": 0,
+				"turn": 2,
+				"unit": "fr_14"
+			},
+			{
+				"cell": [
+					15,
+					9
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 6,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Raoult",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_fr_15",
+				"prisoners": 0,
+				"serial": 7,
+				"side": 0,
+				"turn": 2,
+				"unit": "fr_15"
+			},
+			{
+				"cell": [
+					8,
+					5
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 0,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Pellé",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_qg_fr_Pellé",
+				"prisoners": 0,
+				"serial": 8,
+				"side": 0,
+				"turn": 2,
+				"unit": "qg_fr_Pellé"
+			},
+			{
+				"cell": [
+					18,
+					5
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 0,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Raoult",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_qg_fr_Raoult",
+				"prisoners": 0,
+				"serial": 9,
+				"side": 0,
+				"turn": 2,
+				"unit": "qg_fr_Raoult"
+			},
+			{
+				"cell": [
+					9,
+					8
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 4,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Pellé",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_art_fr_Pellé0",
+				"prisoners": 0,
+				"serial": 10,
+				"side": 0,
+				"turn": 2,
+				"unit": "art_fr_Pellé0"
+			},
+			{
+				"cell": [
+					13,
+					9
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 7,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Raoult",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_art_fr_Raoult0",
+				"prisoners": 0,
+				"serial": 11,
+				"side": 0,
+				"turn": 2,
+				"unit": "art_fr_Raoult0"
+			},
+			{
+				"cell": [
+					11,
+					5
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 3,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Pellé",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_fr_7",
+				"prisoners": 0,
+				"serial": 12,
+				"side": 0,
+				"turn": 2,
+				"unit": "fr_7"
+			},
+			{
+				"cell": [
+					11,
+					9
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 6,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Pellé",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_fr_8",
+				"prisoners": 0,
+				"serial": 13,
+				"side": 0,
+				"turn": 2,
+				"unit": "fr_8"
+			},
+			{
+				"cell": [
+					12,
+					9
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 6,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Pellé",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_fr_9",
+				"prisoners": 0,
+				"serial": 14,
+				"side": 0,
+				"turn": 2,
+				"unit": "fr_9"
+			},
+			{
+				"cell": [
+					13,
+					10
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 8,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Pellé",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_fr_10",
+				"prisoners": 0,
+				"serial": 15,
+				"side": 0,
+				"turn": 2,
+				"unit": "fr_10"
+			},
+			{
+				"cell": [
+					18,
+					6
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 1,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Raoult",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_fr_14",
+				"prisoners": 0,
+				"serial": 16,
+				"side": 0,
+				"turn": 2,
+				"unit": "fr_14"
+			},
+			{
+				"cell": [
+					15,
+					9
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 6,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Raoult",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_fr_15",
+				"prisoners": 0,
+				"serial": 17,
+				"side": 0,
+				"turn": 2,
+				"unit": "fr_15"
+			},
+			{
+				"cell": [
+					8,
+					5
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 0,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Pellé",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_qg_fr_Pellé",
+				"prisoners": 0,
+				"serial": 18,
+				"side": 0,
+				"turn": 2,
+				"unit": "qg_fr_Pellé"
+			},
+			{
+				"cell": [
+					18,
+					5
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 0,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Raoult",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_qg_fr_Raoult",
+				"prisoners": 0,
+				"serial": 19,
+				"side": 0,
+				"turn": 2,
+				"unit": "qg_fr_Raoult"
+			},
+			{
+				"cell": [
+					9,
+					8
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 4,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Pellé",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_art_fr_Pellé0",
+				"prisoners": 0,
+				"serial": 20,
+				"side": 0,
+				"turn": 2,
+				"unit": "art_fr_Pellé0"
+			},
+			{
+				"cell": [
+					13,
+					9
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 7,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Raoult",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_art_fr_Raoult0",
+				"prisoners": 0,
+				"serial": 21,
+				"side": 0,
+				"turn": 2,
+				"unit": "art_fr_Raoult0"
+			},
+			{
+				"cell": [
+					12,
+					3
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": -1,
+					"command_ok": false,
+					"command_reason": "distance",
+					"hq_id": "qg_pr_Sandrart",
+					"supply_ok": false,
+					"supply_reason": "detour"
+				},
+				"name_key": "reg_pru_54",
+				"prisoners": 0,
+				"serial": 22,
+				"side": 1,
+				"turn": 4,
+				"unit": "pru_54"
+			},
+			{
+				"cell": [
+					12,
+					3
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": -1,
+					"command_ok": false,
+					"command_reason": "distance",
+					"hq_id": "qg_pr_Sandrart",
+					"supply_ok": false,
+					"supply_reason": "detour"
+				},
+				"name_key": "reg_pru_54",
+				"prisoners": 0,
+				"serial": 23,
+				"side": 1,
+				"turn": 4,
+				"unit": "pru_54"
+			},
+			{
+				"cell": [
+					11,
+					5
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 3,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Pellé",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_fr_7",
+				"prisoners": 0,
+				"serial": 24,
+				"side": 0,
+				"turn": 4,
+				"unit": "fr_7"
+			},
+			{
+				"cell": [
+					11,
+					9
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 3,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Pellé",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_fr_8",
+				"prisoners": 0,
+				"serial": 25,
+				"side": 0,
+				"turn": 4,
+				"unit": "fr_8"
+			},
+			{
+				"cell": [
+					12,
+					9
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 3,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Pellé",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_fr_9",
+				"prisoners": 0,
+				"serial": 26,
+				"side": 0,
+				"turn": 4,
+				"unit": "fr_9"
+			},
+			{
+				"cell": [
+					13,
+					10
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 5,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Pellé",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_fr_10",
+				"prisoners": 0,
+				"serial": 27,
+				"side": 0,
+				"turn": 4,
+				"unit": "fr_10"
+			},
+			{
+				"cell": [
+					18,
+					6
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 2,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Raoult",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_fr_14",
+				"prisoners": 0,
+				"serial": 28,
+				"side": 0,
+				"turn": 4,
+				"unit": "fr_14"
+			},
+			{
+				"cell": [
+					15,
+					9
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 5,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Raoult",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_fr_15",
+				"prisoners": 0,
+				"serial": 29,
+				"side": 0,
+				"turn": 4,
+				"unit": "fr_15"
+			},
+			{
+				"cell": [
+					9,
+					7
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 0,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Pellé",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_qg_fr_Pellé",
+				"prisoners": 0,
+				"serial": 30,
+				"side": 0,
+				"turn": 4,
+				"unit": "qg_fr_Pellé"
+			},
+			{
+				"cell": [
+					16,
+					5
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 0,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Raoult",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_qg_fr_Raoult",
+				"prisoners": 0,
+				"serial": 31,
+				"side": 0,
+				"turn": 4,
+				"unit": "qg_fr_Raoult"
+			},
+			{
+				"cell": [
+					9,
+					9
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 2,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Pellé",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_art_fr_Pellé0",
+				"prisoners": 0,
+				"serial": 32,
+				"side": 0,
+				"turn": 4,
+				"unit": "art_fr_Pellé0"
+			},
+			{
+				"cell": [
+					14,
+					8
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": 4,
+					"command_ok": true,
+					"command_reason": "ok",
+					"hq_id": "qg_fr_Raoult",
+					"supply_ok": false,
+					"supply_reason": "enemy"
+				},
+				"name_key": "reg_art_fr_Raoult0",
+				"prisoners": 0,
+				"serial": 33,
+				"side": 0,
+				"turn": 4,
+				"unit": "art_fr_Raoult0"
+			},
+			{
+				"cell": [
+					12,
+					3
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": -1,
+					"command_ok": false,
+					"command_reason": "distance",
+					"hq_id": "qg_pr_Sandrart",
+					"supply_ok": false,
+					"supply_reason": "detour"
+				},
+				"name_key": "reg_pru_54",
+				"prisoners": 0,
+				"serial": 34,
+				"side": 1,
+				"turn": 5,
+				"unit": "pru_54"
+			},
+			{
+				"cell": [
+					11,
+					3
+				],
+				"kind": "cut",
+				"known_names": {
+
+				},
+				"links": {
+					"command_distance": -1,
+					"command_ok": false,
+					"command_reason": "distance",
+					"hq_id": "qg_pr_Sandrart",
+					"supply_ok": false,
+					"supply_reason": "detour"
+				},
+				"name_key": "reg_pru_54",
+				"prisoners": 0,
+				"serial": 35,
+				"side": 1,
+				"turn": 6,
+				"unit": "pru_54"
+			}
+		],
+		"support_serial": 35,
+		"turn": 8,
+		"undo_reason": "turn",
+		"units": [
+			{
+				"ammo_level": 1,
+				"ammo_spent": 0,
+				"ap": 16,
+				"arrival_turn": 1,
+				"attacked": false,
+				"casualties": 0,
+				"cell": [
+					11,
+					5
+				],
+				"cohesion": 100,
+				"command_distance": 1,
+				"command_group": "fr_Pellé",
+				"command_ok": true,
+				"command_reason": "ok",
+				"deployed": false,
+				"done": false,
+				"encircled": false,
+				"entrenched": true,
+				"formation": "line",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": "fr_7",
+				"hq_id": "qg_fr_Pellé",
+				"id": "fr_7",
+				"initial_strength": 1400,
+				"is_hq": false,
+				"isolation_turns": 0,
+				"morale": "stable",
+				"name_key": "reg_fr_7",
+				"number": 7.0,
+				"pending": false,
+				"prisoners": 0,
+				"quiet": true,
+				"rallied": false,
+				"reactions": 1,
+				"river_halt": false,
+				"side": 0,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"strength": 1400,
+				"supply_interrupted": false,
+				"supply_ok": true,
+				"supply_reason": "ok",
+				"turn_ap_limit": 16,
+				"weapon": "chassepot"
+			},
+			{
+				"ammo_level": 2,
+				"ammo_spent": 1,
+				"ap": 16,
+				"arrival_turn": 1,
+				"attacked": false,
+				"casualties": 264,
+				"cell": [
+					11,
+					9
+				],
+				"cohesion": 81,
+				"command_distance": 5,
+				"command_group": "fr_Pellé",
+				"command_ok": true,
+				"command_reason": "ok",
+				"deployed": false,
+				"done": false,
+				"encircled": false,
+				"entrenched": false,
+				"formation": "column",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": "fr_8",
+				"hq_id": "qg_fr_Pellé",
+				"id": "fr_8",
+				"initial_strength": 1400,
+				"is_hq": false,
+				"isolation_turns": 0,
+				"morale": "stable",
+				"name_key": "reg_fr_8",
+				"number": 8.0,
+				"pending": false,
+				"prisoners": 0,
+				"quiet": true,
+				"rallied": false,
+				"reactions": 0,
+				"river_halt": false,
+				"side": 0,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"strength": 1136,
+				"supply_interrupted": false,
+				"supply_ok": true,
+				"supply_reason": "ok",
+				"turn_ap_limit": 16,
+				"weapon": "chassepot"
+			},
+			{
+				"ammo_level": 2,
+				"ammo_spent": 1,
+				"ap": 16,
+				"arrival_turn": 1,
+				"attacked": false,
+				"casualties": 50,
+				"cell": [
+					12,
+					9
+				],
+				"cohesion": 97,
+				"command_distance": 5,
+				"command_group": "fr_Pellé",
+				"command_ok": true,
+				"command_reason": "ok",
+				"deployed": false,
+				"done": false,
+				"encircled": false,
+				"entrenched": false,
+				"formation": "skirmish",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": "fr_9",
+				"hq_id": "qg_fr_Pellé",
+				"id": "fr_9",
+				"initial_strength": 2000,
+				"is_hq": false,
+				"isolation_turns": 0,
+				"morale": "stable",
+				"name_key": "reg_fr_9",
+				"number": 9.0,
+				"pending": false,
+				"prisoners": 0,
+				"quiet": true,
+				"rallied": false,
+				"reactions": 0,
+				"river_halt": false,
+				"side": 0,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"strength": 1950,
+				"supply_interrupted": false,
+				"supply_ok": true,
+				"supply_reason": "ok",
+				"turn_ap_limit": 16,
+				"weapon": "chassepot"
+			},
+			{
+				"ammo_level": 1,
+				"ammo_spent": 0,
+				"ap": 16,
+				"arrival_turn": 1,
+				"attacked": false,
+				"casualties": 1174,
+				"cell": [
+					11,
+					7
+				],
+				"cohesion": 83,
+				"command_distance": 3,
+				"command_group": "fr_Pellé",
+				"command_ok": true,
+				"command_reason": "ok",
+				"deployed": false,
+				"done": false,
+				"encircled": false,
+				"entrenched": true,
+				"formation": "line",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": "fr_10",
+				"hq_id": "qg_fr_Pellé",
+				"id": "fr_10",
+				"initial_strength": 2000,
+				"is_hq": false,
+				"isolation_turns": 0,
+				"morale": "stable",
+				"name_key": "reg_fr_10",
+				"number": 10.0,
+				"pending": false,
+				"prisoners": 0,
+				"quiet": true,
+				"rallied": false,
+				"reactions": 1,
+				"river_halt": false,
+				"side": 0,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"strength": 826,
+				"supply_interrupted": false,
+				"supply_ok": true,
+				"supply_reason": "ok",
+				"turn_ap_limit": 16,
+				"weapon": "chassepot"
+			},
+			{
+				"ammo_level": 0,
+				"ammo_spent": 0,
+				"ap": 16,
+				"arrival_turn": 1,
+				"attacked": false,
+				"casualties": 0,
+				"cell": [
+					18,
+					6
+				],
+				"cohesion": 100,
+				"command_distance": 3,
+				"command_group": "fr_Raoult",
+				"command_ok": true,
+				"command_reason": "ok",
+				"deployed": false,
+				"done": false,
+				"encircled": false,
+				"entrenched": true,
+				"formation": "line",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": "fr_14",
+				"hq_id": "qg_fr_Raoult",
+				"id": "fr_14",
+				"initial_strength": 2000,
+				"is_hq": false,
+				"isolation_turns": 0,
+				"morale": "stable",
+				"name_key": "reg_fr_14",
+				"number": 14.0,
+				"pending": false,
+				"prisoners": 0,
+				"quiet": true,
+				"rallied": false,
+				"reactions": 1,
+				"river_halt": false,
+				"side": 0,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"strength": 2000,
+				"supply_interrupted": false,
+				"supply_ok": true,
+				"supply_reason": "ok",
+				"turn_ap_limit": 16,
+				"weapon": "chassepot"
+			},
+			{
+				"ammo_level": 2,
+				"ammo_spent": 1,
+				"ap": 16,
+				"arrival_turn": 1,
+				"attacked": false,
+				"casualties": 830,
+				"cell": [
+					16,
+					8
+				],
+				"cohesion": 59,
+				"command_distance": 4,
+				"command_group": "fr_Raoult",
+				"command_ok": true,
+				"command_reason": "ok",
+				"deployed": false,
+				"done": false,
+				"encircled": false,
+				"entrenched": false,
+				"formation": "line",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": "fr_15",
+				"hq_id": "qg_fr_Raoult",
+				"id": "fr_15",
+				"initial_strength": 2000,
+				"is_hq": false,
+				"isolation_turns": 0,
+				"morale": "shaken",
+				"name_key": "reg_fr_15",
+				"number": 15.0,
+				"pending": false,
+				"prisoners": 0,
+				"quiet": true,
+				"rallied": false,
+				"reactions": 0,
+				"river_halt": false,
+				"side": 0,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"strength": 1170,
+				"supply_interrupted": false,
+				"supply_ok": true,
+				"supply_reason": "ok",
+				"turn_ap_limit": 16,
+				"weapon": "chassepot"
+			},
+			{
+				"ammo_level": 0,
+				"ammo_spent": 0,
+				"ap": 16,
+				"arrival_turn": 1,
+				"attacked": false,
+				"casualties": 0,
+				"cell": [
+					11,
+					4
+				],
+				"cohesion": 100,
+				"command_distance": 0,
+				"command_group": "fr_Pellé",
+				"command_ok": true,
+				"command_reason": "ok",
+				"deployed": false,
+				"done": false,
+				"encircled": false,
+				"entrenched": true,
+				"formation": "line",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": null,
+				"hq_id": "qg_fr_Pellé",
+				"id": "qg_fr_Pellé",
+				"initial_strength": 250,
+				"is_hq": true,
+				"isolation_turns": 0,
+				"morale": "stable",
+				"name_key": "reg_qg_fr_Pellé",
+				"number": 37.0,
+				"pending": false,
+				"prisoners": 0,
+				"quiet": true,
+				"rallied": false,
+				"reactions": 1,
+				"river_halt": false,
+				"side": 0,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"strength": 250,
+				"supply_interrupted": false,
+				"supply_ok": true,
+				"supply_reason": "ok",
+				"turn_ap_limit": 16,
+				"weapon": "escort_chassepot"
+			},
+			{
+				"ammo_level": 0,
+				"ammo_spent": 0,
+				"ap": 16,
+				"arrival_turn": 1,
+				"attacked": false,
+				"casualties": 0,
+				"cell": [
+					16,
+					4
+				],
+				"cohesion": 100,
+				"command_distance": 0,
+				"command_group": "fr_Raoult",
+				"command_ok": true,
+				"command_reason": "ok",
+				"deployed": false,
+				"done": false,
+				"encircled": false,
+				"entrenched": true,
+				"formation": "line",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": null,
+				"hq_id": "qg_fr_Raoult",
+				"id": "qg_fr_Raoult",
+				"initial_strength": 250,
+				"is_hq": true,
+				"isolation_turns": 0,
+				"morale": "stable",
+				"name_key": "reg_qg_fr_Raoult",
+				"number": 39.0,
+				"pending": false,
+				"prisoners": 0,
+				"quiet": true,
+				"rallied": false,
+				"reactions": 1,
+				"river_halt": false,
+				"side": 0,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"strength": 250,
+				"supply_interrupted": false,
+				"supply_ok": true,
+				"supply_reason": "ok",
+				"turn_ap_limit": 16,
+				"weapon": "escort_chassepot"
+			},
+			{
+				"ammo_level": 1,
+				"ammo_spent": 1,
+				"ap": 16,
+				"arrival_turn": 1,
+				"attacked": false,
+				"casualties": 0,
+				"cell": [
+					9,
+					9
+				],
+				"cohesion": 100,
+				"command_distance": 6,
+				"command_group": "fr_Pellé",
+				"command_ok": true,
+				"command_reason": "ok",
+				"deployed": true,
+				"done": false,
+				"encircled": false,
+				"entrenched": false,
+				"formation": "none",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": null,
+				"hq_id": "qg_fr_Pellé",
+				"id": "art_fr_Pellé0",
+				"initial_strength": 250,
+				"is_hq": false,
+				"isolation_turns": 0,
+				"morale": "stable",
+				"name_key": "reg_art_fr_Pellé0",
+				"number": 38.0,
+				"pending": false,
+				"prisoners": 0,
+				"quiet": true,
+				"rallied": false,
+				"reactions": 1,
+				"river_halt": false,
+				"side": 0,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"strength": 250,
+				"supply_interrupted": false,
+				"supply_ok": true,
+				"supply_reason": "ok",
+				"turn_ap_limit": 16,
+				"weapon": "french_rifled"
+			},
+			{
+				"ammo_level": 0,
+				"ammo_spent": 1,
+				"ap": 16,
+				"arrival_turn": 1,
+				"attacked": false,
+				"casualties": 0,
+				"cell": [
+					15,
+					7
+				],
+				"cohesion": 100,
+				"command_distance": 4,
+				"command_group": "fr_Raoult",
+				"command_ok": true,
+				"command_reason": "ok",
+				"deployed": true,
+				"done": false,
+				"encircled": false,
+				"entrenched": false,
+				"formation": "none",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": null,
+				"hq_id": "qg_fr_Raoult",
+				"id": "art_fr_Raoult0",
+				"initial_strength": 250,
+				"is_hq": false,
+				"isolation_turns": 0,
+				"morale": "stable",
+				"name_key": "reg_art_fr_Raoult0",
+				"number": 40.0,
+				"pending": false,
+				"prisoners": 0,
+				"quiet": true,
+				"rallied": false,
+				"reactions": 1,
+				"river_halt": false,
+				"side": 0,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"strength": 250,
+				"supply_interrupted": false,
+				"supply_ok": true,
+				"supply_reason": "ok",
+				"turn_ap_limit": 16,
+				"weapon": "french_rifled"
+			},
+			{
+				"ammo_level": 0,
+				"ammo_spent": 2,
+				"ap": 4,
+				"arrival_turn": 1,
+				"attacked": true,
+				"casualties": 307,
+				"cell": [
+					14,
+					9
+				],
+				"cohesion": 89,
+				"command_distance": 5,
+				"command_group": "pr_Sandrart",
+				"command_ok": true,
+				"command_reason": "ok",
+				"deployed": false,
+				"done": false,
+				"encircled": false,
+				"entrenched": false,
+				"formation": "skirmish",
+				"historical_status": "PROVISIONAL_GAMEPLAY_NOT_VERIFIED",
+				"historical_unit_id": "pru_36",
+				"hq_id": "qg_pr_Sandrart",
+				"id": "pru_36",
+				"initial_strength": 2900,
+				"is_hq": false,
+				"isolation_turns": 0,
+				"morale": "stable",
+				"name_key": "reg_pru_36",
+				"number": 1.0,
+				"pending": false,
+				"prisoners": 0,
+				"quiet": false,
+				"rallied": false,
+				"reactions": 1,
+				"river_halt": false,
+				"side": 1,
+				"simulation_note": "Redistribution de jeu lot 8 ; effectif et rattachement non attestés historiquement.",
+				"strength": 2593,
+				"supply_interrupted": false,
+				"supply_ok": true,
+				"supply_reason": "ok",
+				"turn_ap_limit": 16,
+				"weapon": "dreyse"
+			},
+			{
+				"ammo_level": 2,
+				"ammo_spent": 0,
+				"ap": 0,
+				"arrival_turn": 1,
+				"attacked": true,
+				"casualties": 1108,
+				"cell": [
+					15,
+					9
+				],
+				"cohesion": 73,
+				"command_distance": 5,
+				"command_group": "pr_Sandrart",
+				"command_ok": true,
+				"command_reason": "ok",
+				"deployed": false,
+				"done": true,
+				"encircled": false,
+				"entrenched": false,
+				"formation": "line",
+				"historical_status": "PROVISIONAL_GAMEPLAY_NOT_VERIFIED",
+				"historical_unit_id": "pru_37",
+				"hq_id": "qg_pr_Sandrart",
+				"id": "pru_37",
+				"initial_strength": 2900,
+				"is_hq": false,
+				"isolation_turns": 0,
+				"morale": "stable",
+				"name_key": "reg_pru_37",
+				"number": 2.0,
+				"pending": false,
+				"prisoners": 0,
+				"quiet": false,
+				"rallied": false,
+				"reactions": 1,
+				"river_halt": false,
+				"side": 1,
+				"simulation_note": "Redistribution de jeu lot 8 ; effectif et rattachement non attestés historiquement.",
+				"strength": 1792,
+				"supply_interrupted": false,
+				"supply_ok": true,
+				"supply_reason": "ok",
+				"turn_ap_limit": 16,
+				"weapon": "dreyse"
+			},
+			{
+				"ammo_level": 2,
+				"ammo_spent": 1,
+				"ap": 0,
+				"arrival_turn": 1,
+				"attacked": false,
+				"casualties": 24,
+				"cell": [
+					13,
+					8
+				],
+				"cohesion": 98,
+				"command_distance": 6,
+				"command_group": "pr_Sandrart",
+				"command_ok": true,
+				"command_reason": "ok",
+				"deployed": false,
+				"done": true,
+				"encircled": false,
+				"entrenched": false,
+				"formation": "skirmish",
+				"historical_status": "PROVISIONAL_GAMEPLAY_NOT_VERIFIED",
+				"historical_unit_id": "pru_38",
+				"hq_id": "qg_pr_Sandrart",
+				"id": "pru_38",
+				"initial_strength": 2900,
+				"is_hq": false,
+				"isolation_turns": 0,
+				"morale": "stable",
+				"name_key": "reg_pru_38",
+				"number": 3.0,
+				"pending": false,
+				"prisoners": 0,
+				"quiet": true,
+				"rallied": false,
+				"reactions": 1,
+				"river_halt": false,
+				"side": 1,
+				"simulation_note": "Redistribution de jeu lot 8 ; effectif et rattachement non attestés historiquement.",
+				"strength": 2876,
+				"supply_interrupted": false,
+				"supply_ok": true,
+				"supply_reason": "ok",
+				"turn_ap_limit": 16,
+				"weapon": "dreyse"
+			},
+			{
+				"ammo_level": 0,
+				"ammo_spent": 0,
+				"ap": 12,
+				"arrival_turn": 1,
+				"attacked": false,
+				"casualties": 126,
+				"cell": [
+					13,
+					10
+				],
+				"cohesion": 95,
+				"command_distance": 4,
+				"command_group": "pr_Sandrart",
+				"command_ok": true,
+				"command_reason": "ok",
+				"deployed": false,
+				"done": false,
+				"encircled": false,
+				"entrenched": true,
+				"formation": "line",
+				"historical_status": "PROVISIONAL_GAMEPLAY_NOT_VERIFIED",
+				"historical_unit_id": "pru_39",
+				"hq_id": "qg_pr_Sandrart",
+				"id": "pru_39",
+				"initial_strength": 2900,
+				"is_hq": false,
+				"isolation_turns": 0,
+				"morale": "stable",
+				"name_key": "reg_pru_39",
+				"number": 4.0,
+				"pending": false,
+				"prisoners": 0,
+				"quiet": true,
+				"rallied": false,
+				"reactions": 1,
+				"river_halt": false,
+				"side": 1,
+				"simulation_note": "Redistribution de jeu lot 8 ; effectif et rattachement non attestés historiquement.",
+				"strength": 2774,
+				"supply_interrupted": false,
+				"supply_ok": true,
+				"supply_reason": "ok",
+				"turn_ap_limit": 16,
+				"weapon": "dreyse"
+			},
+			{
+				"ammo_level": 2,
+				"ammo_spent": 2,
+				"ap": 0,
+				"arrival_turn": 1,
+				"attacked": true,
+				"casualties": 171,
+				"cell": [
+					11,
+					11
+				],
+				"cohesion": 91,
+				"command_distance": 5,
+				"command_group": "pr_Schmidt",
+				"command_ok": true,
+				"command_reason": "ok",
+				"deployed": false,
+				"done": true,
+				"encircled": false,
+				"entrenched": false,
+				"formation": "skirmish",
+				"historical_status": "PROVISIONAL_GAMEPLAY_NOT_VERIFIED",
+				"historical_unit_id": "pru_40",
+				"hq_id": "qg_pr_Schmidt",
+				"id": "pru_40",
+				"initial_strength": 2900,
+				"is_hq": false,
+				"isolation_turns": 0,
+				"morale": "stable",
+				"name_key": "reg_pru_40",
+				"number": 5.0,
+				"pending": false,
+				"prisoners": 0,
+				"quiet": false,
+				"rallied": false,
+				"reactions": 1,
+				"river_halt": false,
+				"side": 1,
+				"simulation_note": "Redistribution de jeu lot 8 ; effectif et rattachement non attestés historiquement.",
+				"strength": 2729,
+				"supply_interrupted": false,
+				"supply_ok": true,
+				"supply_reason": "ok",
+				"turn_ap_limit": 16,
+				"weapon": "dreyse"
+			},
+			{
+				"ammo_level": 1,
+				"ammo_spent": 1,
+				"ap": 0,
+				"arrival_turn": 1,
+				"attacked": true,
+				"casualties": 294,
+				"cell": [
+					14,
+					10
+				],
+				"cohesion": 89,
+				"command_distance": 6,
+				"command_group": "pr_Schmidt",
+				"command_ok": true,
+				"command_reason": "ok",
+				"deployed": false,
+				"done": true,
+				"encircled": false,
+				"entrenched": false,
+				"formation": "skirmish",
+				"historical_status": "PROVISIONAL_GAMEPLAY_NOT_VERIFIED",
+				"historical_unit_id": "pru_42",
+				"hq_id": "qg_pr_Schmidt",
+				"id": "pru_42",
+				"initial_strength": 2900,
+				"is_hq": false,
+				"isolation_turns": 0,
+				"morale": "stable",
+				"name_key": "reg_pru_42",
+				"number": 7.0,
+				"pending": false,
+				"prisoners": 0,
+				"quiet": false,
+				"rallied": false,
+				"reactions": 1,
+				"river_halt": false,
+				"side": 1,
+				"simulation_note": "Redistribution de jeu lot 8 ; effectif et rattachement non attestés historiquement.",
+				"strength": 2606,
+				"supply_interrupted": false,
+				"supply_ok": true,
+				"supply_reason": "ok",
+				"turn_ap_limit": 16,
+				"weapon": "dreyse"
+			},
+			{
+				"ammo_level": 0,
+				"ammo_spent": 0,
+				"ap": 0,
+				"arrival_turn": 1,
+				"attacked": false,
+				"casualties": 400,
+				"cell": [
+					11,
+					3
+				],
+				"cohesion": 73,
+				"command_distance": -1,
+				"command_group": "pr_Sandrart",
+				"command_ok": false,
+				"command_reason": "distance",
+				"deployed": false,
+				"done": true,
+				"encircled": false,
+				"entrenched": false,
+				"formation": "none",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": "pru_54",
+				"hq_id": "qg_pr_Sandrart",
+				"id": "pru_54",
+				"initial_strength": 400,
+				"is_hq": false,
+				"isolation_turns": 0,
+				"morale": "stable",
+				"name_key": "reg_pru_54",
+				"number": 19.0,
+				"pending": false,
+				"prisoners": 0,
+				"quiet": true,
+				"rallied": false,
+				"reactions": 1,
+				"river_halt": false,
+				"side": 1,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"strength": 0,
+				"supply_interrupted": false,
+				"supply_ok": false,
+				"supply_reason": "detour",
+				"turn_ap_limit": 12,
+				"weapon": "sabre"
+			},
+			{
+				"ammo_level": 0,
+				"ammo_spent": 0,
+				"ap": 2,
+				"arrival_turn": 1,
+				"attacked": false,
+				"casualties": 0,
+				"cell": [
+					13,
+					13
+				],
+				"cohesion": 100,
+				"command_distance": 0,
+				"command_group": "pr_Sandrart",
+				"command_ok": true,
+				"command_reason": "ok",
+				"deployed": false,
+				"done": false,
+				"encircled": false,
+				"entrenched": true,
+				"formation": "line",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": null,
+				"hq_id": "qg_pr_Sandrart",
+				"id": "qg_pr_Sandrart",
+				"initial_strength": 250,
+				"is_hq": true,
+				"isolation_turns": 0,
+				"morale": "stable",
+				"name_key": "reg_qg_pr_Sandrart",
+				"number": 23.0,
+				"pending": false,
+				"prisoners": 0,
+				"quiet": true,
+				"rallied": false,
+				"reactions": 1,
+				"river_halt": false,
+				"side": 1,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"strength": 250,
+				"supply_interrupted": false,
+				"supply_ok": true,
+				"supply_reason": "ok",
+				"turn_ap_limit": 16,
+				"weapon": "escort_dreyse"
+			},
+			{
+				"ammo_level": 0,
+				"ammo_spent": 0,
+				"ap": 16,
+				"arrival_turn": 1,
+				"attacked": false,
+				"casualties": 0,
+				"cell": [
+					13,
+					15
+				],
+				"cohesion": 100,
+				"command_distance": 0,
+				"command_group": "pr_Schmidt",
+				"command_ok": true,
+				"command_reason": "ok",
+				"deployed": false,
+				"done": false,
+				"encircled": false,
+				"entrenched": true,
+				"formation": "line",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": null,
+				"hq_id": "qg_pr_Schmidt",
+				"id": "qg_pr_Schmidt",
+				"initial_strength": 250,
+				"is_hq": true,
+				"isolation_turns": 0,
+				"morale": "stable",
+				"name_key": "reg_qg_pr_Schmidt",
+				"number": 26.0,
+				"pending": false,
+				"prisoners": 0,
+				"quiet": true,
+				"rallied": false,
+				"reactions": 1,
+				"river_halt": false,
+				"side": 1,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"strength": 250,
+				"supply_interrupted": false,
+				"supply_ok": true,
+				"supply_reason": "ok",
+				"turn_ap_limit": 16,
+				"weapon": "escort_dreyse"
+			},
+			{
+				"ammo_level": 1,
+				"ammo_spent": 2,
+				"ap": 0,
+				"arrival_turn": 1,
+				"attacked": true,
+				"casualties": 0,
+				"cell": [
+					12,
+					13
+				],
+				"cohesion": 100,
+				"command_distance": 1,
+				"command_group": "pr_Sandrart",
+				"command_ok": true,
+				"command_reason": "ok",
+				"deployed": true,
+				"done": true,
+				"encircled": false,
+				"entrenched": false,
+				"formation": "none",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": null,
+				"hq_id": "qg_pr_Sandrart",
+				"id": "art_pr_Sandrart0",
+				"initial_strength": 250,
+				"is_hq": false,
+				"isolation_turns": 0,
+				"morale": "stable",
+				"name_key": "reg_art_pr_Sandrart0",
+				"number": 24.0,
+				"pending": false,
+				"prisoners": 0,
+				"quiet": false,
+				"rallied": false,
+				"reactions": 1,
+				"river_halt": false,
+				"side": 1,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"strength": 250,
+				"supply_interrupted": false,
+				"supply_ok": true,
+				"supply_reason": "ok",
+				"turn_ap_limit": 16,
+				"weapon": "krupp"
+			},
+			{
+				"ammo_level": 2,
+				"ammo_spent": 1,
+				"ap": 0,
+				"arrival_turn": 1,
+				"attacked": true,
+				"casualties": 0,
+				"cell": [
+					15,
+					15
+				],
+				"cohesion": 100,
+				"command_distance": 2,
+				"command_group": "pr_Schmidt",
+				"command_ok": true,
+				"command_reason": "ok",
+				"deployed": true,
+				"done": true,
+				"encircled": false,
+				"entrenched": false,
+				"formation": "none",
+				"historical_status": "ADAPTATION_GAMEPLAY",
+				"historical_unit_id": null,
+				"hq_id": "qg_pr_Schmidt",
+				"id": "art_pr_Schmidt0",
+				"initial_strength": 250,
+				"is_hq": false,
+				"isolation_turns": 0,
+				"morale": "stable",
+				"name_key": "reg_art_pr_Schmidt0",
+				"number": 27.0,
+				"pending": false,
+				"prisoners": 0,
+				"quiet": false,
+				"rallied": false,
+				"reactions": 1,
+				"river_halt": false,
+				"side": 1,
+				"simulation_note": "Effectif et entrée de test, non historiques.",
+				"strength": 250,
+				"supply_interrupted": false,
+				"supply_ok": true,
+				"supply_reason": "ok",
+				"turn_ap_limit": 16,
+				"weapon": "krupp"
+			}
+		]
+	},
+	"synthetic_fixture_not_human_game": true,
+	"turn": 8,
+	"verified_native_prefix_orders": 275
+}
