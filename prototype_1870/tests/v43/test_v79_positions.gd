@@ -1,7 +1,9 @@
 extends "res://tests/v43/test_v75.gd"
 const Positions=preload("res://war_engine/ai/french_rifle_positions.gd")
-func position_fixture():
- var e=small(["fr_9","fr_7","fr_8","fr_14","pru_36","qg_fr_Pellé"],[[10,5],[11,5],[13,10],[18,6],[10,9],[9,2]])
+func position_fixture(escort: bool=true):
+ var ids=["fr_9","fr_7","fr_8","fr_14","pru_36","qg_fr_Pellé"];var cells=[[10,5],[11,5],[13,10],[18,6],[10,9],[9,2]]
+ if escort:ids.append("fr_12");cells.append([8,2])
+ var e=small(ids,cells)
  # A worn observed opponent and an entrenched spare behind a wood. Terrain
  # changes belong only to this declared synthetic fixture, not the scenario.
  e.state.units[0].entrenched=true;e.state.units[4].strength=1200;e.state.units[4].casualties=e.state.units[4].initial_strength-1200
@@ -45,4 +47,11 @@ func _initialize():
  check(Positions.choose(p,d).is_empty(),"Niederwald support keeps its mission")
  d.nieder_support.clear();d.garrisons[0]=p.unit_cell(p.state.units[0])
  check(Positions.choose(p,d).is_empty(),"assigned objective garrison keeps its mission")
+ e=position_fixture(false);pd=planning(e);p=pd[0];d=pd[1]
+ check(not Positions.keeps_support(p,d,0,p.index(Vector2i(10,7))),"the last natural HQ escort cannot leave its protection radius")
+ e=position_fixture(true);pd=planning(e);p=pd[0];d=pd[1]
+ check(Positions.keeps_support(p,d,0,p.index(Vector2i(10,7))),"a genuine replacement escort releases a spare formation")
+ e=small(["fr_9","fr_7","fr_8","fr_14","pru_36","qg_fr_Pellé","fr_12","art_fr_Pellé0"],[[10,5],[11,5],[13,10],[18,6],[10,9],[9,2],[8,2],[10,4]])
+ pd=planning(e);p=pd[0];d=pd[1]
+ check(not Positions.keeps_support(p,d,0,p.index(Vector2i(10,7))),"the last natural battery screen is preserved even without a new screen assignment")
  print("V79 RIFLE POSITIONS ",checks-failures,"/",checks);quit(1 if failures else 0)

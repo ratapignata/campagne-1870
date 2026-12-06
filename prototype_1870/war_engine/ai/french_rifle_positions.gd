@@ -9,6 +9,22 @@ const Sector=preload("res://war_engine/ai/french_sector_plan.gd")
 # reserve a volley when affordable, otherwise stage a real firing position
 # for its next activation. Strongpoints, escorts and established
 # firing lanes are kept. No extra AP, target, ammo or saved goal is introduced.
+# Retain a real nearby escort even when it was already in place and thus
+# was not assigned a new screen mission during this planning decision.
+static func keeps_support(e,d,n: int,pos: int) -> bool:
+ var start=int(d.origin_links[n].pos)
+ for anchor in d.origin_links:
+  if not e.headquarters(anchor) and not e.artillery(anchor):continue
+  var radius=3 if e.headquarters(anchor) else 1
+  var at=int(d.origin_links[anchor].pos)
+  if e.distance(start,at)>radius or e.distance(pos,at)<=radius:continue
+  var covered=false
+  for ally in d.origin_links:
+   var u=e.state.units[ally]
+   if ally!=n and Infantry.infantry(e,ally) and u.morale!="routed" and float(u.strength)>=500.0 and e.distance(at,int(d.origin_links[ally].pos))<=radius:covered=true;break
+  if not covered:return false
+ return true
+
 static func choose(e,d) -> Dictionary:
  var best={};var value=-INF;var examined=0;var lanes={}
  for n in d.origin_links:
@@ -23,7 +39,7 @@ static func choose(e,d) -> Dictionary:
   var ap=int(u.ap);var reach=e.reach(n)
   var options=[];var cover=float(e.pack.terrains[e.pack.map.tiles[start]].fire_received);var risk=d.encirclement_risk(e,n,start)
   for cell in reach.costs:
-   if cell==start or e.unit_at(cell)>=0 or e.distance(start,cell)>2 or d.enemy_distance(e,cell)<=1:continue
+   if cell==start or e.unit_at(cell)>=0 or e.distance(start,cell)>2 or d.enemy_distance(e,cell)<=1 or not keeps_support(e,d,n,cell):continue
    var terrain=float(e.pack.terrains[e.pack.map.tiles[cell]].fire_received)
    if terrain>minf(0.65,cover) or d.goal(n)>=0 and e.distance(cell,d.goal(n))>4:continue
    var gap=d.enemy_distance(e,cell)

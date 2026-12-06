@@ -11,16 +11,25 @@ func sector():
   for u in data.units:
    if u.id==ids[k]:var copy=u.duplicate(true);copy.cell=cells[k];copy.arrival_turn=1;p.units.append(copy)
  return p
+func sector_reserves():
+ var p=sector()
+ # Extra original formations expose reserve placement with extra enemy pressure. Both policies get exactly the same additions.
+ var ids=["fr_11","fr_12","fr_13","pru_41","pru_43"]
+ var positions=[[10,4],[12,4],[15,5],[15,13],[16,14]]
+ for k in range(ids.size()):
+  for u in data.units:
+   if u.id==ids[k]:var copy=u.duplicate(true);copy.cell=positions[k];copy.arrival_turn=1;p.units.append(copy)
+ return p
 func _initialize():
  var args=OS.get_cmdline_user_args();var policy=args[0];var kind=args[1];var out=args[2];var last=int(args[3]);var seed_value=int(args[4]);var style=int(args[5])
  data=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/regimental_trial_v43.json"));profiles=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles.json"))
- var e=Rules.new(sector() if kind=="sector" else data)
+ var e=Rules.new(sector_reserves() if kind=="sector26" else sector() if kind=="sector" else data)
  if kind in ["full_t2","full_t5","full_t8"]:
   var checkpoint=int(kind.trim_prefix("full_t"));e.state=JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/v701/v70_ai_T%d.json"%checkpoint));e.normalize()
  else:e.new_game(1,"hard");e.state.seed=seed_value;e.state.ai_style=style
  var initial=e.state.duplicate(true);var french=Reference75.new() if policy=="v75" else Hard78.new() if policy=="v78" else Initial79.new() if policy=="v79" else Fire79.new() if policy=="v79_fire" else bot();french.profiles=profiles;var prussian=Reference75.new();prussian.profiles=profiles
  check(e.validate(e.state),"initial state valid")
- var report={"policy":policy,"scenario":kind,"units":e.state.units.size(),"seed":e.state.seed,"style":e.state.ai_style,"start_turn":e.state.turn,"last_turn":last,"starting_hash":JSON.stringify(initial).sha256_text(),"protocol":"V75 Normal reference versus V78 and V79 French Hard, fixed active V75PrussianHard, same sanitized information and native rules. Sector: synthetic21 original-stat units on original map with declared changed positions/arrivals. Full_t8: original95-unit chronological simulation checkpoint, French activation only. Full: chronological95-unit actual initial scenario, all native arrivals, active fixed Prussian V75. Not a human replay.","phases":[],"actions":[],"complete":false}
+ var report={"policy":policy,"scenario":kind,"units":e.state.units.size(),"seed":e.state.seed,"style":e.state.ai_style,"start_turn":e.state.turn,"last_turn":last,"starting_hash":JSON.stringify(initial).sha256_text(),"protocol":"V75 Normal reference versus V78 and V79 French Hard, fixed active V75PrussianHard, same sanitized information and native rules. Sector26 adds three original French reserves and two original Prussian regiments to sector, allT1, native initial forces16500 French and24600 Prussian. Sector: synthetic21 original-stat units on original map with declared changed positions/arrivals. Full_t8: original95-unit chronological simulation checkpoint, French activation only. Full: chronological95-unit actual initial scenario, all native arrivals, active fixed Prussian V75. Not a human replay.","phases":[],"actions":[],"complete":false}
  var clock=Time.get_ticks_msec()
  while not e.state.finished and int(e.state.turn)<=last and failures==0:
   var side=int(e.state.side);var turn=int(e.state.turn);var start=e.state.events.size();var orders={};var ended=false;var phase_clock=Time.get_ticks_msec();var chosen_ms=0;var used={};var available=0;var initial_ap=0
