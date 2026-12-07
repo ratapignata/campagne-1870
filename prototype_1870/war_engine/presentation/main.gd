@@ -659,7 +659,7 @@ func show_menu():
 	export_button.disabled=not (playing or has_save)
 func export_current_save():
 	# A menu pauses command dispatch. Capture once, before the external picker opens.
-	var snapshot=saver.export_snapshot(engine,{"version":ProjectSettings.get_setting("application/config/version",""),"created_utc":Time.get_datetime_string_from_system(true),"objectives":engine.objective_definitions().duplicate(true),"ai_relocation":ai.relocation.duplicate(true) if ai_thread==null else {},"ai_pending":ai_pending.duplicate(true) if ai_thread==null else {},"ai_worker_busy":ai_thread!=null})
+	var snapshot=saver.export_snapshot(engine,{"version":ProjectSettings.get_setting("application/config/version",""),"build_code":28,"french_fire_received_factor":engine.french_fire_received_factor(),"created_utc":Time.get_datetime_string_from_system(true),"objectives":engine.objective_definitions().duplicate(true),"ai_relocation":ai.relocation.duplicate(true) if ai_thread==null else {},"ai_pending":ai_pending.duplicate(true) if ai_thread==null else {},"ai_worker_busy":ai_thread!=null})
 	if snapshot.is_empty():show_export_notice(false);return
 	var filename="1870_V81_T%02d_%s.json"%[int(engine.state.turn),Time.get_datetime_string_from_system(true).replace(":","-")]
 	export_in_progress=true

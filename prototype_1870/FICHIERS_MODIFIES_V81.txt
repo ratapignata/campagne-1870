@@ -1,15 +1,12 @@
-# Fichiers V81
+# Fichiers V81 — Révision 10 %
 
-Modifiés :
-- war_engine/core/engine.gd : facteur de dégâts reçus et transmission publique à la planification.
-- packs/1870/fr.json : explication du réglage Difficile et aide.
-- project.godot : version 0.8.81 et nom.
-- export_presets.cfg : version/code 27 et nom APK V81.
-- war_engine/presentation/main.gd : libellé V81 et nom de fichier exporté.
+Depuis la V81 à 5 % (8373079) :
+- war_engine/core/engine.gd : facteur reçu 0,95 → 0,90, même périmètre.
+- packs/1870/fr.json : description de difficulté et aide à 10 %, autres valeurs préservées.
+- export_presets.cfg : code Android 28, nom d’APK contenant 10pct ; nom de version 0.8.81 conservé.
+- war_engine/presentation/main.gd : code de build et facteur réel ajoutés aux métadonnées des exports de partie.
+- tests/v43/test_v81_resistance.gd : attentes à 0,90.
+- VERSION_V81.md, TESTS_V81.md, LIRE_MOI_V81.md et ce récapitulatif : révision et résultats actualisés.
+- tests/results/v81_10pct : résultats détaillés et avertissement de fermeture initial conservé.
 
-Ajoutés :
-- tests/v43/test_v81_resistance.gd et son UID.
-- tests/results/v81/regression.json, integrity.json et apk_info.json.
-- VERSION_V81.md, TESTS_V81.md, FICHIERS_MODIFIES_V81.txt et LIRE_MOI_V81.md.
-
-Aucun module tactique d’IA ni ressource graphique modifié. Les livrables V80 existants sont conservés.
+Tous les modules d’IA, profils, ressources graphiques, introduction, scénario, armes et coûts sont identiques à la V81 précédente. Les anciennes archives/APK à 5 % ne sont pas remplacées.

@@ -1,0 +1,45 @@
+{
+  "version": "0.8.81",
+  "revision": "French AI Hard fire resistance 10%",
+  "android_code": 28,
+  "base_V81_5percent_commit": "8373079",
+  "branch": "v81-france-resistance-10pct",
+  "french_fire_received_factor": 0.9,
+  "scope": "French AI only, Prussian human player, Hard, scenario regimental_trial_v43",
+  "normal": "V75 unchanged",
+  "tactics": "V80 unchanged",
+  "graphics": "Graphisme 12 + BD 2 unchanged",
+  "APK": {
+    "file": "1870_V81_10pct_Graphisme12_BD2.apk",
+    "bytes": 89576625,
+    "sha256": "272f13f652d9902470e6412dd3f049a8ce33a5d822ea9bfa1bd4d89e15a1f32f",
+    "package": "org.woerth1870.prototype.graphics2dexp",
+    "version": "0.8.81",
+    "code": 28,
+    "export_mode": "release",
+    "same_certificate_as_graphisme12": true,
+    "android_device_tested": false,
+    "emulator_tested": false,
+    "apk_zip_valid": true,
+    "zipalign_valid": true
+  },
+  "sources": {
+    "file": "1870_V81_10pct_Graphisme12_BD2_Sources.zip",
+    "bytes": 57574370,
+    "sha256": "0c2245a666ebe5f3e0c8a007d3867756838aa8e22aee5f4de271a408532555c9",
+    "members": 1736,
+    "all_members_match_working_sources": true
+  },
+  "tests": {
+    "final_suites_passed": 54,
+    "unique_assertions_passed": 8383,
+    "initial_UI_shutdown_warning": "30 assertions passed; two resources in use at exit; isolated rerun clean, no source changes to suppress warning",
+    "compiled_factor_0_90_verified": true,
+    "compiled_extracted_script_execution": "not possible via editor loader; not counted as passed",
+    "complete_new_battle": false,
+    "physical_Android_test": false,
+    "emulator_test": false
+  },
+  "old_5percent_deliverables_preserved": true,
+  "remote_publication_performed": false
+}

@@ -1,0 +1,22 @@
+{
+  "baseline_V81_5percent": "8373079",
+  "modified_runtime": [
+    "prototype_1870/export_presets.cfg",
+    "prototype_1870/packs/1870/fr.json",
+    "prototype_1870/war_engine/core/engine.gd",
+    "prototype_1870/war_engine/presentation/main.gd"
+  ],
+  "unchanged_runtime_files": 263,
+  "all_AI_modules_and_profiles_unchanged": true,
+  "normal_V75_unchanged": true,
+  "scenario_units_map_weapons_costs_reinforcements_score_unchanged": true,
+  "graphics12_bd2_unchanged": true,
+  "french_hard_fire_received_factor": 0.9,
+  "version": "0.8.81",
+  "android_code": 28,
+  "save_payload_format_unchanged": true,
+  "export_info_additions": [
+    "build_code",
+    "french_fire_received_factor"
+  ]
+}

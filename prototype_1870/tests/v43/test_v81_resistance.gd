@@ -35,16 +35,16 @@ func _initialize():
      e.state.units[0].entrenched=cover;old.state.units[0].entrenched=cover
      for seed_value in range(20):
       var before=old.shot_loss(1,0,rng81(seed_value));var after=e.shot_loss(1,0,rng81(seed_value))
-      check(after<=before and absi(after-roundi(float(before)*0.95))<=1,"five percent fire reduction, existing terrain and entrenchment, integer rounding")
+      check(after<=before and absi(after-roundi(float(before)*0.90))<=1,"ten percent fire reduction, existing terrain and entrenchment, integer rounding")
       total_before+=before;total_after+=after
      if bool(e.weapon(0).get("can_fire",true)):
       check(e.shot_loss(0,1,rng81(19))==old.shot_loss(0,1,rng81(19)),"French outgoing fire is never boosted")
  print("V81 EXPECTED SHOT LOSSES before=",total_before," after=",total_after," ratio=",float(total_after)/total_before)
- check(absf(float(total_after)/total_before-0.95)<0.002,"aggregate deterministic rifle/cannon losses are reduced by approximately five percent")
+ check(absf(float(total_after)/total_before-0.90)<0.002,"aggregate deterministic rifle/cannon losses are reduced by approximately ten percent")
  for mode in ["medium","hard"]:
   for human in [0,1]:
    var e=sample81("fr_9","pru_36",mode,human);var old=previous81(e);var enabled=mode=="hard" and human==1
-   check(is_equal_approx(e.french_fire_received_factor(),0.95 if enabled else 1.0),"only French AI against Prussian player in Hard receives resistance")
+   check(is_equal_approx(e.french_fire_received_factor(),0.90 if enabled else 1.0),"only French AI against Prussian player in Hard receives resistance")
    var shot=e.fire(1,0);var old_shot=old.fire(1,0)
    check(shot.status=="ok" and old_shot.status=="ok" and shot.event.reaction==old_shot.event.reaction and e.state.units[1].ap==old.state.units[1].ap and e.state.units[0].reactions==old.state.units[0].reactions,"real incoming volley preserves firing cost and reaction budget")
    if enabled:
@@ -85,8 +85,8 @@ func _initialize():
  check(FileAccess.get_file_as_bytes(store.path)==bytes and store.load_game(restored) and restored.state==e.state,"original intact and complete state roundtrip")
  var exported=Rules.new(e.pack);var exported_store=Store.new("user://v81_export.json","v81")
  check(exported_store.load_game(exported) and exported.state==e.state,"exported JSON reloads the entire exact game state")
- check(restored.french_fire_received_factor()==0.95 and restored.shot_loss(1,0,rng81(7))==e.shot_loss(1,0,rng81(7)),"resistance reconstructed identically after save/load without a new save field")
+ check(restored.french_fire_received_factor()==0.90 and restored.shot_loss(1,0,rng81(7))==e.shot_loss(1,0,rng81(7)),"resistance reconstructed identically after save/load without a new save field")
  check(not e.state.has("observed_french_fire_received"),"no new save field is required")
  var localization=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/fr.json"))
- check("5 %" in localization.difficulty_hard_detail,"difficulty menu explicitly discloses the modifier")
+ check("10 %" in localization.difficulty_hard_detail,"difficulty menu explicitly discloses the modifier")
  print("V81 FIRE RESISTANCE ",checks-failures,"/",checks);quit(1 if failures else 0)

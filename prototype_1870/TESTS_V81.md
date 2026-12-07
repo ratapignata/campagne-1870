@@ -1,33 +1,29 @@
-# Tests V81 réellement exécutés
+# Tests V81 à 10 % réellement exécutés
 
-Godot 4.5.1 stable officiel. Campagne finale : **54 suites, 8,383 assertions réussies**, aucune suite échouée, aucune erreur de script dans les journaux finaux. Résultats détaillés : `tests/results/v81/regression.json`.
+Godot 4.5.1 stable officiel. Résultats finaux : **54 suites, 8 383 assertions réussies**, sans suite en échec après relance du test UI décrite ci-dessous. Les répétitions ne sont pas additionnées. Résultats : `tests/results/v81_10pct/regression.json`.
 
-## Test de résistance : 924 assertions
+## Résistance : 924 assertions
 
-`tests/v43/test_v81_resistance.gd` compare le moteur V81 au même calcul avec facteur 1,00, à positions, effectifs, terrain et graine identiques.
+840 calculs indépendants reproductibles, 20 graines par cas : tirs Dreyse et Krupp contre infanterie, batterie, QG et cavalerie français, plaine/forêt/village, retranchement pour les types autorisés. Référence : même moteur avec facteur 1,00, mêmes unités et mêmes positions.
 
-- 840 calculs reproductibles de tirs ennemis : infanterie et Krupp contre infanterie, canon, QG et cavalerie français ; plaine, forêt, village ; retranchement pour les types autorisés ; 20 graines par cas.
-- Cumul sur ces cas : **44 355 pertes calculées avant / 42 129 après**, soit un facteur 0,949814, environ **5,02 % de moins** après arrondis. Ce cumul représente des calculs indépendants, pas une bataille ou des pertes réellement cumulées d’une unité.
-- Dégâts offensifs français sans augmentation ; tirs réels et ripostes avec coûts, budgets et simultanéité conservés.
-- Échanges complets inchangés en Normal et lorsque le joueur est français ; activation uniquement en Difficile contre l’IA française du scénario V43.
-- Corps à corps sans salve défensive : état, charge/assaut, coûts, pertes, retraite et résultat identiques. Salve défensive : réduction sans consommation aléatoire supplémentaire, règles et budgets inchangés.
-- Dernier soldat non invulnérable ; autres scénarios inchangés.
-- Prévisions sur unités exactement connues identiques au calcul natif ; le renommage interne du contrôleur Normal ne déclenche pas la réduction.
-- Observation sans mutation du scénario ni de l’état ; sauvegarde, export JSON et relecture avec état exact ; original intact ; protection reconstruite après chargement sans nouveau champ persistant.
-- Réglage annoncé dans la description de difficulté.
+Cumul des pertes calculées : **44 355 sans réduction / 39 938 avec réduction**, facteur 0,900417, soit environ **9,96 % de moins** après arrondis. Ce sont des calculs indépendants, pas une bataille complète ou un effectif unique.
+
+Le test vérifie les tirs et ripostes réels, coûts et budgets conservés, dégâts offensifs français inchangés, application seulement à l’IA française en Difficile contre le joueur prussien, Normal et joueur français inchangés, corps à corps sans salve défensive identique, salve défensive avec réduction et aléatoire consommé identique, absence d’invulnérabilité du dernier soldat, autres scénarios inchangés, prévisions cohérentes et protection contre l’activation accidentelle par le contrôleur Normal renommant sa copie en « hard ». Sauvegarde et export JSON relus exactement, original intact, facteur reconstruit après chargement, aucun nouveau champ persistant requis. La description de difficulté annonce 10 %.
 
 ## Autres régressions : 7 459 assertions
 
-Les 53 suites de la V80 passent : QG Raoult et renforts adjacents, variante B, cavalerie, isolement/reddition, liens, export Android, portée et coûts des armes, comportement Normal V75, artillerie, garnisons et relèves, sauvegardes, brouillard, interfaces Graphisme 12 et chargement direct sans introduction.
+Les 53 autres suites couvrent QG Raoult, renforts adjacents, variante B, cavalerie, isolement/reddition, commandement/ravitaillement, export Android, armes/portées/coûts, Normal V75, batteries, garnisons/relèves, sauvegardes, brouillard, Graphisme 12 et chargement direct sans introduction. Tous les modules tactiques et profils sont inchangés.
 
-## Compilation et intégrité
+## Compilation et contrôle de l’APK
 
-APK release Godot 4.5.1, version 0.8.81/code 27, compilé et signé. Signature vérifiée et identique aux versions précédentes Graphisme 12 ; paquet Android inchangé. ZIP APK et alignement vérifiés. Présence du nouveau calcul dans le script compilé, de la description actualisée, des données exactes du scénario, de Graphisme 12 et BD 2 contrôlée.
+APK release 0.8.81/code 28 compilé et signé. Même paquet et certificat que la V81 à 5 %. Signature, structure ZIP, alignement, ressources Graphisme 12/BD 2 et données du scénario contrôlés. Le texte français embarqué correspond exactement aux sources finales. Inspection du script moteur compilé : présence du calcul et du facteur 0,90, absence de l’ancien facteur 0,95.
 
-264 fichiers de fonctionnement de la V80 sont identiques. Seuls cinq fichiers existants changent : moteur de tir, texte français, version du projet, export Android et libellés de version. Tous les modules d’IA et profils, ressources graphiques, introduction et scénario sont identiques.
+Quatre fichiers de fonctionnement modifiés depuis V81 à 5 % : moteur, texte français, export Android et métadonnées de l’export JSON. Tous les modules d’IA et profils, scénario, unités, carte, coûts, renforts, score, illustrations et introduction sont identiques.
 
-## Essais préliminaires et limites
+## Incident et contrôles non réalisés
 
-Un premier lancement de test contenait une erreur de portée de variable, corrigée. Un essai suivant appelait directement un calcul de tir pour une cavalerie incapable de tirer : le test a été corrigé pour respecter cette règle et ne plus retrancher la cavalerie ; aucun changement du moteur n’a été fait pour contourner ces erreurs. Seuls les résultats finaux sans erreurs sont comptés ci-dessus. Le premier export cherchait les modèles Android dans un répertoire de données vide ; la compilation finale utilise les modèles installés dans le répertoire correct.
+Le premier passage du test `v43/test_ui` réussit ses 30 assertions mais Godot signale deux ressources encore utilisées à la fermeture. La relance isolée réussit 30/30 sans erreur ni avertissement, sans modifier ce test ou le code du jeu pour faire disparaître le signalement. Les deux traces sont conservées dans `attempts.json` ; cet avertissement de fermeture intermittent reste à surveiller.
 
-Non exécutés : nouvelle bataille chronologique complète de 95 unités et 20 tours, comparaison complète V80/V81 à actions identiques, test tactile sur téléphone, installation physique et émulateur. L’absence d’appareil ADB après export ne constitue pas un test Android. Aucune publication distante effectuée.
+Une tentative d’exécution directe du script GDC extrait de l’APK via le chargeur de l’éditeur n’a pas pu être effectuée : ce script compilé n’a pas été résolu. Elle n’est pas comptée comme test réussi ; la vérification du contenu compilé a été réalisée par inspection du bytecode et les tests fonctionnels utilisent les sources avec le même moteur Godot.
+
+Non exécutés : nouvelle bataille complète de 95 unités et 20 tours, comparaison de difficulté globale à actions identiques, installation et test physique Android, émulateur, validation tactile sur smartphone. Aucun gain de score ou de durée de défense n’est garanti par ces tests. Aucune publication distante.
