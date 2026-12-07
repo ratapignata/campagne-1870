@@ -1,0 +1,30 @@
+[
+  {
+    "test": "v43/test_v80",
+    "exit": 0,
+    "passed": true,
+    "seconds": 8.06,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV80 SOURCE { \"kind\": \"assault\", \"unit\": \"fr_9\", \"target\": \"pru_46\" }\nV80 ROAD COUNTER { \"kind\": \"move\", \"unit\": \"fr_9\", \"path\": [102, 72] }\nV80 CENTRE { \"kind\": \"move\", \"unit\": \"fr_9\", \"path\": [162, 161] }\nV80 MAKE ROOM { \"kind\": \"move\", \"unit\": \"art_fr_Pell\u00e90\", \"path\": [161, 131] }\nV80 GUN { \"kind\": \"fire\", \"unit\": \"art_fr_Pell\u00e90\", \"target\": \"pru_36\" }\nV80 SOURCE CENTRE FIRE 26/26\n"
+  },
+  {
+    "test": "v43/test_v76_normal",
+    "exit": 0,
+    "passed": true,
+    "seconds": 17.387,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV76 NORMAL V75 118/118\n"
+  },
+  {
+    "test": "graphics/test_contract",
+    "exit": 0,
+    "passed": true,
+    "seconds": 2.697,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nGRAPHICS CONTRACT 2433/2433\n"
+  },
+  {
+    "test": "intro_bd/test_resume_direct",
+    "exit": 0,
+    "passed": true,
+    "seconds": 4.712,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nDIRECT RESUME 9/9\n"
+  }
+]

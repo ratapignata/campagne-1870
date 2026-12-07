@@ -1,0 +1,51 @@
+Depuis V79 3ac6407. M = modification, A = ajout.
+
+Fonctionnement : quatre fichiers existants pour les versions et le branchement France Difficile ; trois nouveaux modules de décision. Les autres fichiers sont des tests, fixtures ajustées, rapports et résultats synthétiques. Aucun changement de règle, de terrain, d’effectif, de sauvegarde obligatoire, du Normal V75, de la Prusse, du Graphisme 12 ou de la BD 2.
+
+A	prototype_1870/COMPARAISON_IA_V80.md
+A	prototype_1870/LIRE_MOI_V80.md
+A	prototype_1870/TESTS_V80.md
+A	prototype_1870/VERSION_V80.md
+M	prototype_1870/export_presets.cfg
+M	prototype_1870/project.godot
+A	prototype_1870/tests/results/v80/T8_phase_v75.json
+A	prototype_1870/tests/results/v80/T8_phase_v79.json
+A	prototype_1870/tests/results/v80/T8_phase_v80.json
+A	prototype_1870/tests/results/v80/apk_info.json
+A	prototype_1870/tests/results/v80/checks_summary.json
+A	prototype_1870/tests/results/v80/cold_checks.json
+A	prototype_1870/tests/results/v80/comparison.json
+A	prototype_1870/tests/results/v80/integrity.json
+A	prototype_1870/tests/results/v80/regression.json
+A	prototype_1870/tests/results/v80/replay_normal_480148.json
+A	prototype_1870/tests/results/v80/replay_normal_929344.json
+A	prototype_1870/tests/results/v80/replay_v80_480148.json
+A	prototype_1870/tests/results/v80/replay_v80_929344.json
+A	prototype_1870/tests/results/v80/save_compatibility.json
+A	prototype_1870/tests/results/v80/simulations/sector26_480148_v75/report.json
+A	prototype_1870/tests/results/v80/simulations/sector26_480148_v75/report.json.state.json
+A	prototype_1870/tests/results/v80/simulations/sector26_480148_v79/report.json
+A	prototype_1870/tests/results/v80/simulations/sector26_480148_v79/report.json.state.json
+A	prototype_1870/tests/results/v80/simulations/sector26_480148_v80/report.json
+A	prototype_1870/tests/results/v80/simulations/sector26_480148_v80/report.json.state.json
+A	prototype_1870/tests/results/v80/simulations/sector26_929344_v75/report.json
+A	prototype_1870/tests/results/v80/simulations/sector26_929344_v75/report.json.state.json
+A	prototype_1870/tests/results/v80/simulations/sector26_929344_v79/report.json
+A	prototype_1870/tests/results/v80/simulations/sector26_929344_v79/report.json.state.json
+A	prototype_1870/tests/results/v80/simulations/sector26_929344_v80/report.json
+A	prototype_1870/tests/results/v80/simulations/sector26_929344_v80/report.json.state.json
+A	prototype_1870/tests/v43/replay_v80.gd
+A	prototype_1870/tests/v43/simulate_v80.gd
+M	prototype_1870/tests/v43/test_v4315.gd
+M	prototype_1870/tests/v43/test_v4317_ai.gd
+M	prototype_1870/tests/v43/test_v704.gd
+M	prototype_1870/tests/v43/test_v75.gd
+M	prototype_1870/tests/v43/test_v77_batteries.gd
+M	prototype_1870/tests/v43/test_v79_cover.gd
+A	prototype_1870/tests/v43/test_v80.gd
+A	prototype_1870/war_engine/ai/french_defence_v80.gd
+A	prototype_1870/war_engine/ai/french_hard_v80.gd
+A	prototype_1870/war_engine/ai/french_logistics_v80.gd
+M	prototype_1870/war_engine/ai/tactical_ai.gd
+M	prototype_1870/war_engine/presentation/main.gd
+A	prototype_1870/FICHIERS_MODIFIES_V80.txt

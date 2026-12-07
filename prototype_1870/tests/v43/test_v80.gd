@@ -20,6 +20,7 @@ func _initialize():
   action=brain.choose(observed(e));print("V80 SOURCE FOLLOW ",action)
   check(action.kind=="assault" and dispatch(e,action) and e.validate(e.state),"same-turn continuation legally assaults despite supply-only cut")
  check(e.state.assaults==shots+1,"one real assault is recorded; no free removal of the blocking raider")
+ check(not Links.strict_networks(e,0).supply.is_empty() and e.state.units[0].supply_ok,"native combat outcome really reopens supply in the source-rescue fixture")
  check(e.state.units[1].cell==[11,5] and e.state.units[2].cell==[18,6] and e.state.units[3].cell==[13,10],"source rescue does not borrow any occupied objective garrison")
  # The original road from [12,3] to [12,2] costs half a PA and leaves the
  # real three-PA assault budget. The longer [11,3] approach does not.

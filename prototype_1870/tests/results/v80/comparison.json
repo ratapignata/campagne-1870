@@ -1,0 +1,1768 @@
+{
+  "version": "0.8.80",
+  "gameplay_commit": "69c974e90d10ab353b1e20620faa86596beca39e",
+  "protocol": "Two fresh V80 native26-unit20-turn sector games, plus reused two Normal V75 and two V79 reference games. Fixed independent active V75 PrussianHard, identical initial native state within pairs, unchanged individual unit statistics and map, explicit synthetic positions and arrivalsT1. Native forces16500France/24600Prussia. Three one-phase comparisons from identical chronological95-unitT8 checkpoint, two references reused. No new completed95-unit20-turn game and no human replay. All native legal orders and sanitized observations checked.",
+  "comparisons": [
+    {
+      "seed": 929344,
+      "scenario": "sector26",
+      "style": 1,
+      "units": 26,
+      "starting_sha256": "e489653e5670e015468126ec47931290399f33c89d11e625a0eff1b889f1c68f",
+      "same_native_initial_state": true,
+      "policies": {
+        "v75": {
+          "Prussian_casualties": 8444,
+          "Prussian_prisoners": 0,
+          "Prussian_military_losses": 8444,
+          "French_casualties": 10073,
+          "French_military_losses": 10073,
+          "French_prisoners": 0,
+          "French_remaining": 6427,
+          "French_surviving_batteries": 2,
+          "French_surviving_HQs": 2,
+          "French_deployed_batteries_at_end": 2,
+          "French_routed_at_end": 1,
+          "French_double_cut_at_end": 0,
+          "French_peak_double_cut_at_phase_ends": 3,
+          "French_artillery_shots_last_five_turns": 6,
+          "French_infantry_shots_last_five_turns": 45,
+          "French_score_margin": -68.01132298595711,
+          "French_score": 15.5317073170732,
+          "Prussian_score": 83.5430303030303,
+          "French_infantry_shots": 205,
+          "French_artillery_shots": 23,
+          "French_infantry_direct_losses": 4427,
+          "French_artillery_direct_losses": 719,
+          "first_Prussian_captures": {
+            "elsasshausen": 6,
+            "froeschwiller": 11,
+            "niederwald": 13
+          },
+          "French_orders": {
+            "move": 130,
+            "fire": 234,
+            "assault": 1,
+            "entrench": 33,
+            "rally": 6,
+            "rest": 21
+          },
+          "elapsed_seconds": 1337.5,
+          "elapsed_includes_prefix_reverification": false,
+          "native_checks": 1889,
+          "complete": true,
+          "turns": 20
+        },
+        "v79": {
+          "Prussian_casualties": 6180,
+          "Prussian_prisoners": 0,
+          "Prussian_military_losses": 6180,
+          "French_casualties": 8189,
+          "French_military_losses": 8189,
+          "French_prisoners": 0,
+          "French_remaining": 8311,
+          "French_surviving_batteries": 2,
+          "French_surviving_HQs": 2,
+          "French_deployed_batteries_at_end": 2,
+          "French_routed_at_end": 0,
+          "French_double_cut_at_end": 0,
+          "French_peak_double_cut_at_phase_ends": 4,
+          "French_artillery_shots_last_five_turns": 5,
+          "French_infantry_shots_last_five_turns": 39,
+          "French_score_margin": -67.9016703621582,
+          "French_score": 13.5243902439024,
+          "Prussian_score": 81.4260606060606,
+          "French_infantry_shots": 177,
+          "French_artillery_shots": 18,
+          "French_infantry_direct_losses": 3612,
+          "French_artillery_direct_losses": 422,
+          "first_Prussian_captures": {
+            "elsasshausen": 7,
+            "froeschwiller": 10,
+            "niederwald": 13
+          },
+          "French_orders": {
+            "move": 143,
+            "fire": 196,
+            "assault": 0,
+            "entrench": 21,
+            "rally": 6,
+            "rest": 21
+          },
+          "elapsed_seconds": 1100.9,
+          "elapsed_includes_prefix_reverification": false,
+          "native_checks": 1869,
+          "complete": true,
+          "turns": 20
+        },
+        "v80": {
+          "Prussian_casualties": 8109,
+          "Prussian_prisoners": 0,
+          "Prussian_military_losses": 8109,
+          "French_casualties": 9089,
+          "French_military_losses": 9089,
+          "French_prisoners": 0,
+          "French_remaining": 7411,
+          "French_surviving_batteries": 2,
+          "French_surviving_HQs": 2,
+          "French_deployed_batteries_at_end": 2,
+          "French_routed_at_end": 0,
+          "French_double_cut_at_end": 0,
+          "French_peak_double_cut_at_phase_ends": 4,
+          "French_artillery_shots_last_five_turns": 6,
+          "French_infantry_shots_last_five_turns": 62,
+          "French_score_margin": -59.0909534368071,
+          "French_score": 19.2593495934959,
+          "Prussian_score": 78.350303030303,
+          "French_infantry_shots": 206,
+          "French_artillery_shots": 27,
+          "French_infantry_direct_losses": 4616,
+          "French_artillery_direct_losses": 919,
+          "first_Prussian_captures": {
+            "elsasshausen": 10,
+            "froeschwiller": 15,
+            "niederwald": 17
+          },
+          "French_orders": {
+            "move": 100,
+            "fire": 239,
+            "assault": 3,
+            "entrench": 33,
+            "rally": 6,
+            "rest": 15
+          },
+          "elapsed_seconds": 618.6,
+          "elapsed_includes_prefix_reverification": false,
+          "native_checks": 1791,
+          "complete": true,
+          "turns": 20
+        }
+      },
+      "V80_minus_Normal": {
+        "Prussian_casualties": -335,
+        "Prussian_prisoners": 0,
+        "Prussian_military_losses": -335,
+        "French_casualties": -984,
+        "French_military_losses": -984,
+        "French_prisoners": 0,
+        "French_remaining": 984,
+        "French_surviving_batteries": 0,
+        "French_surviving_HQs": 0,
+        "French_deployed_batteries_at_end": 0,
+        "French_routed_at_end": -1,
+        "French_double_cut_at_end": 0,
+        "French_peak_double_cut_at_phase_ends": 1,
+        "French_artillery_shots_last_five_turns": 0,
+        "French_infantry_shots_last_five_turns": 17,
+        "French_score_margin": 8.92036954915001,
+        "French_score": 3.727642276422701,
+        "Prussian_score": -5.192727272727311,
+        "French_infantry_shots": 1,
+        "French_artillery_shots": 4,
+        "French_infantry_direct_losses": 189,
+        "French_artillery_direct_losses": 200,
+        "elapsed_seconds": -718.9,
+        "native_checks": -98,
+        "turns": 0
+      }
+    },
+    {
+      "seed": 480148,
+      "scenario": "sector26",
+      "style": 1,
+      "units": 26,
+      "starting_sha256": "a358a125a0a32144b9d09f0c92fe7fefb1c1eca28957f0143d0f830c11cb2039",
+      "same_native_initial_state": true,
+      "policies": {
+        "v75": {
+          "Prussian_casualties": 7639,
+          "Prussian_prisoners": 0,
+          "Prussian_military_losses": 7639,
+          "French_casualties": 10073,
+          "French_military_losses": 10073,
+          "French_prisoners": 0,
+          "French_remaining": 6427,
+          "French_surviving_batteries": 2,
+          "French_surviving_HQs": 2,
+          "French_deployed_batteries_at_end": 2,
+          "French_routed_at_end": 1,
+          "French_double_cut_at_end": 0,
+          "French_peak_double_cut_at_phase_ends": 4,
+          "French_artillery_shots_last_five_turns": 8,
+          "French_infantry_shots_last_five_turns": 49,
+          "French_score_margin": -66.99912786400591,
+          "French_score": 15.7105691056911,
+          "Prussian_score": 82.709696969697,
+          "French_infantry_shots": 191,
+          "French_artillery_shots": 29,
+          "French_infantry_direct_losses": 4025,
+          "French_artillery_direct_losses": 909,
+          "first_Prussian_captures": {
+            "elsasshausen": 6,
+            "froeschwiller": 12,
+            "niederwald": 15
+          },
+          "French_orders": {
+            "move": 124,
+            "fire": 231,
+            "assault": 1,
+            "entrench": 25,
+            "rally": 3,
+            "rest": 21
+          },
+          "elapsed_seconds": 1045.9,
+          "elapsed_includes_prefix_reverification": false,
+          "native_checks": 1827,
+          "complete": true,
+          "turns": 20
+        },
+        "v79": {
+          "Prussian_casualties": 6291,
+          "Prussian_prisoners": 0,
+          "Prussian_military_losses": 6291,
+          "French_casualties": 8527,
+          "French_military_losses": 8527,
+          "French_prisoners": 0,
+          "French_remaining": 7973,
+          "French_surviving_batteries": 2,
+          "French_surviving_HQs": 2,
+          "French_deployed_batteries_at_end": 2,
+          "French_routed_at_end": 0,
+          "French_double_cut_at_end": 0,
+          "French_peak_double_cut_at_phase_ends": 3,
+          "French_artillery_shots_last_five_turns": 4,
+          "French_infantry_shots_last_five_turns": 33,
+          "French_score_margin": -68.2211234294161,
+          "French_score": 13.6146341463415,
+          "Prussian_score": 81.8357575757576,
+          "French_infantry_shots": 171,
+          "French_artillery_shots": 17,
+          "French_infantry_direct_losses": 3649,
+          "French_artillery_direct_losses": 436,
+          "first_Prussian_captures": {
+            "elsasshausen": 7,
+            "froeschwiller": 10,
+            "niederwald": 13
+          },
+          "French_orders": {
+            "move": 143,
+            "fire": 188,
+            "assault": 0,
+            "entrench": 24,
+            "rally": 5,
+            "rest": 18
+          },
+          "elapsed_seconds": 1126.0,
+          "elapsed_includes_prefix_reverification": false,
+          "native_checks": 1895,
+          "complete": true,
+          "turns": 20
+        },
+        "v80": {
+          "Prussian_casualties": 7412,
+          "Prussian_prisoners": 0,
+          "Prussian_military_losses": 7412,
+          "French_casualties": 8424,
+          "French_military_losses": 8424,
+          "French_prisoners": 0,
+          "French_remaining": 8076,
+          "French_surviving_batteries": 2,
+          "French_surviving_HQs": 2,
+          "French_deployed_batteries_at_end": 1,
+          "French_routed_at_end": 0,
+          "French_double_cut_at_end": 0,
+          "French_peak_double_cut_at_phase_ends": 1,
+          "French_artillery_shots_last_five_turns": 5,
+          "French_infantry_shots_last_five_turns": 47,
+          "French_score_margin": -57.1848928307465,
+          "French_score": 19.5260162601626,
+          "Prussian_score": 76.7109090909091,
+          "French_infantry_shots": 191,
+          "French_artillery_shots": 29,
+          "French_infantry_direct_losses": 4331,
+          "French_artillery_direct_losses": 1004,
+          "first_Prussian_captures": {
+            "elsasshausen": 10,
+            "froeschwiller": 16,
+            "niederwald": 19
+          },
+          "French_orders": {
+            "move": 99,
+            "fire": 222,
+            "assault": 3,
+            "entrench": 34,
+            "rally": 8,
+            "rest": 14
+          },
+          "elapsed_seconds": 619.6,
+          "elapsed_includes_prefix_reverification": false,
+          "native_checks": 1769,
+          "complete": true,
+          "turns": 20
+        }
+      },
+      "V80_minus_Normal": {
+        "Prussian_casualties": -227,
+        "Prussian_prisoners": 0,
+        "Prussian_military_losses": -227,
+        "French_casualties": -1649,
+        "French_military_losses": -1649,
+        "French_prisoners": 0,
+        "French_remaining": 1649,
+        "French_surviving_batteries": 0,
+        "French_surviving_HQs": 0,
+        "French_deployed_batteries_at_end": -1,
+        "French_routed_at_end": -1,
+        "French_double_cut_at_end": 0,
+        "French_peak_double_cut_at_phase_ends": -3,
+        "French_artillery_shots_last_five_turns": -3,
+        "French_infantry_shots_last_five_turns": -2,
+        "French_score_margin": 9.814235033259415,
+        "French_score": 3.8154471544714994,
+        "Prussian_score": -5.998787878787908,
+        "French_infantry_shots": 0,
+        "French_artillery_shots": 0,
+        "French_infantry_direct_losses": 306,
+        "French_artillery_direct_losses": 95,
+        "elapsed_seconds": -426.30000000000007,
+        "native_checks": -58,
+        "turns": 0
+      }
+    }
+  ],
+  "T8_checkpoint": {
+    "complete_battle": false,
+    "units": 95,
+    "starting_sha256": "97b1e5c83986858860e28d70f477950c3e7e318f442bda60a74f92518ac464b8",
+    "policies": {
+      "v75": {
+        "rifle": 22,
+        "cannon": 4,
+        "rifle_losses": 1020,
+        "cannon_losses": 249,
+        "orders": {
+          "end": 1,
+          "entrench": 7,
+          "fire": 26,
+          "formation": 2,
+          "limber": 1,
+          "move": 19,
+          "rally": 1,
+          "rest": 3,
+          "unused_ap_quarters": 238
+        },
+        "french": {
+          "batteries": 6,
+          "covered": 3,
+          "deployed_batteries": 4,
+          "double_cut": 0,
+          "entrenched": 12,
+          "hq": 5,
+          "living": 44,
+          "routed": 0,
+          "strength": 39063
+        }
+      },
+      "v79": {
+        "rifle": 22,
+        "cannon": 2,
+        "rifle_losses": 1078,
+        "cannon_losses": 112,
+        "orders": {
+          "deploy": 1,
+          "end": 1,
+          "entrench": 4,
+          "fire": 24,
+          "formation": 2,
+          "limber": 3,
+          "move": 33,
+          "rally": 1,
+          "rest": 2,
+          "unused_ap_quarters": 205
+        },
+        "french": {
+          "batteries": 6,
+          "covered": 4,
+          "deployed_batteries": 3,
+          "double_cut": 0,
+          "entrenched": 9,
+          "hq": 5,
+          "living": 44,
+          "routed": 0,
+          "strength": 38996
+        }
+      },
+      "v80": {
+        "rifle": 18,
+        "cannon": 3,
+        "rifle_losses": 881,
+        "cannon_losses": 183,
+        "orders": {
+          "deploy": 1,
+          "end": 1,
+          "entrench": 6,
+          "fire": 21,
+          "formation": 2,
+          "limber": 2,
+          "move": 25,
+          "rally": 1,
+          "rest": 4,
+          "unused_ap_quarters": 248
+        },
+        "french": {
+          "batteries": 6,
+          "covered": 2,
+          "deployed_batteries": 4,
+          "double_cut": 0,
+          "entrenched": 9,
+          "hq": 5,
+          "living": 44,
+          "routed": 0,
+          "strength": 39038
+        }
+      }
+    }
+  },
+  "all_new_sector_games_increase_infantry_shots_vs_Normal": false,
+  "all_new_sector_games_increase_cannon_shots_vs_Normal": false,
+  "all_new_sector_games_increase_Prussian_losses_vs_Normal": false,
+  "all_new_sector_games_improve_French_score_margin_vs_Normal": true,
+  "source_replay_diagnostics": {
+    "normal_929344": {
+      "checks": 926,
+      "failures": 0,
+      "native_replay_of_recorded_synthetic_orders": true,
+      "no_new_AI_simulation": true,
+      "personal_human_replay": false,
+      "phases": [
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 1.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 1.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 2.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 2.0
+        },
+        {
+          "commanded_French_units": 11,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 3.0
+        },
+        {
+          "commanded_French_units": 11,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 3.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 4.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 4.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 5.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 5.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 6.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 6.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 7.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 7.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 8.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 8.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 9.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 9.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 10.0
+        },
+        {
+          "commanded_French_units": 11,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 12,
+          "turn": 10.0
+        },
+        {
+          "commanded_French_units": 11,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 11.0
+        },
+        {
+          "commanded_French_units": 11,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 11.0
+        },
+        {
+          "commanded_French_units": 12,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 12.0
+        },
+        {
+          "commanded_French_units": 11,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 12,
+          "turn": 12.0
+        },
+        {
+          "commanded_French_units": 12,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 13.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 13.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 14.0
+        },
+        {
+          "commanded_French_units": 12,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": true,
+          "supplied_French_units": 0,
+          "turn": 14.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": true,
+          "supplied_French_units": 0,
+          "turn": 15.0
+        },
+        {
+          "commanded_French_units": 11,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": true,
+          "supplied_French_units": 0,
+          "turn": 15.0
+        },
+        {
+          "commanded_French_units": 10,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": true,
+          "supplied_French_units": 0,
+          "turn": 16.0
+        },
+        {
+          "commanded_French_units": 10,
+          "living_French_units": 12,
+          "side_just_finished": 1.0,
+          "source_blocked": true,
+          "supplied_French_units": 0,
+          "turn": 16.0
+        },
+        {
+          "commanded_French_units": 11,
+          "living_French_units": 12,
+          "side_just_finished": 0.0,
+          "source_blocked": true,
+          "supplied_French_units": 0,
+          "turn": 17.0
+        },
+        {
+          "commanded_French_units": 11,
+          "living_French_units": 12,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 12,
+          "turn": 17.0
+        },
+        {
+          "commanded_French_units": 12,
+          "living_French_units": 12,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 12,
+          "turn": 18.0
+        },
+        {
+          "commanded_French_units": 12,
+          "living_French_units": 12,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 6,
+          "turn": 18.0
+        },
+        {
+          "commanded_French_units": 12,
+          "living_French_units": 12,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 6,
+          "turn": 19.0
+        },
+        {
+          "commanded_French_units": 10,
+          "living_French_units": 11,
+          "side_just_finished": 1.0,
+          "source_blocked": true,
+          "supplied_French_units": 0,
+          "turn": 19.0
+        },
+        {
+          "commanded_French_units": 11,
+          "living_French_units": 11,
+          "side_just_finished": 0.0,
+          "source_blocked": true,
+          "supplied_French_units": 0,
+          "turn": 20.0
+        },
+        {
+          "commanded_French_units": 11,
+          "living_French_units": 11,
+          "side_just_finished": 1.0,
+          "source_blocked": true,
+          "supplied_French_units": 0,
+          "turn": 20.0
+        }
+      ],
+      "policy": "v75",
+      "scenario": "sector26",
+      "seed": 929344.0,
+      "source_blocked_French_phase_ends": 4,
+      "source_blocked_phase_ends": 9
+    },
+    "normal_480148": {
+      "checks": 895,
+      "failures": 0,
+      "native_replay_of_recorded_synthetic_orders": true,
+      "no_new_AI_simulation": true,
+      "personal_human_replay": false,
+      "phases": [
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 1.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 1.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 2.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 2.0
+        },
+        {
+          "commanded_French_units": 11,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 3.0
+        },
+        {
+          "commanded_French_units": 11,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 3.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 4.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 4.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 5.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 5.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 6.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 6.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 7.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 7.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 8.0
+        },
+        {
+          "commanded_French_units": 12,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 8.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 9.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 9.0
+        },
+        {
+          "commanded_French_units": 12,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 10.0
+        },
+        {
+          "commanded_French_units": 11,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 10.0
+        },
+        {
+          "commanded_French_units": 12,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 11.0
+        },
+        {
+          "commanded_French_units": 11,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 12,
+          "turn": 11.0
+        },
+        {
+          "commanded_French_units": 11,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 12.0
+        },
+        {
+          "commanded_French_units": 10,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 12,
+          "turn": 12.0
+        },
+        {
+          "commanded_French_units": 9,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 12,
+          "turn": 13.0
+        },
+        {
+          "commanded_French_units": 10,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 13.0
+        },
+        {
+          "commanded_French_units": 12,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 14.0
+        },
+        {
+          "commanded_French_units": 9,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 12,
+          "turn": 14.0
+        },
+        {
+          "commanded_French_units": 11,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 15.0
+        },
+        {
+          "commanded_French_units": 10,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 15.0
+        },
+        {
+          "commanded_French_units": 11,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 16.0
+        },
+        {
+          "commanded_French_units": 11,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 16.0
+        },
+        {
+          "commanded_French_units": 8,
+          "living_French_units": 12,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 12,
+          "turn": 17.0
+        },
+        {
+          "commanded_French_units": 9,
+          "living_French_units": 12,
+          "side_just_finished": 1.0,
+          "source_blocked": true,
+          "supplied_French_units": 0,
+          "turn": 17.0
+        },
+        {
+          "commanded_French_units": 9,
+          "living_French_units": 12,
+          "side_just_finished": 0.0,
+          "source_blocked": true,
+          "supplied_French_units": 0,
+          "turn": 18.0
+        },
+        {
+          "commanded_French_units": 8,
+          "living_French_units": 12,
+          "side_just_finished": 1.0,
+          "source_blocked": true,
+          "supplied_French_units": 0,
+          "turn": 18.0
+        },
+        {
+          "commanded_French_units": 10,
+          "living_French_units": 12,
+          "side_just_finished": 0.0,
+          "source_blocked": true,
+          "supplied_French_units": 0,
+          "turn": 19.0
+        },
+        {
+          "commanded_French_units": 7,
+          "living_French_units": 12,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 11,
+          "turn": 19.0
+        },
+        {
+          "commanded_French_units": 10,
+          "living_French_units": 12,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 12,
+          "turn": 20.0
+        },
+        {
+          "commanded_French_units": 10,
+          "living_French_units": 12,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 12,
+          "turn": 20.0
+        }
+      ],
+      "policy": "v75",
+      "scenario": "sector26",
+      "seed": 480148.0,
+      "source_blocked_French_phase_ends": 2,
+      "source_blocked_phase_ends": 4
+    },
+    "v80_929344": {
+      "checks": 877,
+      "failures": 0,
+      "native_replay_of_recorded_synthetic_orders": true,
+      "no_new_AI_simulation": true,
+      "personal_human_replay": false,
+      "phases": [
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 1.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 1.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 2.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": true,
+          "supplied_French_units": 0,
+          "turn": 2.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": true,
+          "supplied_French_units": 0,
+          "turn": 3.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 3.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": true,
+          "supplied_French_units": 0,
+          "turn": 4.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 4.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 5.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": true,
+          "supplied_French_units": 0,
+          "turn": 5.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": true,
+          "supplied_French_units": 0,
+          "turn": 6.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": true,
+          "supplied_French_units": 0,
+          "turn": 6.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 7.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 7.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 8.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 8.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 9.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 9.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 10.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 10.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 11.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 11.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 12.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 12.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 13.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 13.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 14.0
+        },
+        {
+          "commanded_French_units": 10,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 12,
+          "turn": 14.0
+        },
+        {
+          "commanded_French_units": 12,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 15.0
+        },
+        {
+          "commanded_French_units": 11,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 15.0
+        },
+        {
+          "commanded_French_units": 11,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 16.0
+        },
+        {
+          "commanded_French_units": 9,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": true,
+          "supplied_French_units": 0,
+          "turn": 16.0
+        },
+        {
+          "commanded_French_units": 12,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": true,
+          "supplied_French_units": 0,
+          "turn": 17.0
+        },
+        {
+          "commanded_French_units": 11,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 17.0
+        },
+        {
+          "commanded_French_units": 12,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 18.0
+        },
+        {
+          "commanded_French_units": 12,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 18.0
+        },
+        {
+          "commanded_French_units": 12,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 19.0
+        },
+        {
+          "commanded_French_units": 12,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 19.0
+        },
+        {
+          "commanded_French_units": 11,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 20.0
+        },
+        {
+          "commanded_French_units": 11,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 20.0
+        }
+      ],
+      "policy": "v80_release",
+      "scenario": "sector26",
+      "seed": 929344.0,
+      "source_blocked_French_phase_ends": 4,
+      "source_blocked_phase_ends": 8
+    },
+    "v80_480148": {
+      "checks": 866,
+      "failures": 0,
+      "native_replay_of_recorded_synthetic_orders": true,
+      "no_new_AI_simulation": true,
+      "personal_human_replay": false,
+      "phases": [
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 1.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 1.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 2.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": true,
+          "supplied_French_units": 0,
+          "turn": 2.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": true,
+          "supplied_French_units": 0,
+          "turn": 3.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 3.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": true,
+          "supplied_French_units": 0,
+          "turn": 4.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 4.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 5.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": true,
+          "supplied_French_units": 0,
+          "turn": 5.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": true,
+          "supplied_French_units": 0,
+          "turn": 6.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": true,
+          "supplied_French_units": 0,
+          "turn": 6.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 7.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 7.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 8.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 8.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 9.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 9.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 10.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 10.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 11.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 11.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 12.0
+        },
+        {
+          "commanded_French_units": 12,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 12,
+          "turn": 12.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 13.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 13.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 14.0
+        },
+        {
+          "commanded_French_units": 12,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 14.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 15.0
+        },
+        {
+          "commanded_French_units": 12,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 12,
+          "turn": 15.0
+        },
+        {
+          "commanded_French_units": 12,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 16.0
+        },
+        {
+          "commanded_French_units": 12,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 16.0
+        },
+        {
+          "commanded_French_units": 10,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 17.0
+        },
+        {
+          "commanded_French_units": 11,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 17.0
+        },
+        {
+          "commanded_French_units": 12,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 18.0
+        },
+        {
+          "commanded_French_units": 11,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 12,
+          "turn": 18.0
+        },
+        {
+          "commanded_French_units": 12,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 19.0
+        },
+        {
+          "commanded_French_units": 12,
+          "living_French_units": 13,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 19.0
+        },
+        {
+          "commanded_French_units": 13,
+          "living_French_units": 13,
+          "side_just_finished": 0.0,
+          "source_blocked": false,
+          "supplied_French_units": 13,
+          "turn": 20.0
+        },
+        {
+          "commanded_French_units": 11,
+          "living_French_units": 12,
+          "side_just_finished": 1.0,
+          "source_blocked": false,
+          "supplied_French_units": 12,
+          "turn": 20.0
+        }
+      ],
+      "policy": "v80_release",
+      "scenario": "sector26",
+      "seed": 480148.0,
+      "source_blocked_French_phase_ends": 3,
+      "source_blocked_phase_ends": 6
+    }
+  }
+}

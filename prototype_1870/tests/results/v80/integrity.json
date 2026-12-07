@@ -1,0 +1,20 @@
+{
+  "baseline": "3ac6407 V79",
+  "modified_existing_runtime": [
+    "export_presets.cfg",
+    "project.godot",
+    "war_engine/ai/tactical_ai.gd",
+    "war_engine/presentation/main.gd"
+  ],
+  "unchanged_existing_runtime_files": 262,
+  "new_runtime_modules": [
+    "war_engine/ai/french_hard_v80.gd",
+    "war_engine/ai/french_defence_v80.gd",
+    "war_engine/ai/french_logistics_v80.gd"
+  ],
+  "native_core_rules_scenario_weapons_objectives_arrivals_byte_identical": true,
+  "normal_france_v75_modules_and_profile_byte_identical": true,
+  "prussian_both_policies_code_unmodified_except_French_Hard_selector": true,
+  "graphics12_bd2_assets_byte_identical": true,
+  "presentation_changes": "version labels and export filename only"
+}
