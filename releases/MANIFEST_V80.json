@@ -1,0 +1,86 @@
+{
+  "version": "0.8.80",
+  "branch": "v80-france-defense",
+  "baseline_V79_commit": "3ac6407",
+  "gameplay_commit": "69c974e90d10ab353b1e20620faa86596beca39e",
+  "source_commit": "9230f020e09f95bea5f1c803b1458e8c6e676777",
+  "normal": "Frozen V75 French policy, unchanged",
+  "prussian_policies": "Unchanged",
+  "graphics12_bd2": "Byte-identical assets and presentation, version labels only",
+  "native_rules_map_sources_weapons_objectives_arrivals": "Byte-identical to V79",
+  "apk": {
+    "file": "1870_V80_Graphisme12_BD2.apk",
+    "bytes": 89576625,
+    "sha256": "dd41b54fcd85adc0030cb206c834322fbb7d71ec6e68454ee31a99e47b15eb44",
+    "package": "org.woerth1870.prototype.graphics2dexp",
+    "version": "0.8.80",
+    "code": 26,
+    "export_mode": "release",
+    "same_certificate_as_graphisme12": true,
+    "android_device_tested": false,
+    "emulator_tested": false,
+    "apk_zip_valid": true,
+    "zipalign_valid": true
+  },
+  "sources": {
+    "file": "1870_V80_Graphisme12_BD2_Sources.zip",
+    "bytes": 57556109,
+    "sha256": "0c240bed3eb0b0796b4f817aec80ebd1d9546af936e991f53107a0815fb533b2",
+    "members": 1723,
+    "all_members_match_committed_sources": true,
+    "runtime_files_match_frozen_compiled_tested_sources": 269
+  },
+  "regression": {
+    "suites": 53,
+    "checks": 7459,
+    "failed_suites": 0,
+    "cold_suites": 4,
+    "cold_checks": 2586,
+    "final_extra_source_outcome_assertion_rerun": true,
+    "gameplay_commit": "69c974e90d10ab353b1e20620faa86596beca39e",
+    "repeat_checks_not_added_to_primary_count": true
+  },
+  "V79_save_compatibility_checks": 1188,
+  "new_complete_twenty_turn_games": 2,
+  "new_complete_twenty_turn_scope": "Synthetic26-unit sectors with original stats and map,16500French/24600Prussian, two paired seeds with reused identical Normal and V79 references, fixed active independent V75PrussianHard. Not95-unit complete battles or human replays.",
+  "partial_95_unit_test": "One French activation at chronological T8 fixture,18 rifle shots and3 cannon shots; same-state Normal reference22/4 andV79reference22/2.",
+  "measured_gains": "More active French rifle and cannon shots than V79 in both tested sectors. Each of the three objectives captured4turns later than Normal in both sectors.",
+  "known_limits": [
+    "Prussian casualties remain lower than Normal in both sectors.",
+    "Infantry shot volume versus Normal increases by1 in one sector and is unchanged in the other.",
+    "Cannon shot volume versus Normal increases by4 in one sector and is unchanged in the other.",
+    "No fire-volume gain at the partial95-unitT8 checkpoint.",
+    "No new completed95-unit chronological20-turn battle; earlier preliminary full runs interrupted after regression detection.",
+    "Source blockages are not universally prevented; in the two sectors their first occurrence is earlier in V80, with intermittent later recovery.",
+    "Two seeds do not guarantee universal difficulty against a human.",
+    "No physical Android or emulator test."
+  ],
+  "source_replay_diagnostics": {
+    "normal_929344": {
+      "checks": 926,
+      "failures": 0,
+      "source_blocked_phase_ends": 9,
+      "source_blocked_French_phase_ends": 4
+    },
+    "normal_480148": {
+      "checks": 895,
+      "failures": 0,
+      "source_blocked_phase_ends": 4,
+      "source_blocked_French_phase_ends": 2
+    },
+    "v80_929344": {
+      "checks": 877,
+      "failures": 0,
+      "source_blocked_phase_ends": 8,
+      "source_blocked_French_phase_ends": 4
+    },
+    "v80_480148": {
+      "checks": 866,
+      "failures": 0,
+      "source_blocked_phase_ends": 6,
+      "source_blocked_French_phase_ends": 3
+    }
+  },
+  "remote_publication_performed": false,
+  "personal_exports_included": false
+}
