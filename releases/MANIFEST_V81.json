@@ -1,0 +1,42 @@
+{
+  "version": "0.8.81",
+  "version_code": 27,
+  "branch": "v81-france-resistance",
+  "V80_base_commit": "0070acefe0adedd0d55b25fb573874a985130fb2",
+  "rule": "French AI receives factor 0.95 on enemy shot losses only when Prussian human plays hard in regimental_trial_v43. Applies before rounding/cap, including return fire and pre-melee volleys. Melee formula unchanged.",
+  "Normal": "V75, unchanged",
+  "tactics": "V80, unchanged",
+  "graphics": "Graphisme 12 + BD 2, unchanged",
+  "save_format": "Unchanged; future fire in resumed hard games uses resistance; old losses not rewritten.",
+  "tests": {
+    "suites": 54,
+    "passed_assertions": 8383,
+    "failures_final": 0,
+    "new_twenty_turn_battle": false,
+    "physical_android_test": false,
+    "emulator_test": false
+  },
+  "apk": {
+    "file": "1870_V81_Graphisme12_BD2.apk",
+    "bytes": 89576625,
+    "sha256": "14a841d00f46ba5e5d5f6e73d604c02261b76628e6eb6e9d4ca5fb8d6523f408",
+    "package": "org.woerth1870.prototype.graphics2dexp",
+    "version": "0.8.81",
+    "code": 27,
+    "export_mode": "release",
+    "same_certificate_as_graphisme12": true,
+    "android_device_tested": false,
+    "emulator_tested": false,
+    "apk_zip_valid": true,
+    "zipalign_valid": true
+  },
+  "source_zip": {
+    "file": "1870_V81_Graphisme12_BD2_Sources.zip",
+    "bytes": 57569112,
+    "sha256": "dbeb105a4d4a2c7efa825596d2ae0661a45401127733b8a6b7533f80836e33b6",
+    "members": 1732,
+    "all_members_verified": true,
+    "no_caches_compilations_or_personal_exports": true
+  },
+  "remote_publication": false
+}

@@ -390,6 +390,12 @@ func reaction_status(defender: int,attacker: int) -> String:
 func combat_rng() -> RandomNumberGenerator:
 	var rng=RandomNumberGenerator.new();rng.seed=int(state.seed)+state.events.size()*7919
 	return rng
+func french_fire_received_factor() -> float:
+	# V81 experiment explicitly requested by the player. Observation copies keep
+	# the real match setting even when a frozen Normal policy plans as "hard".
+	if pack.has("observed_french_fire_received"):
+		return float(pack.observed_french_fire_received)
+	return 0.95 if str(pack.id)=="regimental_trial_v43" and state.get("ai_difficulty","medium")=="hard" and int(state.get("human_side",0))==1 else 1.0
 func shot_loss(shooter: int,target: int,rng: RandomNumberGenerator,factor: float=1.0) -> int:
 	var a=state.units[shooter];var b=state.units[target];var w=weapon(shooter)
 	var d=distance(unit_cell(a),unit_cell(b));var terrain=pack.terrains[pack.map.tiles[unit_cell(b)]]
@@ -397,6 +403,7 @@ func shot_loss(shooter: int,target: int,rng: RandomNumberGenerator,factor: float
 	var target_factor=(float(pack.rules.combat.battery_target_factor) if artillery(target) else 1.0)*formation_factor(target,"fire_received")*formation_factor(shooter,"fire")
 	target_factor*=float(unit_profile(target).get("fire_received",1.0))
 	if b.get("entrenched",false):target_factor*=float(pack.rules.entrenchment.fire_received)
+	if int(b.side)==0:target_factor*=french_fire_received_factor()
 	var roll=rng.randf_range(1.0-float(w.variance),1.0+float(w.variance))
 	return mini(int(b.strength),maxi(1,roundi(float(w.base_losses)*float(a.strength)/float(a.initial_strength)*float(w.distance_factors[d-1])*float(terrain.fire_received)*roll*morale_factor*factor*target_factor*ammo_factor(shooter))))
 func apply_losses(n: int,loss: int) -> void:
@@ -725,6 +732,10 @@ func observation(side: int,visible_enemies: Array=[]) -> Dictionary:
 			for key in ["ammo_level","ammo_spent","supply_ok","command_ok","encircled","command_group","attacked","supply_interrupted","river_halt","is_hq","hq_id","command_distance","command_reason","supply_reason","turn_ap_limit","isolation_turns"]:known.erase(key)
 			safe.units.append(known)
 	var data=pack.duplicate(true);data.units=safe.units.duplicate(true)
+	# Public difficulty rule only; this carries no hidden unit information and
+	# is never written to the live pack or save. Normal's frozen brain changes
+	# its copied difficulty ID to "hard", which must not enable this protection.
+	data.observed_french_fire_received=french_fire_received_factor()
 	if fixed_hq():data.rules.support.preferred_hq=safe.get("command_hq",{}).duplicate()
 	# A simulation receives only observed units; it cannot recompute hidden truth.
 	if fog_enabled():data.rules.fog.enabled=false

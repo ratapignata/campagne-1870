@@ -1,0 +1,15 @@
+# Fichiers V81
+
+Modifiés :
+- war_engine/core/engine.gd : facteur de dégâts reçus et transmission publique à la planification.
+- packs/1870/fr.json : explication du réglage Difficile et aide.
+- project.godot : version 0.8.81 et nom.
+- export_presets.cfg : version/code 27 et nom APK V81.
+- war_engine/presentation/main.gd : libellé V81 et nom de fichier exporté.
+
+Ajoutés :
+- tests/v43/test_v81_resistance.gd et son UID.
+- tests/results/v81/regression.json, integrity.json et apk_info.json.
+- VERSION_V81.md, TESTS_V81.md, FICHIERS_MODIFIES_V81.txt et LIRE_MOI_V81.md.
+
+Aucun module tactique d’IA ni ressource graphique modifié. Les livrables V80 existants sont conservés.

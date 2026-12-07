@@ -1,0 +1,17 @@
+{
+  "baseline_V80": "0070acefe0adedd0d55b25fb573874a985130fb2",
+  "modified_existing_runtime": [
+    "prototype_1870/export_presets.cfg",
+    "prototype_1870/packs/1870/fr.json",
+    "prototype_1870/project.godot",
+    "prototype_1870/war_engine/core/engine.gd",
+    "prototype_1870/war_engine/presentation/main.gd"
+  ],
+  "unchanged_existing_runtime_files": 264,
+  "all_AI_modules_and_profiles_unchanged": true,
+  "scenario_units_map_weapons_AP_reinforcements_score_unchanged": true,
+  "graphics12_bd2_unchanged": true,
+  "fire_modifier": 0.95,
+  "scope": "French AI, Prussian human player, hard, regimental_trial_v43 only",
+  "new_save_fields": false
+}
