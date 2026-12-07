@@ -42,7 +42,9 @@ func _initialize():
   if a.kind=="fire" and a.unit=="art_fr_Pellé0":fired=true;break
   if a.kind=="end":e.end_side()
  check(fired,"relocated battery eventually contributes an actual cannon shot")
- e=small(["fr_9","pru_36","qg_fr_Pellé"],[[10,6],[10,12],[10,2]])
+ # Keep the centre and the new rear-watch mission staffed while isolating
+ # this spare formation's forest preparation decision.
+ e=small(["fr_9","pru_36","qg_fr_Pellé","fr_7","fr_8","fr_10","fr_14"],[[10,6],[10,12],[10,2],[11,5],[12,3],[13,10],[18,6]])
  e.pack.map.tiles[e.unit_cell(e.state.units[0])]="forest";a=bot().choose(observed(e));print("PREPARE ",JSON.stringify(a))
  check(a.kind=="entrench" and dispatch(e,a) and e.state.units[0].ap==8,"defensive forest is prepared before enemy reaches rifle range")
  e=small(["fr_8","fr_7","fr_9","fr_10","qg_fr_Pellé","pru_54"],[[12,5],[11,5],[13,10],[18,6],[11,2],[13,4]])

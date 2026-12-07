@@ -1,5 +1,9 @@
 extends "res://tests/v43/test_v79.gd"
 const PreCover=preload("res://tests/reference_v79_precover/french_hard_v79.gd")
+func bot():
+ # This fixture asserts the exact V79 decision fork, not V80's new mission
+ # ordering. V80's real corridor/cover behaviour is exercised in test_v75.
+ var b=load("res://war_engine/ai/french_hard_v79.gd").new();b.profiles=profiles;return b
 func _initialize():
  data=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/regimental_trial_v43.json"));profiles=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles.json"))
  # Actual first decision fork in a synthetic twenty-turn native simulation.

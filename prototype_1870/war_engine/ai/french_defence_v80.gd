@@ -32,10 +32,21 @@ func battery_exposed(e,n: int,pos: int) -> bool:
  if start!=pos:
   if e.unit_at(pos)>=0:return true
   var c=e.cell(pos);e.set_planning_cell(n,[c.x,c.y]);e.state.units[n].entrenched=false
- var incoming=load("res://war_engine/ai/french_fire_plan.gd").incoming_fire(e,n)
+ var incoming=0.0;var fire=load("res://war_engine/ai/french_fire_plan.gd")
+ for j in threats:
+  var foe=e.state.units[j];var weapon=e.weapon(j)
+  if not bool(weapon.get("can_fire",true)) or e.artillery(j) and not foe.deployed:continue
+  if e.distance(e.unit_cell(foe),pos)>int(weapon.range) or e.line_status(e.unit_cell(foe),pos)!="ok":continue
+  # Count only volleys payable from the existing public activation budget;
+  # enemy AP remain zero in the sanitized observation after this forecast.
+  var salvos=maxi(1,e.action_budget(foe)/maxi(1,int(weapon.ap)))
+  incoming+=fire.expected_loss(e,j,n)*salvos
  if start!=pos:e.set_planning_cell(n,[e.cell(start).x,e.cell(start).y])
  e.state.units[n].entrenched=dug
  return incoming>=float(e.state.units[n].strength)*0.25
 
 func target_value(e,n: int,j: int) -> float:
- return super.target_value(e,n,j)+float(supply_targets.get(j,0.0))
+ var urgent=false
+ for source in Logistics80.sources(e):
+  if e.distance(source,e.unit_cell(e.state.units[j]))<=2:urgent=true;break
+ return super.target_value(e,n,j)+(float(supply_targets.get(j,0.0)) if urgent else 0.0)

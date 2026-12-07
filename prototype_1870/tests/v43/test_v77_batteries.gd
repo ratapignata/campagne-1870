@@ -35,7 +35,12 @@ func _initialize():
  var rifle_plan=Planning.new(view.pack,view.state);var rifle_def=Defence.new();rifle_def.prepare(rifle_plan,Links.strict_networks(rifle_plan,0))
  check(not Safety.assault_exposed(rifle_plan,rifle_def,0,rifle_plan.unit_cell(rifle_plan.state.units[0])) and Safety.smallarms_exposed(rifle_plan,rifle_def,0,rifle_plan.unit_cell(rifle_plan.state.units[0])),"blocked infantry assault does not remove a real two-hex Dreyse firing threat")
  action=bot().choose(view)
- check(action.kind=="limber" and view==before and dispatch(e,action),"battery retains a paid escape from substantial close rifle fire across water")
+ # V80 can accept a bounded rifle threat across an impassable approach;
+ # the same real volleys must force retreat once the crews are depleted.
+ check(action.kind in ["fire","limber"] and view==before and dispatch(e,action) and e.validate(e.state),"gun either fires legally under bounded rifle exposure or pays its evacuation")
+ var wounded=Rules.new(view.pack,view.state.duplicate(true));wounded.normalize();wounded.state.units[0].strength=80;wounded.state.units[0].casualties=170
+ action=bot().choose(observed(wounded))
+ check(action.kind=="limber" and dispatch(wounded,action) and wounded.state.units[0].ap==12 and wounded.validate(wounded.state),"same firing threat forces an actual paid escape for a depleted battery")
  # Full road approach remains urgent, including a wounded regiment.
  e=small(["art_fr_Pellé0","fr_7","fr_9","fr_14","qg_fr_Pellé","pru_37"],[[14,9],[11,5],[13,10],[18,6],[11,3],[13,11]])
  e.state.units[0].deployed=true;e.state.units[5].strength=800;e.state.units[5].casualties=2100

@@ -50,7 +50,9 @@ func _initialize():
  print("CONTACT RIFLES V703/V704 ",shots," LOSSES ",loss)
  # A spare infantry formation, screened by a friend, opens a legal lateral
  # lane and actually fires. The three occupied objectives are never stripped.
- e=small(["fr_8","fr_7","fr_9","fr_14","fr_6","pru_36","qg_fr_Pellé"],[[10,4],[11,5],[13,10],[18,6],[10,5],[10,8],[11,2]])
+ # A separate actual rear guard keeps this formation available as the spare
+ # rifle unit whose native lateral-move/volley contract is tested here.
+ e=small(["fr_8","fr_7","fr_9","fr_14","fr_6","pru_36","qg_fr_Pellé","fr_12"],[[10,4],[11,5],[13,10],[18,6],[10,5],[10,8],[11,2],[12,3]])
  check(e.fire_status(0,5)=="blocked_friendly","spare rifle formation initially has no legal shot through its screen")
  brain=bot();view=observed(e);before=view.duplicate(true);var snapshot=e.state.duplicate(true);order=brain.choose(view)
  check(order.kind=="move" and order.unit=="fr_8" and brain.relocation.get("kind","")=="rifle_lane","spare infantry plans a short paid move followed by a rifle volley")

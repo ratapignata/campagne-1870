@@ -30,11 +30,22 @@ func gun_fire(e,d) -> Dictionary:
   u.deployed=deployed;u.ap=ap
  return best
 
+func centre_reserve(e,d,anchor: int,old: int=-1) -> Dictionary:
+ var saved={}
+ for n in d.origin_links:
+  if n==old:continue
+  var u=e.state.units[n];var start=e.unit_cell(u)
+  var firing_cover=float(e.pack.terrains[e.pack.map.tiles[start]].fire_received)<=0.65 and not Plan79.Fire.targets(e,n).is_empty()
+  if firing_cover or d.supply_guards.has(n):saved[n]=u.done;u.done=true
+ var order=Relief.reserve(e,d,anchor,old)
+ for n in saved:e.state.units[n].done=saved[n]
+ return order
+
 func major_point(e,d) -> Dictionary:
  for goal in d.goals:
   if int(goal.points)!=3 or e.objective_owner(goal)!=int(e.state.side):continue
   var anchor=e.objective_cell(goal);var occupant=e.unit_at(anchor)
-  if occupant<0:return Relief.reserve(e,d,anchor)
+  if occupant<0:return centre_reserve(e,d,anchor)
   if int(e.state.units[occupant].side)!=int(e.state.side):continue
   if Plan79.Infantry.infantry(e,occupant):
    if e.can_act(occupant) and e.entrench_status(occupant)=="ok" and (Plan79.Fire.targets(e,occupant).is_empty() or int(e.state.units[occupant].ap)>=int(e.pack.rules.entrenchment.ap)+int(e.weapon(occupant).ap)):return {"kind":"entrench","unit":e.state.units[occupant].id}
@@ -45,7 +56,7 @@ func major_point(e,d) -> Dictionary:
   var gun=e.state.units[occupant];var ap=int(gun.ap);var deployed=bool(gun.deployed)
   gun.deployed=true;gun.ap=e.max_ap(occupant);var lane=Plan79.Fire.lane_value(e,occupant);gun.deployed=deployed;gun.ap=ap
   if lane>0:continue
-  var replacement=Relief.reserve(e,d,anchor,occupant)
+  var replacement=centre_reserve(e,d,anchor,occupant)
   if replacement.is_empty():continue
   gun.deployed=false;gun.ap=ap-(int(e.weapon(occupant).deployment_ap) if deployed else 0)
   var reach=e.reach(occupant);var best={};var value=-INF
@@ -66,8 +77,11 @@ func urgent(e,d) -> Dictionary:
  var action=Plan79.headquarters(e,d,true)
  if action.is_empty():action=Logistics80.counter(e,d,self)
  if action.is_empty():action=CurrentSector.evacuate_gun(e,d)
- if action.is_empty():action=major_point(e,d)
+ if action.is_empty():action=Plan79.Prepared.corridor_escape(e,d)
+ if action.is_empty() and Collective.emergency({"state":e.state}):action=Collective.reconnect_battery(e,d)
+ if action.is_empty():action=Relief.choose(e,d)
  if action.is_empty():action=gun_fire(e,d)
+ if action.is_empty():action=major_point(e,d)
  if action.is_empty():action=CurrentSector.cover_battery(e,d)
  if action.is_empty():action=Plan79.Fire.clear_lane(e,d)
  if action.is_empty():action=Plan79.recapture(e,d,self)
@@ -76,6 +90,7 @@ func urgent(e,d) -> Dictionary:
  if action.is_empty():action=Logistics80.guard(e,d)
  if action.is_empty():action=Plan79.Fire.relocation(e,d)
  if action.is_empty():action=super.urgent(e,d)
+ if action.has("logistics_target"):return action
  var cover=Plan79.covering_volley(e,d,action)
  return action if cover.is_empty() else cover
 

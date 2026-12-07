@@ -21,6 +21,18 @@ func _initialize():
   check(action.kind=="assault" and dispatch(e,action) and e.validate(e.state),"same-turn continuation legally assaults despite supply-only cut")
  check(e.state.assaults==shots+1,"one real assault is recorded; no free removal of the blocking raider")
  check(e.state.units[1].cell==[11,5] and e.state.units[2].cell==[18,6] and e.state.units[3].cell==[13,10],"source rescue does not borrow any occupied objective garrison")
+ # The original road from [12,3] to [12,2] costs half a PA and leaves the
+ # real three-PA assault budget. The longer [11,3] approach does not.
+ e=rear_fixture([12,1]);e.state.units[5].strength=350;e.state.units[5].casualties=e.state.units[5].initial_strength-350;e.refresh_support();pd=planned(e);brain=load("res://war_engine/ai/french_hard_v80.gd").new();brain.profiles=profiles;brain.settings=profiles.hard
+ check(Logistics80.counter(pd[0],pd[1],brain).is_empty(),"off-road controlled approach cannot bypass the native extra movement cost")
+ e.state.units[0].cell=[12,3];e.refresh_support();e.refresh_intel();brain=bot();action=brain.choose(observed(e));print("V80 ROAD COUNTER ",action)
+ var approach=e.path_cost(action.path,0) if action.kind=="move" else -1
+ check(action.kind=="move" and action.unit=="fr_9" and approach==2 and dispatch(e,action) and e.state.units[0].ap==14,"original road permits a paid half-PA approach, leaving the assault budget")
+ var previous=e.state.duplicate(true);action=brain.choose(observed(e));var fresh=bot().choose(observed(e))
+ check(action==fresh and action.kind=="assault" and e.state==previous,"next native assault is reconstructed even with a fresh controller")
+ check(dispatch(e,action) and e.state.units[0].ap==2 and e.validate(e.state),"road approach and assault spend three and a half native PA")
+ e=rear_fixture([12,1]);e.state.units[0].cell=[12,2];e.state.units[0].command_ok=false;e.state.units[0].supply_ok=false;pd=planned(e);brain=load("res://war_engine/ai/french_hard_v80.gd").new();brain.profiles=profiles;brain.settings=profiles.hard
+ check(Logistics80.counter(pd[0],pd[1],brain).is_empty(),"double cut retains the native offensive prohibition even beside the source")
  e=rear_fixture([20,15]);pd=planned(e);p=pd[0];d=pd[1]
  check(d.supply_guards.has(0),"a real nearby spare watches the supply entry before a visible raid")
  brain=bot()

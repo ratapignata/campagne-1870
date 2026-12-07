@@ -54,7 +54,8 @@ func _initialize():
  check(d.corridor_alerts.is_empty(),"a lone frontal opponent does not trigger sector evacuation")
  # Dig before contact on a useful covered second line; use both native
  # opportunities once the protected infantry position is already prepared.
- e=small(["fr_9","pru_36","qg_fr_Pellé"],[[10,6],[10,12],[10,2]])
+ # Existing centre and rear guards leave this forest unit as a true spare.
+ e=small(["fr_9","pru_36","qg_fr_Pellé","fr_7","fr_8","fr_10","fr_14"],[[10,6],[10,12],[10,2],[11,5],[12,3],[13,10],[18,6]])
  e.pack.map.tiles[e.unit_cell(e.state.units[0])]="forest";brain=bot();action=brain.choose(observed(e))
  check(action.kind=="entrench" and dispatch(e,action) and e.state.units[0].ap==8,"forest second line prepares before rifle contact and pays two PA")
  e=small(["fr_9","pru_36","qg_fr_Pellé"],[[10,3],[10,6],[9,1]])
