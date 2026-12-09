@@ -61,7 +61,10 @@ func _initialize():
   if not held.has(e.objective_cell(goal)):all_goals=false
  check(all_goals,"initial infantry and support remain assigned across all three objectives")
  for anchor in held:
-  if e.objective_at(anchor).is_empty():check(anchor==e.index(Vector2i(11,1)),"only the public own supply entry is added to objective missions")
+  if e.objective_at(anchor).is_empty():
+   var public_sources=[]
+   for source in e.pack.rules.support.supply_sources[0]:public_sources.append(e.index(Vector2i(int(source[0]),int(source[1]))))
+   check(anchor in public_sources,"only the public own supply entry is added to objective missions")
  print("SECTORS ",JSON.stringify(ai.defence.assignments)," RESERVES ",JSON.stringify(ai.defence.reserves))
  check(ai.defence.reserves.values().has(true),"some infantry retained as reserves away from observed threat")
  var threatened=Rules.new(data);threatened.new_game(1,"hard");threatened.pack.rules.fog.enabled=false;threatened.state.ai_style=0

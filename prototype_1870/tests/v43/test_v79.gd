@@ -28,11 +28,11 @@ func _initialize():
  e.pack.map.tiles[e.unit_cell(e.state.units[0])]="village";e.state.units[0].ap=8
  var action=bot().choose(observed(e))
  check(action.kind=="fire" and dispatch(e,action) and e.state.units[0].ap==0,"covered reserve uses its final legal volley before optional entrenchment")
- # When both fit, native entrenchment still comes before the volley.
+ # V82 explicitly gives the legal volley priority over optional digging.
  e=small(["fr_9","pru_36","qg_fr_Pellé"],[[10,3],[10,6],[9,1]])
  e.pack.map.tiles[e.unit_cell(e.state.units[0])]="forest";brain=bot();action=brain.choose(observed(e))
- check(action.kind=="entrench" and dispatch(e,action) and e.state.units[0].ap==8,"covered regiment retains paid entrenchment when it can also shoot")
- action=brain.choose(observed(e));check(action.kind=="fire" and dispatch(e,action) and e.state.units[0].ap==0,"entrenchment really leaves the planned native volley")
+ check(action.kind=="fire" and dispatch(e,action) and e.state.units[0].ap==8,"covered regiment takes its first paid volley before optional digging")
+ action=brain.choose(observed(e));check(action.kind=="fire" and dispatch(e,action) and e.state.units[0].ap==0 and not e.state.units[0].entrenched,"second native volley is paid without a free entrenchment")
  # Proactive HQ shelter is lateral, supplied and escorted rather than row0.
  e=small(["qg_fr_Pellé","fr_8","fr_9","pru_37"],[[10,1],[9,3],[11,3],[10,4]])
  pd=planning(e);p=pd[0];d=pd[1];state=p.state.duplicate(true);occupancy=p.planning_occupants.duplicate(true);action=Plan79.headquarters(p,d)

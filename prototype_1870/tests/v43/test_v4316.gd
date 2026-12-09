@@ -28,6 +28,13 @@ func _initialize():
  var view=observed(e);var before=view.duplicate(true);var old=old_bot().choose(view);var ai=bot();var a=ai.choose(view)
  print("POCKET ",JSON.stringify(old)," -> ",JSON.stringify(a)," origin risk ",ai.defence.encirclement_risk(Rules.new(view.pack,view.state),0,e.unit_cell(e.state.units[0])))
  check(old.kind!="move","V43.15 holds the wooded objective under a visible pincer")
+ # V82 may spend a paid covering volley only while the real escape remains
+ # affordable. Then require the same legal retreat, cover and surviving PA.
+ var paid_cover=false
+ if a.kind=="fire":
+  check(view==before and a.unit=="fr_10" and dispatch(e,a),"covering volley is legal and does not mutate its observation")
+  paid_cover=true
+  view=observed(e);before=view.duplicate(true);a=ai.choose(view)
  check(a.kind=="move" and a.unit=="fr_10","threatened full-strength garrison disengages before encirclement")
  check(view==before,"pincer planning preserves sanitized input")
  if a.kind=="move":
@@ -38,7 +45,7 @@ func _initialize():
   var firing=false
   for j in range(e.state.units.size()):
    if e.fire_status(0,j)=="ok":firing=true
-  check(int(e.state.units[0].ap)>=int(e.weapon(0).ap) and firing,"local covered withdrawal retains AP and a real shot against a visible attacker")
+  check(paid_cover or int(e.state.units[0].ap)>=int(e.weapon(0).ap) and firing,"local covered withdrawal retains or has already used its paid rifle volley")
  # A frontal assault alone must not dislodge a protected, supplied garrison.
  e=small(["fr_10","qg_fr_Pellé","pru_36","pru_37"],[[18,6],[15,2],[18,8],[20,8]])
  e.state.units[0].entrenched=true;e.pack.map.tiles[e.unit_cell(e.state.units[0])]="forest"

@@ -395,7 +395,8 @@ func french_fire_received_factor() -> float:
 	# the real match setting even when a frozen Normal policy plans as "hard".
 	if pack.has("observed_french_fire_received"):
 		return float(pack.observed_french_fire_received)
-	return 0.90 if str(pack.id)=="regimental_trial_v43" and state.get("ai_difficulty","medium")=="hard" and int(state.get("human_side",0))==1 else 1.0
+	if str(pack.id)!="regimental_trial_v43" or int(state.get("human_side",0))!=1:return 1.0
+	return 0.90 if state.get("ai_difficulty","medium")=="hard" else 0.95
 func shot_loss(shooter: int,target: int,rng: RandomNumberGenerator,factor: float=1.0) -> int:
 	var a=state.units[shooter];var b=state.units[target];var w=weapon(shooter)
 	var d=distance(unit_cell(a),unit_cell(b));var terrain=pack.terrains[pack.map.tiles[unit_cell(b)]]

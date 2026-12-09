@@ -16,8 +16,8 @@ func _initialize():
  check(dispatch(e,action) and e.state.units[0].cell==[13,10] and e.state.units[0].ap==16-cost,"garrison arrives through native movement and pays exact terrain AP")
  check(e.state.units[1].cell==[11,5] and e.state.units[2].cell==[18,6],"other two objective garrisons are retained")
  action=brain.choose(observed(e))
- check(action.kind=="entrench" and action.unit=="fr_9" and dispatch(e,action),"new village garrison really fortifies using the existing action")
- check(e.state.units[0].entrenched and e.state.objective_owners.elsasshausen==0,"fortification and ownership remain native")
+ check(action.kind=="fire" and action.unit=="fr_9" and dispatch(e,action),"new village garrison uses its remaining real volley before optional fortification")
+ check(not e.state.units[0].entrenched and e.state.units[0].ap==0 and e.state.objective_owners.elsasshausen==0,"firing and ownership remain native, with no free entrenchment")
  # V76: a three-hex threat allows a lateral screen which retains the gun lane.
  # The two-hex blocking-screen case is tested separately as a refusal.
  e=small(["art_fr_Pellé0","fr_8","fr_7","fr_9","fr_14","pru_36","qg_fr_Pellé"],[[12,6],[12,5],[11,5],[13,10],[18,6],[15,6],[9,2]])

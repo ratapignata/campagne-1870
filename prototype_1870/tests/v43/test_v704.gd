@@ -30,13 +30,12 @@ func _initialize():
  var new_exchange=e.state.events[-1];var old_exchange=old_world.state.events[-1]
  check(new_exchange.loss>old_exchange.loss and new_exchange.loss-new_exchange.return_loss>old_exchange.loss-old_exchange.return_loss,"better rifle target produces more damage and a better net exchange after real retaliation")
  check(e.state.units[0].ap==8 and old_world.state.units[0].ap==8,"both rifle target choices pay exactly two PA")
- # Preserve the covered strongpoint even at contact. Simply forcing a second
- # volley had weakened the twenty-turn defence in the first experiment.
+ # Preserve protection at close contact while still paying for a real volley.
  e=small(["fr_9","pru_36","qg_fr_Pellé"],[[10,5],[10,6],[9,2]])
  e.pack.map.tiles[e.unit_cell(e.state.units[0])]="forest"
  old_world=Rules.new(e.pack,e.state.duplicate(true));old_world.normalize()
  var old_brain=previous();var brain=bot();old_order=old_brain.choose(observed(old_world));order=brain.choose(observed(e))
- check(old_order.kind=="entrench" and order.kind=="entrench","covered contact position keeps its useful native entrenchment")
+ check(old_order.kind=="entrench" and order.kind=="entrench","covered close-contact defence retains native digging when a volley still fits")
  var shots=[0,0];var loss=[0,0]
  for pair in [[old_world,old_brain,0],[e,brain,1]]:
   for step in range(12):
@@ -44,8 +43,8 @@ func _initialize():
    check(view==before and dispatch(world,order) and world.validate(world.state),"complete contact activation stays legal and observation immutable")
    if order.kind=="fire":shots[mode]+=1;loss[mode]+=int(world.state.events[-1].loss)
    if order.kind=="end":break
- check(shots[1]==1 and shots[1]==shots[0],"both policies retain one paid volley after fortifying")
- check(e.state.units[0].entrenched and e.state.units[0].ap==0,"contact defence pays two PA for digging and two for its real volley")
+ check(shots[1]==1 and shots[0]==1,"both close-contact policies retain a real paid volley after fortifying")
+ check(e.state.units[0].entrenched and e.state.units[0].ap==0,"close-contact defence pays two PA for digging and two for its real volley")
  check(e.state.units[0].cell==[10,5],"infantry retains its covered defensive position")
  print("CONTACT RIFLES V703/V704 ",shots," LOSSES ",loss)
  # A spare infantry formation, screened by a friend, opens a legal lateral

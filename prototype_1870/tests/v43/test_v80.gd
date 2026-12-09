@@ -7,6 +7,8 @@ func rear_fixture(enemy_cell: Array=[14,0]):
  var e=small(["fr_9","fr_7","fr_14","fr_10","qg_fr_Pellé","pru_46"],[[11,3],[11,5],[18,6],[13,10],[9,2],enemy_cell]);return e
 func _initialize():
  data=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/regimental_trial_v43.json"));profiles=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles.json"))
+ # Historical V80 source-rescue fixture; V82 tests separately cover the new Reichshoffen position.
+ data.rules.support.supply_sources[0]=[[11,1]]
  var e=rear_fixture([12,1]);e.state.units[0].cell=[12,2];var n=e.unit_index("pru_46");e.state.units[n].strength=350;e.state.units[n].casualties=e.state.units[n].initial_strength-350;e.refresh_support();e.refresh_intel()
  check(not e.state.units[0].supply_ok and e.state.units[0].command_ok and Links.strict_networks(e,0).supply.is_empty(),"observed raider blocks the actual source while native command remains intact")
  var pd=planned(e);var p=pd[0];var d=pd[1];var state=p.state.duplicate(true);var pack=p.pack.duplicate(true);var occupancy=p.planning_occupants.duplicate();var brain=load("res://war_engine/ai/french_hard_v80.gd").new();brain.profiles=profiles;brain.settings=profiles.hard;var action=Logistics80.counter(p,d,brain)

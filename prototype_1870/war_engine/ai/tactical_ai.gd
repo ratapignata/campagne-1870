@@ -1,7 +1,7 @@
 extends RefCounted
 # Decisions consume a sanitized observation only. No access to the live engine.
 const Rules=preload("res://war_engine/ai/planning_engine.gd")
-const FrenchHard80=preload("res://war_engine/ai/french_hard_v80.gd")
+const FrenchHard82=preload("res://war_engine/ai/french_hard_v82.gd")
 const FrenchCounter=preload("res://war_engine/ai/french_counterattacks.gd")
 const FrenchNiederwald=preload("res://war_engine/ai/french_niederwald.gd")
 const FrenchPrepared=preload("res://war_engine/ai/french_prepared_defence.gd")
@@ -53,7 +53,7 @@ func choose(view: Dictionary) -> Dictionary:
 	# French Hard extends the measured V75 reference, independently of Normal.
 	if difficulty=="hard" and int(view.state.side)==0 and str(view.pack.id)=="regimental_trial_v43":
 		if french_hard_brain==null:
-			french_hard_brain=FrenchHard80.new()
+			french_hard_brain=FrenchHard82.new()
 			french_hard_brain.profiles=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles_v75.json"))
 		french_hard_brain.relocation=relocation.duplicate(true)
 		var decision=french_hard_brain.choose(view)

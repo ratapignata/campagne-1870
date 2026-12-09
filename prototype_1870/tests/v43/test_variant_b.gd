@@ -19,7 +19,9 @@ func fixture(kind:String,side:int,terrain:String,size:int=2900,enabled:bool=true
  elif kind=="artillery":b.weapon="krupp" if side==0 else "french_rifled"
  elif kind=="hq":b.weapon="escort_dreyse" if side==0 else "escort_chassepot"
  p.units=[a,b];p.map.tiles[340]=terrain
- var e=Baseline.new(p) if base else Rules.new(p);e.new_game(side,"medium");e.state.side=side;e.state.ai_style=0
+ # Isolate the historical melee-exponent comparison from V82's separately
+ # tested AI-only Normal fire-resistance modifier, for both attacking camps.
+ var e=Baseline.new(p) if base else Rules.new(p);e.new_game(0,"medium");e.state.side=side;e.state.ai_style=0
  for u in e.state.units:u.formation="line" if u.weapon!="sabre" else "none"
  e.state.units[1].entrenched=terrain=="village";e.state.units[1].deployed=e.artillery(1)
  return e
