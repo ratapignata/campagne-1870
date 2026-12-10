@@ -1,0 +1,329 @@
+{
+  "protocol": "Same synthetic26-unit sector, original map30x20 and native unit stats, declared changed positions and all arrivalsT1;16500FR/24600PR;seed929344/style1;20 actual turns,40 phases each;fixed active V75 Prussian Hard opponent. V82/V83 use identical Hard0.90/source[5,0]/initial state. Normal is actual unchanged V82 Normal policy with0.95 fire factor, so its initial hash differs only in difficulty. Not a human replay nor full95-unit battle.",
+  "same_initial_state_Hard_pair": true,
+  "policies": {
+    "Normal_V75_5pct": {
+      "starting_hash": "43bc061c6df2ae99c6eee32e02358cf87a3f41496fb09bd74dc38af8b3d68501",
+      "French_rifle_shots": 194,
+      "French_cannon_shots": 25,
+      "French_rifle_direct_losses": 4459,
+      "French_cannon_direct_losses": 760,
+      "casualties": [
+        10234,
+        8199
+      ],
+      "prisoners": [
+        0,
+        0
+      ],
+      "remaining": [
+        6266,
+        16401
+      ],
+      "French_assaults": 1,
+      "living_French_batteries": 1,
+      "living_French_HQ": 2,
+      "final_objectives": {
+        "elsasshausen": 1,
+        "froeschwiller": 1,
+        "niederwald": 0
+      },
+      "captures": [
+        {
+          "kind": "capture",
+          "objective": "elsasshausen",
+          "side": 1,
+          "turn": 6
+        },
+        {
+          "kind": "capture",
+          "objective": "froeschwiller",
+          "side": 1,
+          "turn": 14
+        },
+        {
+          "kind": "capture",
+          "objective": "niederwald",
+          "side": 1,
+          "turn": 17
+        },
+        {
+          "kind": "capture",
+          "objective": "niederwald",
+          "side": 0,
+          "turn": 19
+        }
+      ],
+      "scores": [
+        27.8325203252033,
+        71.2381818181818
+      ],
+      "Prussian_score_margin": 43.4056614929786,
+      "verdict": "major_win",
+      "native_assertions": 1919,
+      "elapsed_ms_shared_CPU": 638418,
+      "French_choose_ms": 227934,
+      "French_decisions": 482,
+      "French_choose_median_ms": 495.5,
+      "French_choose_max_ms": 1489,
+      "guns": [
+        {
+          "id": "art_fr_Pellé0",
+          "shot_turns": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "shots": 16,
+          "survived": true,
+          "final_strength": 86,
+          "max_silent_turns_including_setup": 3
+        },
+        {
+          "id": "art_fr_Raoult0",
+          "shot_turns": [
+            2,
+            3,
+            4,
+            6,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "shots": 9,
+          "survived": false,
+          "final_strength": 0,
+          "max_silent_turns_including_setup": 5
+        }
+      ],
+      "formation_orders": 11,
+      "entrenchment_orders": 33,
+      "unused_ap_quarters": 748
+    },
+    "V82_Hard_10pct": {
+      "starting_hash": "e489653e5670e015468126ec47931290399f33c89d11e625a0eff1b889f1c68f",
+      "French_rifle_shots": 223,
+      "French_cannon_shots": 27,
+      "French_rifle_direct_losses": 5840,
+      "French_cannon_direct_losses": 1246,
+      "casualties": [
+        7173,
+        9263
+      ],
+      "prisoners": [
+        0,
+        0
+      ],
+      "remaining": [
+        9327,
+        15337
+      ],
+      "French_assaults": 0,
+      "living_French_batteries": 2,
+      "living_French_HQ": 2,
+      "final_objectives": {
+        "elsasshausen": 1,
+        "froeschwiller": 1,
+        "niederwald": 0
+      },
+      "captures": [
+        {
+          "kind": "capture",
+          "objective": "elsasshausen",
+          "side": 1,
+          "turn": 11
+        },
+        {
+          "kind": "capture",
+          "objective": "froeschwiller",
+          "side": 1,
+          "turn": 15
+        }
+      ],
+      "scores": [
+        31.1975609756098,
+        65.0278787878788
+      ],
+      "Prussian_score_margin": 33.830317812269,
+      "verdict": "minor_win",
+      "native_assertions": 1869,
+      "elapsed_ms_shared_CPU": 576889,
+      "French_choose_ms": 140325,
+      "French_decisions": 448,
+      "French_choose_median_ms": 194.0,
+      "French_choose_max_ms": 1686,
+      "guns": [
+        {
+          "id": "art_fr_Pellé0",
+          "shot_turns": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            19,
+            20
+          ],
+          "shots": 17,
+          "survived": true,
+          "final_strength": 244,
+          "max_silent_turns_including_setup": 1
+        },
+        {
+          "id": "art_fr_Raoult0",
+          "shot_turns": [
+            3,
+            5,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            17
+          ],
+          "shots": 10,
+          "survived": true,
+          "final_strength": 20,
+          "max_silent_turns_including_setup": 3
+        }
+      ],
+      "formation_orders": 11,
+      "entrenchment_orders": 17,
+      "unused_ap_quarters": 775
+    },
+    "V83_Hard_10pct": {
+      "starting_hash": "e489653e5670e015468126ec47931290399f33c89d11e625a0eff1b889f1c68f",
+      "French_rifle_shots": 174,
+      "French_cannon_shots": 36,
+      "French_rifle_direct_losses": 3909,
+      "French_cannon_direct_losses": 1217,
+      "casualties": [
+        4894,
+        5828
+      ],
+      "prisoners": [
+        0,
+        0
+      ],
+      "remaining": [
+        11606,
+        18772
+      ],
+      "French_assaults": 0,
+      "living_French_batteries": 2,
+      "living_French_HQ": 2,
+      "final_objectives": {
+        "elsasshausen": 0,
+        "froeschwiller": 0,
+        "niederwald": 0
+      },
+      "captures": [],
+      "scores": [
+        84.7382113821138,
+        5.93212121212121
+      ],
+      "Prussian_score_margin": 78.8060901699926,
+      "verdict": "minor_loss",
+      "native_assertions": 1759,
+      "elapsed_ms_shared_CPU": 502345,
+      "French_choose_ms": 97408,
+      "French_decisions": 322,
+      "French_choose_median_ms": 148.0,
+      "French_choose_max_ms": 1957,
+      "guns": [
+        {
+          "id": "art_fr_Pellé0",
+          "shot_turns": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "shots": 19,
+          "survived": true,
+          "final_strength": 250,
+          "max_silent_turns_including_setup": 1
+        },
+        {
+          "id": "art_fr_Raoult0",
+          "shot_turns": [
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            20
+          ],
+          "shots": 17,
+          "survived": true,
+          "final_strength": 236,
+          "max_silent_turns_including_setup": 1
+        }
+      ],
+      "formation_orders": 11,
+      "entrenchment_orders": 14,
+      "unused_ap_quarters": 1827
+    }
+  },
+  "full_battle_95units": false,
+  "physical_Android_test": false,
+  "limits": [
+    "One seed in one synthetic sector does not establish a general victory probability against a human.",
+    "The final V83 run supersedes a completed preliminary V83 run, which is not included in this comparison.",
+    "Timings were measured with shared CPU resources and are not an Android performance benchmark.",
+    "More fire actions alone are not a sufficient measure of defensive quality; objective retention and own losses must be considered."
+  ]
+}

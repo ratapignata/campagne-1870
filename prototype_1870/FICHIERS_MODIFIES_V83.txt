@@ -1,0 +1,23 @@
+# Fichiers V83
+
+Fichiers de fonctionnement existants modifiés :
+- project.godot : version et nom V83.
+- export_presets.cfg : version 0.8.83, code Android 30, nom et chemin de livraison.
+- war_engine/ai/tactical_ai.gd : sélection FrenchHard83 uniquement pour la France Difficile.
+- war_engine/presentation/main.gd : titre et métadonnées/nom des exports V83.
+- packs/1870/fr.json : texte explicatif du Difficile V83 ; résistance annoncée inchangée.
+
+Quatre nouveaux modules de décision, avec UID :
+- war_engine/ai/french_hard_v83.gd : priorités françaises Difficile, héritage de V82.
+- war_engine/ai/french_defence_v83.gd : alerte anticipée de fermeture locale des sorties de Niederwald.
+- war_engine/ai/french_batteries_v83.gd : destination productive sûre et retour par étapes payées.
+- war_engine/ai/french_reserves_v83.gd : appui local des réserves et promotion des contre-attaques favorables.
+
+Tests nouveaux, avec UID :
+- tests/v43/test_v83_defence.gd : scénarios ciblés et résolution native des actions.
+- tests/v43/simulate_v83.gd : comparaison reproductible Normal/V82/V83 avec adversaire actif.
+- tests/results/v83 : résultats définitifs de suites, secteur synthétique et compilation.
+
+Documents : VERSION_V83.md, TESTS_V83.md, COMPARAISON_IA_V83.md, LIRE_MOI_V83.md, FICHIERS_MODIFIES_V83.txt.
+
+Moteur, scénario, armes, modules Normal, politiques prussiennes, règles, ressources graphiques et scènes BD existants conservés. Les métadonnées d’import historiques générées lors de la compilation ne sont pas ajoutées à cette modification.
