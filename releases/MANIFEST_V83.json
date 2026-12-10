@@ -1,0 +1,35 @@
+{
+  "version": "0.8.83",
+  "build_code": 30,
+  "branch": "v83-france-defence",
+  "source_commit": "cf472be29139771238b883ccd80311ef5968682c",
+  "base_commit": "ea889c62f1f64bb12d2e93465d685d238878ea71",
+  "normal": "V75 policy unchanged, French AI incoming fire0.95",
+  "hard": "French AI incoming fire0.90 unchanged, V83 planning improvements",
+  "graphics": "Graphisme12",
+  "intro": "BD2",
+  "checks": {
+    "suites": 56,
+    "unique_assertions": 8446,
+    "failures": 0
+  },
+  "cold_archive_assertions": 987,
+  "compatibility_V82_assertions": 1301,
+  "full_95unit_battle_run": false,
+  "sector_26unit_20turn_definitive_runs": 3,
+  "physical_android_test": false,
+  "sources_zip_entries": 2301,
+  "remote_publication_performed": false,
+  "files": [
+    {
+      "file": "1870_V83_Graphisme12_BD2.apk",
+      "bytes": 89598195,
+      "sha256": "e87c904fa47f7f6532295416189e2ec92953dce78c0a5d67636c52aa51dc6750"
+    },
+    {
+      "file": "1870_V83_Graphisme12_BD2_Sources.zip",
+      "bytes": 58052845,
+      "sha256": "229e160817474327f3ae79119ec64264227dd6d108cdcbac76e893f4d8140d72"
+    }
+  ]
+}
