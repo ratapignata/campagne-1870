@@ -27,3 +27,7 @@ Un manque d’import dans un script de test et deux comparaisons de coordonnées
 APK release **0.8.82/code 29**, compilé et signé avec le même paquet et certificat que V81. Structure ZIP, signature, alignement et présence des modules/paramètres dans le code compilé contrôlés. Données du scénario et texte français embarqués comparés exactement aux sources.
 
 Les mesures de secteur figurent dans COMPARAISON_IA_V82.md. Ce n’est pas une reproduction de la partie humaine ni une nouvelle bataille chronologique de 95 unités. Aucun test sur téléphone ou émulateur, aucune validation tactile physique. Aucun gain global de difficulté garanti pour toutes les parties.
+
+## Vérification des sources sans cache
+
+Archive ZIP extraite dans un dossier vierge, importée par Godot 4.5.1, puis tests de règles et de feu V82 exécutés : **955/955 assertions réussies**. Les fichiers de fonctionnement sont identiques aux sources figées ayant servi à compiler l’APK. Les fichiers de cache créés pour cette vérification restent hors archive.
