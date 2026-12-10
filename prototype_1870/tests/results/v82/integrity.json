@@ -1,0 +1,27 @@
+{
+  "baseline": "bf0647cb7dd1b3e3b3b1f6aa9a71cb464d736b80",
+  "modified_existing_runtime": [
+    "export_presets.cfg",
+    "packs/1870/fr.json",
+    "packs/1870/regimental_trial_v43.json",
+    "project.godot",
+    "war_engine/ai/tactical_ai.gd",
+    "war_engine/core/engine.gd",
+    "war_engine/presentation/main.gd"
+  ],
+  "unchanged_existing_runtime_files": 262,
+  "new_modules": [
+    "war_engine/ai/french_hard_v82.gd",
+    "war_engine/ai/french_screen_v82.gd"
+  ],
+  "French_Normal_V75_policy_modules_profiles_unchanged": true,
+  "Prussian_profiles_and_policies_preserved": true,
+  "graphics12_BD2_unchanged": true,
+  "scenario_changes_only": [
+    "French source [11,1] -> [5,0] on existing Reichshoffen road",
+    "V81 fingerprint migration with preserved20turn score denominator"
+  ],
+  "weapons_units_arrivals_terrain_roads_river_objectives_score_identical": true,
+  "fire_reduction": "French AI only, Normal5%,Hard10%",
+  "compiled_APK_new_policy_and_both_modifiers_verified": true
+}

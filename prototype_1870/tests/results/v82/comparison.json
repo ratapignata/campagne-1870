@@ -1,0 +1,124 @@
+{
+  "protocol": "One paired seed929344/style1, synthetic26-unit original-stat sector, original map30x20, positions changed, all arrivalsT1;16500FR/24600PR;20turns;fixed active V75PrussianHard;both French policies use same V82 source[5,0], same Hard0.90 fire factor and identical native initial state. Tests isolate policy changes, not the complete V81-to-V82 rules/source change. Not a human replay or95-unit battle.",
+  "same_initial_state": true,
+  "policies": {
+    "V81_policy": {
+      "starting_hash": "e489653e5670e015468126ec47931290399f33c89d11e625a0eff1b889f1c68f",
+      "French_rifle_shots": 205,
+      "French_cannon_shots": 26,
+      "French_rifle_direct_losses": 5120,
+      "French_cannon_direct_losses": 1180,
+      "casualties": [
+        7197,
+        8445
+      ],
+      "prisoners": [
+        0,
+        0
+      ],
+      "remaining": [
+        9303,
+        16155
+      ],
+      "French_assaults": 0,
+      "living_French_batteries": 2,
+      "living_French_HQ": 2,
+      "final_objectives": {
+        "elsasshausen": 1,
+        "froeschwiller": 1,
+        "niederwald": 1
+      },
+      "captures": [
+        {
+          "kind": "capture",
+          "objective": "elsasshausen",
+          "side": 1,
+          "turn": 11
+        },
+        {
+          "kind": "capture",
+          "objective": "froeschwiller",
+          "side": 1,
+          "turn": 17
+        },
+        {
+          "kind": "capture",
+          "objective": "niederwald",
+          "side": 1,
+          "turn": 19
+        }
+      ],
+      "scores": [
+        21.1991869918699,
+        74.390303030303
+      ],
+      "Prussian_score_margin": 53.1911160384331,
+      "verdict": "minor_win",
+      "native_assertions": 1871,
+      "elapsed_ms_in_shared_test_environment": 476624,
+      "French_choose_ms": 151957,
+      "French_decisions": 457
+    },
+    "V82": {
+      "starting_hash": "e489653e5670e015468126ec47931290399f33c89d11e625a0eff1b889f1c68f",
+      "French_rifle_shots": 223,
+      "French_cannon_shots": 27,
+      "French_rifle_direct_losses": 5840,
+      "French_cannon_direct_losses": 1246,
+      "casualties": [
+        7173,
+        9263
+      ],
+      "prisoners": [
+        0,
+        0
+      ],
+      "remaining": [
+        9327,
+        15337
+      ],
+      "French_assaults": 0,
+      "living_French_batteries": 2,
+      "living_French_HQ": 2,
+      "final_objectives": {
+        "elsasshausen": 1,
+        "froeschwiller": 1,
+        "niederwald": 0
+      },
+      "captures": [
+        {
+          "kind": "capture",
+          "objective": "elsasshausen",
+          "side": 1,
+          "turn": 11
+        },
+        {
+          "kind": "capture",
+          "objective": "froeschwiller",
+          "side": 1,
+          "turn": 15
+        }
+      ],
+      "scores": [
+        31.1975609756098,
+        65.0278787878788
+      ],
+      "Prussian_score_margin": 33.830317812269,
+      "verdict": "minor_win",
+      "native_assertions": 1869,
+      "elapsed_ms_in_shared_test_environment": 449311,
+      "French_choose_ms": 113982,
+      "French_decisions": 448
+    }
+  },
+  "full_battle_95units": false,
+  "physical_Android_test": false,
+  "limits": [
+    "One sector and one seed do not guarantee improvement in every battle.",
+    "Cannon fire gains only one active shot in this sector.",
+    "Both batteries survive in both runs; no additional survival gain established here.",
+    "Froeschwiller falls two turns earlier while Niederwald is held to the end in V82.",
+    "Source and Hard resistance are controlled identically, so this comparison does not isolate the logistics-source relocation benefit.",
+    "Timing is indicative because simulations shared CPU resources with tests."
+  ]
+}
