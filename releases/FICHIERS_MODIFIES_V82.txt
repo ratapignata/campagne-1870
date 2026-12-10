@@ -1,0 +1,22 @@
+# Fichiers V82
+
+Fonctionnement modifié :
+- project.godot, export_presets.cfg : version 0.8.82, code Android 29 et fichiers V82.
+- war_engine/core/engine.gd : Normal français IA à 5 %, Difficile conservé à 10 %.
+- war_engine/ai/tactical_ai.gd : sélection FrenchHard82 pour la France Difficile.
+- packs/1870/regimental_trial_v43.json : source française [5,0], migration de l’empreinte V81.
+- packs/1870/fr.json : description de difficulté et aide.
+- war_engine/presentation/main.gd : version, nom d’export et code de build.
+
+Nouveaux modules :
+- war_engine/ai/french_hard_v82.gd : priorités de tir, protections, retraits/relèves, poursuite de l’occupation de Wœrth.
+- war_engine/ai/french_screen_v82.gd : écran vérifié contre les approches d’assaut observées.
+
+Tests :
+- Nouveaux test_v82_rules.gd, test_v82_fire.gd, simulate_v82.gd et replay_v82.gd, et UID associés.
+- Adaptés test_v4315.gd, test_v4316.gd, test_v702.gd, test_v704.gd, test_v79.gd, test_v80.gd, test_variant_b.gd : nouvelles décisions autorisées et séparation des règles testées.
+- Résultats finaux sous tests/results/v82.
+
+Documents : VERSION_V82.md, TESTS_V82.md, COMPARAISON_IA_V82.md, LIRE_MOI_V82.md et ce récapitulatif.
+
+Aucune ressource graphique, illustration BD, scène, terrain, route, rivière, caractéristique d’unité, coût, renfort, objectif ou coefficient de score modifié. Les politiques prussiennes et les modules du Normal V75 sont conservés.

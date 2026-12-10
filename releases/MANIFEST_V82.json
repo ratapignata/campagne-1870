@@ -1,0 +1,172 @@
+{
+  "version": "0.8.82",
+  "code": 29,
+  "branch": "v82-france-fire-supply",
+  "baseline_V81_10pct_commit": "bf0647cb7dd1b3e3b3b1f6aa9a71cb464d736b80",
+  "gameplay_commit": "02b901e14887facb1f80bd8542e3f565fd848f4f",
+  "source_commit": "5d585bbc8bcb80a58f9164e379dd55846c6762da",
+  "French_Normal": "Frozen V75 policy + requested5% fire resistance and relocated source",
+  "French_Hard": "V82 policy +10% fire resistance",
+  "French_supply_source": [
+    5,
+    0
+  ],
+  "source_location": "Existing road endpoint toward Reichshoffen; old[11,1] removed",
+  "graphics12_BD2": "Unchanged",
+  "apk": {
+    "file": "1870_V82_Graphisme12_BD2.apk",
+    "bytes": 89585175,
+    "sha256": "208ce1b265d37c680a5f97d118d222579ae8f624c5a8c32cd9e32ff1e08930d8",
+    "package": "org.woerth1870.prototype.graphics2dexp",
+    "version": "0.8.82",
+    "code": 29,
+    "export_mode": "release",
+    "same_certificate_as_graphisme12": true,
+    "android_device_tested": false,
+    "emulator_tested": false,
+    "apk_zip_valid": true,
+    "zipalign_valid": true
+  },
+  "sources": {
+    "file": "1870_V82_Graphisme12_BD2_Sources.zip",
+    "bytes": 57654389,
+    "sha256": "f8128d788af8f31233314eca0c407a4c95bab88600d479a0b831bf3c5469df5c",
+    "members": 1766,
+    "all_members_match_committed_files": true,
+    "runtime_matches_compiled_frozen_sources_and_cold_extraction": true,
+    "no_cache_compilation_temporary_or_personal_exports": true
+  },
+  "regression": {
+    "suites": 55,
+    "unique_assertions": 8414,
+    "final_failed_suites": 0,
+    "V81_save_compatibility_checks": 1278,
+    "note": "Final ready policy: paid combat formation when it preserves a volley; protected close contact; complete Wœrth garrison approach before opportunistic shots."
+  },
+  "cold_archive_checks": 955,
+  "V81_native_compatibility_checks": 1278,
+  "paired_sector_scope": "One paired seed929344/style1, synthetic26-unit original-stat sector, original map30x20, positions changed, all arrivalsT1;16500FR/24600PR;20turns;fixed active V75PrussianHard;both French policies use same V82 source[5,0], same Hard0.90 fire factor and identical native initial state. Tests isolate policy changes, not the complete V81-to-V82 rules/source change. Not a human replay or95-unit battle.",
+  "paired_sector_results": {
+    "V81_policy": {
+      "starting_hash": "e489653e5670e015468126ec47931290399f33c89d11e625a0eff1b889f1c68f",
+      "French_rifle_shots": 205,
+      "French_cannon_shots": 26,
+      "French_rifle_direct_losses": 5120,
+      "French_cannon_direct_losses": 1180,
+      "casualties": [
+        7197,
+        8445
+      ],
+      "prisoners": [
+        0,
+        0
+      ],
+      "remaining": [
+        9303,
+        16155
+      ],
+      "French_assaults": 0,
+      "living_French_batteries": 2,
+      "living_French_HQ": 2,
+      "final_objectives": {
+        "elsasshausen": 1,
+        "froeschwiller": 1,
+        "niederwald": 1
+      },
+      "captures": [
+        {
+          "kind": "capture",
+          "objective": "elsasshausen",
+          "side": 1,
+          "turn": 11
+        },
+        {
+          "kind": "capture",
+          "objective": "froeschwiller",
+          "side": 1,
+          "turn": 17
+        },
+        {
+          "kind": "capture",
+          "objective": "niederwald",
+          "side": 1,
+          "turn": 19
+        }
+      ],
+      "scores": [
+        21.1991869918699,
+        74.390303030303
+      ],
+      "Prussian_score_margin": 53.1911160384331,
+      "verdict": "minor_win",
+      "native_assertions": 1871,
+      "elapsed_ms_in_shared_test_environment": 476624,
+      "French_choose_ms": 151957,
+      "French_decisions": 457
+    },
+    "V82": {
+      "starting_hash": "e489653e5670e015468126ec47931290399f33c89d11e625a0eff1b889f1c68f",
+      "French_rifle_shots": 223,
+      "French_cannon_shots": 27,
+      "French_rifle_direct_losses": 5840,
+      "French_cannon_direct_losses": 1246,
+      "casualties": [
+        7173,
+        9263
+      ],
+      "prisoners": [
+        0,
+        0
+      ],
+      "remaining": [
+        9327,
+        15337
+      ],
+      "French_assaults": 0,
+      "living_French_batteries": 2,
+      "living_French_HQ": 2,
+      "final_objectives": {
+        "elsasshausen": 1,
+        "froeschwiller": 1,
+        "niederwald": 0
+      },
+      "captures": [
+        {
+          "kind": "capture",
+          "objective": "elsasshausen",
+          "side": 1,
+          "turn": 11
+        },
+        {
+          "kind": "capture",
+          "objective": "froeschwiller",
+          "side": 1,
+          "turn": 15
+        }
+      ],
+      "scores": [
+        31.1975609756098,
+        65.0278787878788
+      ],
+      "Prussian_score_margin": 33.830317812269,
+      "verdict": "minor_win",
+      "native_assertions": 1869,
+      "elapsed_ms_in_shared_test_environment": 449311,
+      "French_choose_ms": 113982,
+      "French_decisions": 448
+    }
+  },
+  "native_recorded_order_replay_checks": 1833,
+  "limits": [
+    "One sector and one seed do not guarantee improvement in every battle.",
+    "Cannon fire gains only one active shot in this sector.",
+    "Both batteries survive in both runs; no additional survival gain established here.",
+    "Froeschwiller falls two turns earlier while Niederwald is held to the end in V82.",
+    "Source and Hard resistance are controlled identically, so this comparison does not isolate the logistics-source relocation benefit.",
+    "Timing is indicative because simulations shared CPU resources with tests."
+  ],
+  "Android_device_tested": false,
+  "Android_emulator_tested": false,
+  "new_95_unit_complete_battle_tested": false,
+  "remote_publication_performed": false
+}
