@@ -1,0 +1,25 @@
+# Fichiers modifiés V84
+
+Fonctionnement existant :
+- project.godot : nom/version V84.
+- export_presets.cfg : export Android 0.8.84, code 31, nom/chemin de livraison.
+- war_engine/core/engine.gd : seuls facteurs de tir reçus France IA Normal 0,90 / Difficile 0,80.
+- war_engine/ai/tactical_ai.gd : contrôleur France Difficile V84.
+- war_engine/presentation/main.gd : titre et métadonnées/export V84.
+- packs/1870/fr.json : libellés Normal 10 %, Difficile 20 % et aide de version.
+
+Nouveaux modules avec UID :
+- war_engine/ai/french_hard_v84.gd : ordre des priorités et validation de l’ordre final de batterie.
+- war_engine/ai/french_defence_v84.gd : ancre saine, pression de feu observée et écran avant d’approcher une batterie.
+- war_engine/ai/french_positions_v84.gd : relève, soutien, seconde ligne et contre-attaque locale.
+
+Tests :
+- tests/v43/test_v84_defence.gd (+ UID) : 44 assertions et exécution native des actions.
+- tests/v43/simulate_v84_full.gd (+ UID) : pilote reproductible de bataille chronologique complète.
+- tests/v43/test_v82_rules.gd : attentes adaptées aux facteurs approuvés.
+- tests/v43/test_v701.gd : escorte en avant pour le cas de mise en place sous commandement limité ; assertions de budget conservées.
+- tests/results/v84/ : sorties finales de suites, deux batailles complètes générées par l’IA, états finaux, contrôles de compilation/intégrité et empreintes.
+
+Documents : VERSION_V84.md, TESTS_V84.md, COMPARAISON_IA_V84.md, LIRE_MOI_V84.md, FICHIERS_MODIFIES_V84.txt ; copies dans releases/, APK, ZIP complet, manifeste et SHA256.
+
+Scénario, terrain, source de ravitaillement, positions/arrivées, armes, règles de mêlée/réaction/isolement, modules Normal/prussiens, illustrations, animations et ressources Graphisme 12/BD 2 existants conservés.

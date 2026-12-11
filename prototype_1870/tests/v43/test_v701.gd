@@ -35,7 +35,9 @@ func _initialize():
  var before_double=phase(old_double,old);var after_double=phase(double,bot())
  print("DOUBLE SCREEN V70=",before_double," V70.1=",after_double)
  check(after_double>before_double,"two native infantry moves can open a genuinely usable gun lane in the same phase")
- e=small(["art_fr_Pellé0","fr_7","pru_36"],[[10,5],[11,6],[10,13]])
+ # V84 keeps the escort ahead of the projected gun; this case still tests
+ # the unchanged three-PA movement/deployment/firing budget.
+ e=small(["art_fr_Pellé0","fr_7","pru_36"],[[10,5],[11,8],[10,13]])
  e.state.units[0].turn_ap_limit=12;e.state.units[0].ap=12
  check(not e.state.units[0].command_ok and e.state.units[0].supply_ok,"setup fixture has native three-PA command penalty")
  brain=bot();action=brain.choose(observed(e));print("RESERVED SETUP ",JSON.stringify(action))

@@ -1,0 +1,34 @@
+[
+  {
+    "version": "v83",
+    "exit": 0,
+    "diagnostic_lines": [
+      "Loading resource: res://.godot/imported/gold_disabled.svg-a1595006bde6867c0d2f2fed43ca86aWARNING: ObjectDB instances leaked at exit (run with --verbose for details).",
+      "ERROR: 2 resources still in use at exit.",
+      "Leaked instance: AudioStreamPlaybackOggVorbis:9223372095608587551",
+      "Leaked instance: OggPacketSequencePlayback:9223372095625364771",
+      "Leaked instance: OggPacketSequence:9223372095558255975 - Resource path: res://assets/sounds/slow_world.ogg::OggPacketSequence_54mm4",
+      "Leaked instance: AudioStreamOggVorbis:9223372095575033206 - Resource path: res://assets/sounds/slow_world.ogg",
+      "Hint: Leaked instances typically happen when nodes are removed from the scene tree (with `remove_child()`) but not freed (with `free()` or `queue_free()`).",
+      "Resource still in use: res://assets/sounds/slow_world.ogg::OggPacketSequence_54mm4 (OggPacketSequence)",
+      "Resource still in use: res://assets/sounds/slow_world.ogg (AudioStreamOggVorbis)",
+      "Orphan StringName: Master (static: 0, total: 3)"
+    ]
+  },
+  {
+    "version": "v84",
+    "exit": 0,
+    "diagnostic_lines": [
+      "Loading resource: res://.godot/imported/gold_disabled.svg-a1595006bde6867c0d2f2fed43ca86aWARNING: ObjectDB instances leaked at exit (run with --verbose for details).",
+      "ERROR: 2 resources still in use at exit.",
+      "Leaked instance: AudioStreamPlaybackOggVorbis:9223372097034650911",
+      "Leaked instance: OggPacketSequencePlayback:9223372097051428131",
+      "Leaked instance: AudioStreamOggVorbis:9223372097001096549 - Resource path: res://assets/sounds/slow_world.ogg",
+      "Leaked instance: OggPacketSequence:9223372096984319335 - Resource path: res://assets/sounds/slow_world.ogg::OggPacketSequence_54mm4",
+      "Hint: Leaked instances typically happen when nodes are removed from the scene tree (with `remove_child()`) but not freed (with `free()` or `queue_free()`).",
+      "Resource still in use: res://assets/sounds/slow_world.ogg::OggPacketSequence_54mm4 (OggPacketSequence)",
+      "Resource still in use: res://assets/sounds/slow_world.ogg (AudioStreamOggVorbis)",
+      "Orphan StringName: Master (static: 0, total: 3)"
+    ]
+  }
+]

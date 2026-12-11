@@ -1,0 +1,37 @@
+[
+  {
+    "test": "v43/test_v82_rules",
+    "exit": 0,
+    "passed": true,
+    "seconds": 1.507,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV82 EXPECTED SHOT LOSSES before=44355 after=35489 ratio=0.80011272686281\nV82 FIRE RESISTANCE 924/924\n"
+  },
+  {
+    "test": "v43/test_v82_fire",
+    "exit": 0,
+    "passed": true,
+    "seconds": 4.595,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV82 FOUR HEX WEAK { \"kind\": \"fire\", \"unit\": \"fr_9\", \"target\": \"pru_36\" }\nV82 WEAK GUN { \"kind\": \"fire\", \"unit\": \"art_fr_Pell\u00e90\", \"target\": \"pru_36\" }\nV82 GUN DEFENCE { \"kind\": \"limber\", \"unit\": \"art_fr_Pell\u00e90\", \"path\": [160, 129] }\nV82 ACTUAL SCREEN { \"kind\": \"move\", \"unit\": \"fr_9\", \"path\": [129, 159, 190] }\nV82 SOURCE AND FIRE 31/31\n"
+  },
+  {
+    "test": "v43/test_v83_defence",
+    "exit": 0,
+    "passed": true,
+    "seconds": 3.999,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV83 DEFENSIVE COORDINATION 33/33\n"
+  },
+  {
+    "test": "v43/test_v84_defence",
+    "exit": 0,
+    "passed": true,
+    "seconds": 5.645,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV84 DEFENCE AND RELIEF 44/44\n"
+  },
+  {
+    "test": "v43/test_v701",
+    "exit": 0,
+    "passed": true,
+    "seconds": 6.859,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nMASKED BATTERY V70=0 V70.1=1\nDOUBLE SCREEN V70=0 V70.1=1\nRESERVED SETUP {\"kind\":\"move\",\"path\":[160,190,220],\"unit\":\"art_fr_Pell\u00e90\"}\nV70.1 ARTILLERY 42/42\n"
+  }
+]

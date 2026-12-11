@@ -1,0 +1,97 @@
+extends SceneTree
+const Rules=preload("res://war_engine/core/engine.gd")
+const AI=preload("res://war_engine/ai/tactical_ai.gd")
+const Planning=preload("res://war_engine/ai/planning_engine.gd")
+const Store=preload("res://war_engine/platform/save_store.gd")
+var checks=0
+var failures=0
+func check(ok: bool,label: String):
+ checks+=1
+ if not ok:failures+=1;printerr("FAIL ",label)
+func dispatch(e,a: Dictionary) -> bool:
+ var n=e.unit_index(str(a.get("unit","")))
+ match a.kind:
+  "end":e.end_side();return true
+  "move":return e.move(n,a.path) in ["moved","capture","discovered"]
+  "fire":return e.fire(n,e.unit_index(a.target)).status=="ok"
+  "assault":return e.assault(n,e.unit_index(a.target)).status=="ok"
+  "formation":return e.change_formation(n,a.formation)
+  "rally":return e.rally(n)
+  "rest":return e.rest(n)
+  "entrench":return e.entrench(n)
+  "deploy","limber":return e.toggle_deployment(n)
+ return false
+func guns(e) -> Array:
+ var view=e.observation(0);var p=Planning.new(view.pack,view.state);var out=[]
+ for n in range(p.state.units.size()):
+  var u=p.state.units[n]
+  if int(u.side)!=0 or not p.artillery(n):continue
+  var active=[]
+  for j in range(p.state.units.size()):
+   if p.fire_status(n,j)=="ok":active.append(p.state.units[j].id)
+  var deployed=bool(u.deployed);var ap=int(u.ap);var done=bool(u.done)
+  u.deployed=true;u.ap=p.max_ap(n);u.done=false
+  var potential=[]
+  for j in range(p.state.units.size()):
+   if p.fire_status(n,j)=="ok":potential.append(p.state.units[j].id)
+  u.deployed=deployed;u.ap=ap;u.done=done
+  out.append({"id":u.id,"cell":u.cell,"ap_quarters":ap,"deployed":deployed,"done":done,"strength":u.strength,"morale":u.morale,"ammo":u.ammo_level,"command":u.get("command_ok",true),"supply":u.get("supply_ok",true),"legal_current_targets":active,"future_deployed_targets":potential,"legality_reason":"fire_available" if not active.is_empty() else "no_AP_or_inactive" if ap<int(p.weapon(n).ap) or done else "needs_deployment" if not deployed else "no_native_legal_visible_target"})
+ return out
+func save_report(report: Dictionary,out: String):
+ report.checks=checks;report.failures=failures
+ var f=FileAccess.open(out,FileAccess.WRITE);f.store_string(JSON.stringify(report));f.close()
+func _initialize():
+ var args=OS.get_cmdline_user_args();var label=args[0];var out=args[1];var seed_value=int(args[2]);var mode=str(args[3]) if args.size()>3 else "hard"
+ var raw=FileAccess.get_file_as_string("res://packs/1870/regimental_trial_v43.json");var pack=JSON.parse_string(raw)
+ var e=Rules.new(pack);e.new_game(1,mode);e.state.seed=seed_value;e.state.ai_style=1
+ var profiles=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles.json"));var french=AI.new();var prussian=AI.new();french.profiles=profiles;prussian.profiles=profiles
+ check(e.state.units.size()==95 and e.initial_force(1)==95000 and e.initial_force(0)==45550,"original full scenario, all95 units and95000 Prussians")
+ check(e.battle_turn_limit()==20 and e.validate(e.state),"native20turn initial state valid")
+ var report={"label":label,"runtime_version":Engine.get_version_info().string,"application_version":ProjectSettings.get_setting("application/config/version"),"mode":mode,"seed":seed_value,"style":1,"units":95,"initial_forces":[e.initial_force(0),e.initial_force(1)],"starting_hash":JSON.stringify(e.state).sha256_text(),"pack_hash":raw.sha256_text(),"French_fire_received_factor":e.french_fire_received_factor(),"protocol":"Full chronological original95unit scenario fromT1 throughT20, native map, positions, reinforcements, logistics, fog and combat. Both sides use the actual tactical_ai controller with sanitized observations; active PrussianHard. Fixed seed/style, no human-order replay, no synthetic setup. Each native action, state and immutable observation checked. Reports at phase boundaries. Gun targets are native legality diagnoses, not invented AI intentions.","actions":[],"phases":[],"complete":false}
+ var clock=Time.get_ticks_msec()
+ while not e.state.finished and int(e.state.turn)<=20 and failures==0:
+  var side=int(e.state.side);var turn=int(e.state.turn);var start=e.state.events.size();var orders={};var phase_clock=Time.get_ticks_msec();var end=false;var start_guns=guns(e) if side==0 else [];var end_guns=[];var chosen_ms=0;var used={};var inactive_with_fire=[]
+  for step in range(600):
+   var view=e.observation(side);var before=view.duplicate(true);var stamp=Time.get_ticks_msec();var a=french.choose(view) if side==0 else prussian.choose(view);var ms=Time.get_ticks_msec()-stamp;chosen_ms+=ms
+   report.actions.append({"turn":turn,"side":side,"action":a,"ms":ms})
+   if step%20==0:print("FULL95 ",label," T",turn,"/",side," #",step," ",a.kind," ",ms,"ms")
+   check(view==before,"observation immutable")
+   if a.kind=="end":
+    if side==0:end_guns=guns(e)
+    var unused=0
+    for n in range(e.state.units.size()):
+     var u=e.state.units[n]
+     if int(u.side)!=side or not e.alive(n):continue
+     unused+=int(u.ap)
+     for j in range(e.state.units.size()):
+      if e.fire_status(n,j)=="ok":inactive_with_fire.append(u.id);break
+    orders.unused_ap_quarters=unused
+   else:used[a.unit]=true
+   check(dispatch(e,a) and e.validate(e.state),"native order "+JSON.stringify(a))
+   orders[a.kind]=int(orders.get(a.kind,0))+1
+   if a.kind=="end" or failures>0:end=a.kind=="end";break
+  check(end,"phase completes below600actions")
+  var rifle=0;var cannon=0;var rifle_losses=0;var cannon_losses=0
+  for k in range(start,e.state.events.size()):
+   var ev=e.state.events[k]
+   if ev.kind!="fire" or int(ev.side)!=side:continue
+   if ev.cannon:cannon+=1;cannon_losses+=int(ev.loss)
+   elif not e.headquarters(ev.shooter) and not e.cavalry(ev.shooter):rifle+=1;rifle_losses+=int(ev.loss)
+  var remaining=[0,0];var arrived=[0,0];var live_guns=0;var live_hq=0;var dug=0
+  for n in range(e.state.units.size()):
+   var u=e.state.units[n];remaining[int(u.side)]+=int(u.strength)
+   if not u.pending:arrived[int(u.side)]+=1
+   if int(u.side)==0 and e.alive(n):
+    if e.artillery(n):live_guns+=1
+    if e.headquarters(n):live_hq+=1
+    if u.get("entrenched",false):dug+=1
+  report.phases.append({"turn":turn,"side":side,"orders":orders,"rifle":rifle,"cannon":cannon,"rifle_losses":rifle_losses,"cannon_losses":cannon_losses,"losses":[e.losses(0),e.losses(1)],"prisoners":[e.prisoners(0),e.prisoners(1)],"remaining":remaining,"arrived":arrived,"living_French_guns":live_guns,"living_French_HQ":live_hq,"French_entrenched":dug,"objectives":e.state.objective_owners.duplicate(),"used_units":used.size(),"guns_start":start_guns,"guns_end":end_guns,"legal_fire_unused_at_end":inactive_with_fire,"choose_ms":chosen_ms,"phase_ms":Time.get_ticks_msec()-phase_clock})
+  if side==1 and turn in [1,10,20]:
+   var store=Store.new("user://full95_checkpoint.json",raw.sha256_text());var restored=Rules.new(pack)
+   check(store.save_game(e) and store.load_game(restored),"full battle checkpoint save/load")
+   check(JSON.parse_string(JSON.stringify(e.state))==JSON.parse_string(JSON.stringify(restored.state)),"checkpoint full state preserved")
+   check(e.result_for(1)==restored.result_for(1),"checkpoint score preserved")
+  save_report(report,out);print("FULL95 PHASE ",label," ",turn,"/",side," rifle=",rifle," gun=",cannon," losses=",report.phases[-1].losses," objectives=",e.state.objective_owners)
+ report.complete=failures==0 and e.state.finished and report.phases.size()==40;report.finished=e.state.finished;report.elapsed_ms=Time.get_ticks_msec()-clock;report.result=e.result_for(1);report.history=e.state.battle_history
+ check(report.complete,"complete chronological20turn40phase95unit battle")
+ save_report(report,out);var f=FileAccess.open(out+".state.json",FileAccess.WRITE);f.store_string(JSON.stringify(e.state));f.close();print("FULL95 COMPLETE ",label," ",checks-failures,"/",checks);quit(1 if failures else 0)
