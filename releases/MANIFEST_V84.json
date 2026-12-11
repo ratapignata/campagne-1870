@@ -1,0 +1,37 @@
+{
+  "version": "0.8.84",
+  "android_code": 31,
+  "source_commit": "3f6410092d21b93d253be75822fc22a356cf6eeb",
+  "base_V83_commit": "99c187d54f843652b834bcc2fc48c462d1495472",
+  "branch": "v84-france-defence",
+  "Godot": "4.5.1 stable official",
+  "graphics": 12,
+  "intro_BD": 2,
+  "French_AI_incoming_fire_reduction": {
+    "normal": 0.1,
+    "hard": 0.2
+  },
+  "normal_policy": "V75 unchanged",
+  "scenario_pack_sha256": "6c26381aaa947eb75651c7560892acae92d32cd6e96231e83f551d8c87571f8a",
+  "artifacts": {
+    "1870_V84_Graphisme12_BD2.apk": {
+      "bytes": 89611030,
+      "sha256": "2391404e50ff7fac31837944bc372ae905ce65e5cbdb801c72a3d2474edbb9d8"
+    },
+    "1870_V84_Graphisme12_BD2_Sources.zip": {
+      "bytes": 58208554,
+      "sha256": "53ff2cac89a3ba86e9079c4f7082143014069a6ed96d31a255b533b5147a0de1"
+    }
+  },
+  "source_files_in_archive": 2333,
+  "cache_and_compiled_files_in_sources": false,
+  "regression_suites": 57,
+  "unique_regression_assertions": 8491,
+  "full_original95unit_20turn_battles_completed": 2,
+  "full_battles_failures": 0,
+  "cold_source_assertions": 1074,
+  "V83_save_compatibility_assertions": 1284,
+  "physical_Android_test": false,
+  "emulator_test": false,
+  "compiled_core_AI_scripts_identical_to_full_battle_runtime": 59
+}
