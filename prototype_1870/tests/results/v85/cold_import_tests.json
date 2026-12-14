@@ -1,0 +1,58 @@
+[
+  {
+    "test": "v43/test_v82_rules",
+    "exit": 0,
+    "passed": true,
+    "seconds": 1.746,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV82 EXPECTED SHOT LOSSES before=44355 after=35489 ratio=0.80011272686281\nV82 FIRE RESISTANCE 924/924\n"
+  },
+  {
+    "test": "v43/test_v82_fire",
+    "exit": 0,
+    "passed": true,
+    "seconds": 5.144,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV82 FOUR HEX WEAK { \"kind\": \"fire\", \"unit\": \"fr_9\", \"target\": \"pru_36\" }\nV82 WEAK GUN { \"kind\": \"fire\", \"unit\": \"art_fr_Pell\u00e90\", \"target\": \"pru_36\" }\nV82 GUN DEFENCE { \"kind\": \"limber\", \"unit\": \"art_fr_Pell\u00e90\", \"path\": [160, 129] }\nV82 ACTUAL SCREEN { \"kind\": \"move\", \"unit\": \"fr_9\", \"path\": [129, 159, 190] }\nV82 SOURCE AND FIRE 31/31\n"
+  },
+  {
+    "test": "v43/test_v85_defence",
+    "exit": 0,
+    "passed": true,
+    "seconds": 4.29,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV85 GARRISON FIRE AND CORRIDORS 35/35\n"
+  },
+  {
+    "test": "v43/test_v4316",
+    "exit": 0,
+    "passed": true,
+    "seconds": 41.659,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nPOCKET {\"kind\":\"fire\",\"target\":\"pru_36\",\"unit\":\"fr_10\"} -> {\"kind\":\"fire\",\"target\":\"pru_36\",\"unit\":\"fr_10\"} origin risk 6.5\nFRONTAL {\"kind\":\"fire\",\"target\":\"pru_36\",\"unit\":\"fr_10\"}\nGUN {\"kind\":\"fire\",\"target\":\"pru_36\",\"unit\":\"art_fr_Pell\u00e90\"} -> {\"kind\":\"limber\",\"path\":[198,197,226,225],\"unit\":\"art_fr_Pell\u00e90\"}\nHQ {\"kind\":\"move\",\"path\":[198,197],\"unit\":\"qg_fr_Pell\u00e9\"}\nREAR GUARD {\"kind\":\"move\",\"path\":[162,132,102],\"unit\":\"fr_8\"}\nV43.16 DEFENCE 57/57\n"
+  },
+  {
+    "test": "v43/test_v75",
+    "exit": 0,
+    "passed": true,
+    "seconds": 18.616,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV75 PREPARED FRENCH DEFENCE 99/99\n"
+  },
+  {
+    "test": "v43/test_v84_defence",
+    "exit": 0,
+    "passed": true,
+    "seconds": 7.122,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV84 DEFENCE AND RELIEF 43/43\n"
+  },
+  {
+    "test": "v43/test_v77_batteries",
+    "exit": 0,
+    "passed": true,
+    "seconds": 5.08,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV77 BATTERY FIRE 25/25\n"
+  },
+  {
+    "test": "v43/test_v78_relief",
+    "exit": 0,
+    "passed": true,
+    "seconds": 4.75,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nRELIEF RESERVE { \"kind\": \"move\", \"unit\": \"fr_9\", \"path\": [130, 131, 161] }\nRELIEF RETIRE { \"kind\": \"move\", \"unit\": \"fr_8\", \"path\": [161, 160] }\nRELIEF ENTER { \"kind\": \"move\", \"unit\": \"fr_9\", \"path\": [130, 131, 161] }\nV78 GARRISON RELIEF 20/20\n"
+  }
+]

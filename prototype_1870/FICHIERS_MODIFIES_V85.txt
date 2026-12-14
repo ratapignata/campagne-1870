@@ -1,0 +1,14 @@
+# Fichiers V85
+
+Fonctionnement existant : project.godot (version), export_presets.cfg (version/code/nom), war_engine/presentation/main.gd (titre/export version), packs/1870/fr.json (Hard/aide, Normal inchangé), war_engine/ai/tactical_ai.gd (sélecteur FrenchHard85 uniquement).
+
+Nouveaux modules avec UID :
+- war_engine/ai/french_hard_v85.gd : priorités de décision, contrôle du départ de Wœrth et continuation de salve après mouvement.
+- war_engine/ai/french_woerth_v85.gd : occupation, prévision de remplacement cohérente et exceptions de retrait nécessaire.
+- war_engine/ai/french_defence_v85.gd : alerte de corridor plus précoce, conservation du point majeur sain et prévision de risque des canons.
+
+Tests : tests/v43/test_v85_defence.gd et simulate_v85_full.gd, avec UID ; tests/results/v85 (résultats finaux, aucune sauvegarde personnelle).
+
+Documents : VERSION_V85.md, TESTS_V85.md, COMPARAISON_IA_V85.md, LIRE_MOI_V85.md, FICHIERS_MODIFIES_V85.txt, copies dans releases, APK, ZIP, manifeste et SHA256.
+
+Aucun fichier de moteur, règles, scénario, armes, effectifs/renforts, Normal, IA prussienne ou ressources Graphisme 12/BD 2 existants modifié. Les anciennes suites de tests restent inchangées.
