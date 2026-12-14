@@ -1,0 +1,41 @@
+{
+  "version": "0.8.85",
+  "android_code": 32,
+  "source_commit": "05b6a3c7d0f27cf96a6a5bfcd3e6eb4c289e1653",
+  "base_V84_commit": "12510d0cd8d42fde2b39981b51af0f0d7021d631",
+  "branch": "v85-france-defence",
+  "Godot": "4.5.1 stable official",
+  "graphics": 12,
+  "intro_BD": 2,
+  "French_AI_incoming_fire_reduction": {
+    "normal": 0.1,
+    "hard": 0.2
+  },
+  "Normal_V84_fully_unchanged": true,
+  "normal_policy": "V75 unchanged",
+  "native_core_rules_entirely_unchanged": true,
+  "scenario_pack_sha256": "6c26381aaa947eb75651c7560892acae92d32cd6e96231e83f551d8c87571f8a",
+  "artifacts": {
+    "1870_V85_Graphisme12_BD2.apk": {
+      "bytes": 89623859,
+      "sha256": "4eabca560e3eff97bc3b11f609c990a7daedc6d771d8223ffd0f6f7ad8e9366d"
+    },
+    "1870_V85_Graphisme12_BD2_Sources.zip": {
+      "bytes": 58358713,
+      "sha256": "3043932012a7b270a3504536126eeb2ffd5cab5c764d66e169de1c038d4503aa"
+    }
+  },
+  "source_files_in_archive": 2361,
+  "cache_and_compiled_files_in_sources": false,
+  "regression_suites": 58,
+  "unique_regression_assertions": 8525,
+  "new_complete_original95unit_20turn_battles_executed": 1,
+  "completed_original95unit_battles_compared": 2,
+  "reference_V84_previously_executed": true,
+  "full_V85_battle_failures": 0,
+  "cold_source_assertions": 1234,
+  "V84_save_compatibility_assertions": 1358,
+  "physical_Android_test": false,
+  "emulator_test": false,
+  "compiled_core_AI_scripts_identical_to_full_battle_runtime": 62
+}
