@@ -1,0 +1,17 @@
+# Fichiers V86
+
+Fonctionnement existant :
+- project.godot : version 0.8.86.
+- export_presets.cfg : version/code33/nom de livraison.
+- war_engine/presentation/main.gd : titre et métadonnées d’export V86/code33.
+- packs/1870/fr.json : aide et informations Normal15%/Hard25%, nouvelles priorités.
+- war_engine/ai/tactical_ai.gd : sélection FrenchHard86 seulement côté France Difficile.
+- war_engine/core/engine.gd : UNIQUE ligne des facteurs français0.85/0.75.
+
+Nouveaux modules, avec UID : french_hard_v86.gd et french_tactics_v86.gd dans war_engine/ai. Réserve majeure et feu prioritaires, retranchement payé, contre local, cavalerie contre batterie avec approche et nouvelle validation après déplacement, maintien des sécurités V85.
+
+Tests : nouveaux test_v86_defence.gd et simulate_v86_full.gd avec UID ; attentes de protection actualisées dans tests V82/V84/V85 ; priorité de préparation actualisée dans V79/V82 ; nettoyage audio du seul test_ui.gd. Aucun contrôle supprimé. tests/results/v86 contient uniquement les preuves automatisées publiques.
+
+Documents : README.md actualisé pour identifier la version livrée ; VERSION_V86.md, TESTS_V86.md, COMPARAISON_IA_V86.md, LIRE_MOI_V86.md, FICHIERS_MODIFIES_V86.txt ; copies dans releases, APK, ZIP, manifeste et SHA256.
+
+Autres fichiers existants des combats, coûts, cartes, effectifs/renforts, Normal/Prusse, Graphisme12 et BD2 conservés. Pas de changement audio en production ni de nouvelle sauvegarde personnelle publiée.

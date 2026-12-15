@@ -1,0 +1,65 @@
+[
+  {
+    "test": "v43/test_v82_rules",
+    "exit": 0,
+    "passed": true,
+    "seconds": 1.835,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV82 EXPECTED SHOT LOSSES before=44355 after=33275 ratio=0.75019727200992\nV82 FIRE RESISTANCE 924/924\n"
+  },
+  {
+    "test": "v43/test_v86_defence",
+    "exit": 0,
+    "passed": true,
+    "seconds": 3.904,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV86 PREPARED FIRE AND BATTERY CHARGES 29/29\n"
+  },
+  {
+    "test": "v43/test_v75",
+    "exit": 0,
+    "passed": true,
+    "seconds": 16.036,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV75 PREPARED FRENCH DEFENCE 99/99\n"
+  },
+  {
+    "test": "v43/test_v70",
+    "exit": 0,
+    "passed": true,
+    "seconds": 5.669,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV70 ARTILLERY/NORMAL 26/26\n"
+  },
+  {
+    "test": "v43/test_v85_defence",
+    "exit": 0,
+    "passed": true,
+    "seconds": 3.736,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV85 GARRISON FIRE AND CORRIDORS 35/35\n"
+  },
+  {
+    "test": "intro_bd/test_resume_direct",
+    "exit": 0,
+    "passed": true,
+    "seconds": 2.515,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nDIRECT RESUME 9/9\n"
+  },
+  {
+    "test": "v43/test_v82_fire",
+    "exit": 0,
+    "passed": true,
+    "seconds": 5.48,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV82 FOUR HEX WEAK { \"kind\": \"fire\", \"unit\": \"fr_9\", \"target\": \"pru_36\" }\nV82 WEAK GUN { \"kind\": \"fire\", \"unit\": \"art_fr_Pell\u00e90\", \"target\": \"pru_36\" }\nV82 GUN DEFENCE { \"kind\": \"limber\", \"unit\": \"art_fr_Pell\u00e90\", \"path\": [160, 129] }\nV82 ACTUAL SCREEN { \"kind\": \"move\", \"unit\": \"fr_9\", \"path\": [129, 159, 190] }\nV82 SOURCE AND FIRE 31/31\n"
+  },
+  {
+    "test": "v43/test_ui",
+    "exit": 0,
+    "passed": false,
+    "seconds": 4.573,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV43 UI 30/30\nWARNING: ObjectDB instances leaked at exit (run with --verbose for details).\n     at: cleanup (core/object/object.cpp:2514)\nERROR: 2 resources still in use at exit (run with --verbose for details).\n   at: clear (core/io/resource.cpp:795)\n"
+  },
+  {
+    "test": "v43/test_v4317_rules",
+    "exit": 0,
+    "passed": true,
+    "seconds": 3.418,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV43.17 RULES 126/126\n"
+  }
+]

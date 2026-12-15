@@ -1,15 +1,16 @@
-# 1870 : Frœschwiller-Wœrth — V43.15
+# 1870 : Frœschwiller-Wœrth — V86 d’essai
 
-Prototype Android, Godot 4.5.1. L’IA française Difficile prépare sa défense par secteurs, utilise le couvert, conserve des réserves et contre-attaque les objectifs perdus quand le rapport de forces est favorable. L’ossature prussienne V43.14 et le mode Normal sont conservés.
+Projet Android Godot 4.5.1, avec Graphisme 12 et BD 2. Ouvrir `project.godot` pour importer le projet complet. Le SDK Android, le JDK et les modèles d’export sont des outils externes.
 
-- [Changements V43.15](VERSION_0843_15.md)
-- [Tests réellement exécutés](TESTS_V43_15.md)
-- [Référence tactique et décisions utilisateur](REFERENCE_IA_V43.md)
+France jouée par l’IA : protection contre les tirs reçus de **15 % en Normal** et **25 % en Difficile**. Le Normal conserve sa politique V75. Les nouveautés de réserve, préparation des bois/villages, priorités de feu et charges favorables contre les batteries observées concernent le Difficile. Politiques prussiennes conservées.
 
-Pour affronter la nouvelle défense, choisir **Prussiens / Difficile**. Installer l’APK comme mise à jour sans désinstaller l’application pour conserver les sauvegardes.
+- [Changements et sauvegardes](VERSION_V86.md)
+- [Tests réellement exécutés et limites](TESTS_V86.md)
+- [Bataille complète et comparaison V85/V86](COMPARAISON_IA_V86.md)
+- [Installation et téléchargements](LIRE_MOI_V86.md)
 
-95 000 Allemands / 50 unités, 20 tours, charge 2 PA, variante B 0,90, score 60/20/20. Objectifs actuels : Frœschwiller 3, Wœrth 2, Niederwald 1 ; les anciennes parties conservent leur disposition. Coûts, règles de combat, ripostes, liaisons, renforts et animations inchangés. Aucun bouton TIRER ni nouveau bonus militaire.
+Les résultats mesurés et les compromis sont détaillés dans le rapport ; une défense globalement supérieure n’est pas garantie par les nouveaux réglages. Installer l’APK comme mise à jour sans désinstaller pour conserver les sauvegardes. Une partie nouvelle est conseillée pour évaluer la version.
 
-Toucher **Cmd.** ou **Ravit.** sur la fiche d’une unité pour comprendre ses liaisons. À la fin de la partie, ouvrir **Rapport détaillé de bataille** sur l’écran de résultat.
+Charge 2 PA, Chassepot 4 / Dreyse 2 hexagones, 20 tours, score 60/20/20, objectifs Frœschwiller 3 / Wœrth 2 / Niederwald 1, carte 30 × 20 et renforts conservés. Aucun bouton TIRER. Les anciennes archives et versions sont préservées.
 
-APK compilé et signé dans l’environnement cloud. Aucun essai physique Android.
+APK compilé et signé ; aucun essai physique Android ou émulateur réalisé. Avertissement hérité de deux ressources Ogg encore possible à la fermeture forcée.

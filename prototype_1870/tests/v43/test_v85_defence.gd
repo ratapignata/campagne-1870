@@ -79,6 +79,6 @@ func _initialize():
  var links=Links.strict_report(e,1,Links.strict_networks(e,0));check(links.supply_ok and not links.encircled,"retreated wood formation retains a native viable supply route")
  e.state.units[0].encircled=true;p=prepare85(e)
  check(W85.escape_required(p.e,p.d,0),"occupation preference never prohibits escape from actual reported enclosure")
- check(is_equal_approx(e.french_fire_received_factor(),0.80),"Hard resistance remains twenty percent")
- e.state.ai_difficulty="medium";check(is_equal_approx(e.french_fire_received_factor(),0.90),"Normal resistance remains ten percent")
+ check(is_equal_approx(e.french_fire_received_factor(),0.75),"Hard resistance remains twenty-five percent")
+ e.state.ai_difficulty="medium";check(is_equal_approx(e.french_fire_received_factor(),0.85),"Normal resistance remains fifteen percent")
  print("V85 GARRISON FIRE AND CORRIDORS ",checks-failures,"/",checks);quit(1 if failures else 0)

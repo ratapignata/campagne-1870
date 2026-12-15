@@ -1,0 +1,9 @@
+{
+  "suites": 9,
+  "functional_checks_passed": 1309,
+  "strict_suites_passed": 8,
+  "known_audio_warning_suites": [
+    "v43/test_ui"
+  ],
+  "audio_warning": "Inherited two Ogg resources still in use at forced shutdown; UI30/30 pass, not resolved in production; full original logs retained."
+}

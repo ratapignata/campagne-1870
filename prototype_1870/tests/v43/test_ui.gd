@@ -9,6 +9,14 @@ func check(ok:bool,what:String):
  if not ok:failures+=1;printerr("FAIL ",what)
 func scene():
  var game=load("res://main.tscn").instantiate();root.add_child(game);game.ai_enabled=false;game.music_player.stop();game.sound_enabled=false;return game
+func dispose(game):
+ # This fixture starts/stops several real scenes. Release the disabled audio
+ # streams before queueing deletion, then allow the audio server to finish.
+ game.playing=false
+ for player in [game.music_player,game.sound_player,game.reaction_player,game.assault_player]:
+  player.stop();player.stream=null
+ game.queue_free();await process_frame
+ await create_timer(0.05).timeout
 func _initialize():call_deferred("run")
 func run():
  root.size=Vector2i(1280,720);var game=scene()
@@ -34,7 +42,7 @@ func run():
   game.map._process(game.map.combat_duration*0.4);check(sounds[-1]==[not cannon,true],"unchanged defensive reaction animation and sound")
   game.map._process(2.0);check(not game.map.busy(),"animation ends normally")
  check(sounds.size()==4,"one shot and one reaction sound each")
- game.playing=false;game.queue_free();await process_frame
+ await dispose(game)
  # Force an old preference and a physical V42 save, then exercise the real application restart migration.
  var old_raw=FileAccess.get_file_as_string("res://packs/1870/regimental_trial_v42_lot8.json");var old=Rules.new(JSON.parse_string(old_raw));old.new_game(1,"hard");old.state.seed=187037;old.end_side();old.end_side()
  var old_store=Store.new("user://save_v42_lot8.json",old_raw.sha256_text());check(old_store.save_game(old),"physical V42 Lot 8 save created")
@@ -46,7 +54,7 @@ func run():
  check(game.has_save and game.active_scenario()=="v43" and game.engine.state.ai_difficulty=="hard" and game.engine.state.human_side==1,"actual startup upgrades V42 to V43 with camp and difficulty preserved")
  check(same_persisted_state(game.engine.state,old.state),"actual migration preserves all saved state")
  check(FileAccess.get_file_as_string(old_store.path)==prior,"V42 save remains byte-identical")
- game.playing=false;game.queue_free();await process_frame
+ await dispose(game)
  # Older Lot 8 APK saves with the label-only fingerprint are already supported by V42.
  var migrations=JSON.parse_string(old_raw).get("save_migrations",{})
  for prior_hash in migrations:
@@ -61,7 +69,7 @@ func run():
   game=scene()
   check(game.has_save and game.active_scenario()=="v43" and same_persisted_state(game.engine.state,old.state),"startup also imports already-supported label-only Lot 8 save")
   check(FileAccess.get_file_as_string(older_store.path)==preserved,"pre-label source save unchanged")
-  game.playing=false;game.queue_free();await process_frame
+  await dispose(game)
  var f=FileAccess.open("user://ui_v43_report.json",FileAccess.WRITE);f.store_string(JSON.stringify({"checks":checks,"failures":failures},"\t"));f.close()
  print("V43 UI ",checks-failures,"/",checks);quit(1 if failures else 0)
 
