@@ -1,0 +1,16 @@
+V87 — base V86 complète, branche v87-prepared-fire
+
+Fonctionnement existant (5 fichiers) :
+- project.godot : version/titre 0.8.87.
+- export_presets.cfg : version 0.8.87, code34, nom du fichier Android.
+- war_engine/presentation/main.gd : titre, préfixe et métadonnées d’export V87/code34.
+- packs/1870/fr.json : description des priorités françaises Difficile ; Normal15/Hard25 conservés.
+- war_engine/ai/tactical_ai.gd : sélection FrenchHard87 pour la seule France Difficile.
+
+3 nouveaux modules war_engine/ai avec UID : french_hard_v87.gd, french_defence_v87.gd, french_positions_v87.gd. Préparation et maintien des postes, stabilité des batteries viables, relèves et sécurités conservées. Aucun fichier du moteur modifié.
+
+Tests : test_v87_defence.gd, simulate_v87_full.gd et replay_v87_reference.gd, avec UID. Les anciens tests sont conservés sans changement d’assertion. Les preuves automatisées publiques figurent dans tests/results/v87 ; aucun nouvel export personnel publié.
+
+Documentation : README.md actualisé ; VERSION_V87.md, TESTS_V87.md, COMPARAISON_IA_V87.md, LIRE_MOI_V87.md et ce récapitulatif. Copies dans releases avec APK, ZIP, manifeste et SHA256.
+
+Moteur, coûts, effets de terrain, carte, effectifs/renforts, Normal/Prusse, Graphisme12 et BD2 conservés.

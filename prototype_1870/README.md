@@ -1,16 +1,14 @@
-# 1870 : Frœschwiller-Wœrth — V86 d’essai
+# 1870 : Frœschwiller-Wœrth — V87
 
-Projet Android Godot 4.5.1, avec Graphisme 12 et BD 2. Ouvrir `project.godot` pour importer le projet complet. Le SDK Android, le JDK et les modèles d’export sont des outils externes.
+Projet Android Godot 4.5.1, Graphisme 12 et BD 2. Ouvrir `project.godot` pour importer le projet complet.
 
-France jouée par l’IA : protection contre les tirs reçus de **15 % en Normal** et **25 % en Difficile**. Le Normal conserve sa politique V75. Les nouveautés de réserve, préparation des bois/villages, priorités de feu et charges favorables contre les batteries observées concernent le Difficile. Politiques prussiennes conservées.
+France IA : **Normal 15 % / Difficile 25 % de protection au tir**, inchangés par rapport à V86. Le Normal conserve sa politique V75. La France Difficile prépare ses postes en bois/village plus tôt et conserve ses positions retranchées et batteries viables, tout en gardant les sorties urgentes et charges favorables contre les canons observés.
 
-- [Changements et sauvegardes](VERSION_V86.md)
-- [Tests réellement exécutés et limites](TESTS_V86.md)
-- [Bataille complète et comparaison V85/V86](COMPARAISON_IA_V86.md)
-- [Installation et téléchargements](LIRE_MOI_V86.md)
+- [Changements](VERSION_V87.md)
+- [Tests et limites](TESTS_V87.md)
+- [Comparaison de bataille complète V86/V87](COMPARAISON_IA_V87.md)
+- [Installation et téléchargements](LIRE_MOI_V87.md)
 
-Les résultats mesurés et les compromis sont détaillés dans le rapport ; une défense globalement supérieure n’est pas garantie par les nouveaux réglages. Installer l’APK comme mise à jour sans désinstaller pour conserver les sauvegardes. Une partie nouvelle est conseillée pour évaluer la version.
+Charge 2 PA, Chassepot4/Dreyse2, 20 tours, score60/20/20, objectifs Frœschwiller3/Wœrth2/Niederwald1 et renforts conservés. Aucun bouton TIRER. Les résultats mesurés et compromis figurent dans le rapport ; une amélioration générale ne se déduit pas de la seule présence de nouvelles priorités.
 
-Charge 2 PA, Chassepot 4 / Dreyse 2 hexagones, 20 tours, score 60/20/20, objectifs Frœschwiller 3 / Wœrth 2 / Niederwald 1, carte 30 × 20 et renforts conservés. Aucun bouton TIRER. Les anciennes archives et versions sont préservées.
-
-APK compilé et signé ; aucun essai physique Android ou émulateur réalisé. Avertissement hérité de deux ressources Ogg encore possible à la fermeture forcée.
+APK compilé et signé ; aucun essai physique sur téléphone ou émulateur réalisé. Avertissement audio hérité encore possible à la fermeture des tests UI. Les versions antérieures sont préservées.

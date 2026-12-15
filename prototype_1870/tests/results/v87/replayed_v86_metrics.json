@@ -1,0 +1,198 @@
+{
+	"checks": 4875,
+	"failures": 0,
+	"gun_move_orders_with_native_fire_at_start": 15,
+	"infantry_entrench_terrains": {
+		"cultivated": 6,
+		"forest": 24,
+		"plain": 19,
+		"village": 4
+	},
+	"new_AI_decisions": false,
+	"phases": [
+		{
+			"infantry_dug_before_end": {
+				"forest": 0,
+				"total": 3,
+				"village": 0
+			},
+			"turn": 1
+		},
+		{
+			"infantry_dug_before_end": {
+				"forest": 1,
+				"total": 5,
+				"village": 1
+			},
+			"turn": 2
+		},
+		{
+			"infantry_dug_before_end": {
+				"forest": 3,
+				"total": 9,
+				"village": 3
+			},
+			"turn": 3
+		},
+		{
+			"infantry_dug_before_end": {
+				"forest": 5,
+				"total": 12,
+				"village": 2
+			},
+			"turn": 4
+		},
+		{
+			"infantry_dug_before_end": {
+				"forest": 2,
+				"total": 10,
+				"village": 2
+			},
+			"turn": 5
+		},
+		{
+			"infantry_dug_before_end": {
+				"forest": 3,
+				"total": 14,
+				"village": 2
+			},
+			"turn": 6
+		},
+		{
+			"infantry_dug_before_end": {
+				"forest": 1,
+				"total": 8,
+				"village": 1
+			},
+			"turn": 7
+		},
+		{
+			"infantry_dug_before_end": {
+				"forest": 2,
+				"total": 10,
+				"village": 1
+			},
+			"turn": 8
+		},
+		{
+			"infantry_dug_before_end": {
+				"forest": 2,
+				"total": 8,
+				"village": 1
+			},
+			"turn": 9
+		},
+		{
+			"infantry_dug_before_end": {
+				"forest": 1,
+				"total": 8,
+				"village": 1
+			},
+			"turn": 10
+		},
+		{
+			"infantry_dug_before_end": {
+				"forest": 0,
+				"total": 3,
+				"village": 1
+			},
+			"turn": 11
+		},
+		{
+			"infantry_dug_before_end": {
+				"forest": 2,
+				"total": 3,
+				"village": 1
+			},
+			"turn": 12
+		},
+		{
+			"infantry_dug_before_end": {
+				"forest": 1,
+				"total": 2,
+				"village": 1
+			},
+			"turn": 13
+		},
+		{
+			"infantry_dug_before_end": {
+				"forest": 2,
+				"total": 3,
+				"village": 0
+			},
+			"turn": 14
+		},
+		{
+			"infantry_dug_before_end": {
+				"forest": 2,
+				"total": 3,
+				"village": 0
+			},
+			"turn": 15
+		},
+		{
+			"infantry_dug_before_end": {
+				"forest": 4,
+				"total": 5,
+				"village": 0
+			},
+			"turn": 16
+		},
+		{
+			"infantry_dug_before_end": {
+				"forest": 2,
+				"total": 2,
+				"village": 0
+			},
+			"turn": 17
+		},
+		{
+			"infantry_dug_before_end": {
+				"forest": 3,
+				"total": 3,
+				"village": 0
+			},
+			"turn": 18
+		},
+		{
+			"infantry_dug_before_end": {
+				"forest": 4,
+				"total": 5,
+				"village": 0
+			},
+			"turn": 19
+		},
+		{
+			"infantry_dug_before_end": {
+				"forest": 2,
+				"total": 3,
+				"village": 0
+			},
+			"turn": 20
+		}
+	],
+	"recorded_order_replay_only": true,
+	"result": {
+		"level": "major_win",
+		"loss_advantage": 0.351052885781963,
+		"margin": 70.3543910489726,
+		"parts": [
+			[
+				0.0,
+				8.33333333333333,
+				3.79957894736842
+			],
+			[
+				60.0,
+				11.6666666666667,
+				10.8206366630077
+			]
+		],
+		"reason": "major",
+		"totals": [
+			12.1329122807018,
+			82.4873033296743
+		],
+		"winner": 1
+	}
+}
