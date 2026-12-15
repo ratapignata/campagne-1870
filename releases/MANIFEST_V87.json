@@ -1,0 +1,58 @@
+{
+  "version": "0.8.87",
+  "android_code": 34,
+  "source_commit": "ef8c84c2a5cde3a20e47170a6e655eb5fa3e2d9d",
+  "base_V86_commit": "3c74d3a77c5c10dcc52bf6360a7431267df71151",
+  "branch": "v87-prepared-fire",
+  "Godot": "4.5.1 stable official",
+  "graphics": 12,
+  "intro_BD": 2,
+  "French_AI_incoming_fire_reduction": {
+    "normal": 0.15,
+    "hard": 0.25
+  },
+  "Normal_V86_policy_and_protection_unchanged": true,
+  "normal_policy": "V75 unchanged",
+  "native_core_and_fire_protection_unchanged": true,
+  "scenario_pack_sha256": "6c26381aaa947eb75651c7560892acae92d32cd6e96231e83f551d8c87571f8a",
+  "artifacts": {
+    "1870_V87_Graphisme12_BD2.apk": {
+      "bytes": 89641150,
+      "sha256": "144880df2d023ff26a83667fce7d542b27fceb2f1925cf6f204084999f5810de"
+    },
+    "1870_V87_Graphisme12_BD2_Sources.zip": {
+      "bytes": 58817161,
+      "sha256": "5326ff76755e9bcc962a28926f86dc35a7048e93cbf6633cbbec30a8498e2dcf"
+    }
+  },
+  "source_files_in_archive": 2427,
+  "cache_and_compiled_files_in_sources": false,
+  "regression_suites": 60,
+  "unique_regression_assertions": 8581,
+  "functional_regression_failures": 0,
+  "strict_regression_suites_passed": 59,
+  "new_complete_original95unit_20turn_battles_executed": 3,
+  "new_V87_full_AI_battles": 2,
+  "new_V86_full_AI_controls": 1,
+  "archived_V86_full_AI_references": 1,
+  "completed_original95unit_battles_compared": 4,
+  "fixed_seeds": [
+    769233,
+    769234
+  ],
+  "reference_V86_previously_executed": true,
+  "full_V87_battle_failures": 0,
+  "cold_source_assertions": 1346,
+  "cold_strict_suites_passed": 10,
+  "cold_UI_functional_checks_passed": true,
+  "UI_audio_shutdown_warning_known": true,
+  "recorded_V86_order_replay_checks": 4875,
+  "native_checkpoint_roundtrips_in_new_full_battle": [
+    1,
+    10,
+    20
+  ],
+  "physical_Android_test": false,
+  "emulator_test": false,
+  "compiled_core_AI_scripts_identical_to_full_battle_runtime": 67
+}
