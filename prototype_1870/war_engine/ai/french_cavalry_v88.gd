@@ -3,22 +3,31 @@ const Support=preload("res://war_engine/core/support.gd")
 const Sector=preload("res://war_engine/ai/french_sector_plan.gd")
 const Fire=preload("res://war_engine/ai/french_fire_plan.gd")
 
+static func reserves(e,d) -> Array:
+ var candidates=[]
+ for n in d.origin_links:
+  var u=e.state.units[n];var at=e.unit_cell(u)
+  if not e.cavalry(n) or u.morale!="stable" or not u.get("command_ok",true) or not u.get("supply_ok",true) or not e.objective_at(at).is_empty():continue
+  if float(u.strength)<float(u.initial_strength)*(1.0-float(e.pack.rules.morale.major_losses)) or d.needs_withdrawal(e,n,at):continue
+  candidates.append(n)
+ # Stable roster priority, shared by ALL targets. Moving toward one gun or
+ # spending the reserve's AP must not recruit a third regiment on another axis.
+ candidates.sort_custom(func(a,b):return int(e.state.units[a].initial_strength)>int(e.state.units[b].initial_strength) if int(e.state.units[a].initial_strength)!=int(e.state.units[b].initial_strength) else str(e.state.units[a].id)<str(e.state.units[b].id))
+ return candidates.slice(0,2)
+
 static func stage(e,d) -> Dictionary:
- var anchors=[]
+ var sector=-1
+ for point in d.goals:
+  if str(point.id)=="niederwald" and e.objective_owner(point)==int(e.state.side):sector=e.objective_cell(point)
+ if sector<0:return {}
+ var selected=reserves(e,d);var anchors=[]
  for j in d.threats:
-  if e.artillery(j) and not e.state.units[j].deployed:anchors.append({"pos":e.unit_cell(e.state.units[j]),"battery":true})
+  if e.artillery(j) and not e.state.units[j].deployed and e.distance(e.unit_cell(e.state.units[j]),sector)<=int(e.weapon(j).range):anchors.append({"pos":e.unit_cell(e.state.units[j]),"battery":true})
  if anchors.is_empty():
-  for point in d.goals:
-   if str(point.id)=="niederwald" and e.objective_owner(point)==int(e.state.side):anchors.append({"pos":e.objective_cell(point),"battery":false})
+  anchors.append({"pos":sector,"battery":false})
  var best={};var value=-INF
  for target in anchors:
-  var candidates=[]
-  for n in d.origin_links:
-   var u=e.state.units[n];var at=e.unit_cell(u)
-   if e.cavalry(n) and u.morale=="stable" and u.get("command_ok",true) and u.get("supply_ok",true) and e.objective_at(at).is_empty():candidates.append(n)
-  candidates.sort_custom(func(a,b):return e.distance(int(d.origin_links[a].pos),int(target.pos))<e.distance(int(d.origin_links[b].pos),int(target.pos)))
-  # Only two mobile reserves per observed axis, not every mounted regiment.
-  for n in candidates.slice(0,2):
+  for n in selected:
    var u=e.state.units[n];var start=e.unit_cell(u)
    if not e.can_act(n) or int(u.ap)<e.assault_cost(n) or d.needs_withdrawal(e,n,start):continue
    var before=e.distance(start,int(target.pos));var desired=3 if target.battery else 2
