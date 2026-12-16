@@ -1,0 +1,455 @@
+{
+  "protocol": "Native first-candidate V88 benchmark first-turn recorded orders, used only to recreate the pre-T2 reserve-diversion regression. Not personal player data.",
+  "pack_hash": "6c26381aaa947eb75651c7560892acae92d32cd6e96231e83f551d8c87571f8a",
+  "seed": 769233,
+  "style": 1,
+  "actions": [
+    {
+      "formation": "line",
+      "kind": "formation",
+      "unit": "fr_2"
+    },
+    {
+      "kind": "move",
+      "path": [
+        126,
+        95
+      ],
+      "unit": "fr_2"
+    },
+    {
+      "kind": "entrench",
+      "unit": "fr_2"
+    },
+    {
+      "kind": "move",
+      "path": [
+        162,
+        192,
+        222,
+        223,
+        253,
+        284,
+        314,
+        344,
+        313
+      ],
+      "unit": "fr_9"
+    },
+    {
+      "kind": "move",
+      "path": [
+        314,
+        344,
+        313
+      ],
+      "unit": "fr_9"
+    },
+    {
+      "kind": "move",
+      "path": [
+        133,
+        134,
+        135,
+        166,
+        167
+      ],
+      "unit": "fr_10"
+    },
+    {
+      "kind": "entrench",
+      "unit": "fr_7"
+    },
+    {
+      "kind": "entrench",
+      "unit": "fr_6"
+    },
+    {
+      "kind": "move",
+      "path": [
+        157,
+        187,
+        218,
+        219,
+        250
+      ],
+      "unit": "fr_4"
+    },
+    {
+      "kind": "move",
+      "path": [
+        101,
+        102,
+        73
+      ],
+      "unit": "qg_fr_Pellé"
+    },
+    {
+      "formation": "line",
+      "kind": "formation",
+      "unit": "fr_3"
+    },
+    {
+      "formation": "line",
+      "kind": "formation",
+      "unit": "fr_1"
+    },
+    {
+      "formation": "line",
+      "kind": "formation",
+      "unit": "fr_5"
+    },
+    {
+      "formation": "line",
+      "kind": "formation",
+      "unit": "fr_8"
+    },
+    {
+      "formation": "line",
+      "kind": "formation",
+      "unit": "fr_7"
+    },
+    {
+      "formation": "line",
+      "kind": "formation",
+      "unit": "fr_6"
+    },
+    {
+      "kind": "move",
+      "path": [
+        96,
+        66,
+        37
+      ],
+      "unit": "qg_fr_Ducrot"
+    },
+    {
+      "kind": "entrench",
+      "unit": "qg_fr_Ducrot"
+    },
+    {
+      "kind": "move",
+      "path": [
+        156,
+        125,
+        95,
+        96
+      ],
+      "unit": "art_fr_Ducrot0"
+    },
+    {
+      "kind": "move",
+      "path": [
+        127,
+        128,
+        99,
+        130,
+        101
+      ],
+      "unit": "fr_1"
+    },
+    {
+      "kind": "move",
+      "path": [
+        97,
+        128,
+        99,
+        130
+      ],
+      "unit": "fr_3"
+    },
+    {
+      "kind": "move",
+      "path": [
+        128,
+        99,
+        130,
+        101,
+        132,
+        133
+      ],
+      "unit": "fr_5"
+    },
+    {
+      "kind": "move",
+      "path": [
+        102,
+        103,
+        134,
+        135
+      ],
+      "unit": "fr_8"
+    },
+    {
+      "kind": "end"
+    },
+    {
+      "kind": "deploy",
+      "unit": "art_pr_Sandrart0"
+    },
+    {
+      "kind": "fire",
+      "target": "fr_4",
+      "unit": "art_pr_Sandrart0"
+    },
+    {
+      "kind": "move",
+      "path": [
+        467,
+        468,
+        439,
+        440,
+        441,
+        442,
+        412,
+        382,
+        351,
+        350,
+        319,
+        318
+      ],
+      "unit": "pru_55"
+    },
+    {
+      "kind": "move",
+      "path": [
+        429,
+        460,
+        431,
+        432,
+        433,
+        464,
+        465,
+        496,
+        467,
+        468,
+        439,
+        440,
+        441
+      ],
+      "unit": "pru_54"
+    },
+    {
+      "kind": "move",
+      "path": [
+        496,
+        465,
+        464,
+        433,
+        432,
+        402,
+        372,
+        343
+      ],
+      "unit": "pru_43"
+    },
+    {
+      "kind": "move",
+      "path": [
+        491,
+        461,
+        431,
+        432,
+        433
+      ],
+      "unit": "art_pr_Sandrart1"
+    },
+    {
+      "kind": "move",
+      "path": [
+        495,
+        496,
+        497
+      ],
+      "unit": "art_pr_Schmidt0"
+    },
+    {
+      "kind": "deploy",
+      "unit": "art_pr_Schmidt0"
+    },
+    {
+      "kind": "fire",
+      "target": "fr_9",
+      "unit": "art_pr_Schmidt0"
+    },
+    {
+      "kind": "deploy",
+      "unit": "art_pr_Sandrart1"
+    },
+    {
+      "kind": "move",
+      "path": [
+        489,
+        520,
+        521,
+        552
+      ],
+      "unit": "qg_pr_Sandrart"
+    },
+    {
+      "kind": "move",
+      "path": [
+        437,
+        467
+      ],
+      "unit": "art_pr_Schmidt1"
+    },
+    {
+      "kind": "deploy",
+      "unit": "art_pr_Schmidt1"
+    },
+    {
+      "kind": "fire",
+      "target": "fr_9",
+      "unit": "art_pr_Schmidt1"
+    },
+    {
+      "kind": "move",
+      "path": [
+        435,
+        465,
+        495,
+        526
+      ],
+      "unit": "qg_pr_Schmidt"
+    },
+    {
+      "kind": "move",
+      "path": [
+        466,
+        435,
+        434,
+        404
+      ],
+      "unit": "pru_40"
+    },
+    {
+      "formation": "line",
+      "kind": "formation",
+      "unit": "pru_38"
+    },
+    {
+      "formation": "line",
+      "kind": "formation",
+      "unit": "pru_42"
+    },
+    {
+      "kind": "move",
+      "path": [
+        490,
+        461,
+        431,
+        432,
+        402,
+        372,
+        343,
+        374
+      ],
+      "unit": "pru_39"
+    },
+    {
+      "kind": "move",
+      "path": [
+        552,
+        522
+      ],
+      "unit": "qg_pr_Sandrart"
+    },
+    {
+      "kind": "move",
+      "path": [
+        465,
+        435,
+        405,
+        375,
+        345
+      ],
+      "unit": "pru_41"
+    },
+    {
+      "kind": "move",
+      "path": [
+        526,
+        496
+      ],
+      "unit": "qg_pr_Schmidt"
+    },
+    {
+      "kind": "move",
+      "path": [
+        436,
+        406,
+        375
+      ],
+      "unit": "pru_42"
+    },
+    {
+      "kind": "move",
+      "path": [
+        496,
+        495
+      ],
+      "unit": "qg_pr_Schmidt"
+    },
+    {
+      "kind": "move",
+      "path": [
+        460,
+        431,
+        432,
+        402,
+        372,
+        343,
+        374
+      ],
+      "unit": "pru_36"
+    },
+    {
+      "kind": "move",
+      "path": [
+        430,
+        431,
+        432,
+        402
+      ],
+      "unit": "pru_38"
+    },
+    {
+      "formation": "skirmish",
+      "kind": "formation",
+      "unit": "pru_38"
+    },
+    {
+      "formation": "skirmish",
+      "kind": "formation",
+      "unit": "pru_42"
+    },
+    {
+      "kind": "move",
+      "path": [
+        459,
+        460,
+        431,
+        432,
+        402,
+        371
+      ],
+      "unit": "pru_37"
+    },
+    {
+      "kind": "move",
+      "path": [
+        461,
+        431,
+        432,
+        402,
+        372,
+        341
+      ],
+      "unit": "pru_52"
+    },
+    {
+      "kind": "end"
+    }
+  ]
+}
