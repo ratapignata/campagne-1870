@@ -1,0 +1,15 @@
+V88 — base V87 cec7e6216a1fdd137a77c479931ac299e4646c5b
+Branche v88-french-corridors
+
+5 fichiers existants de fonctionnement :
+project.godot — version/titre 0.8.88.
+export_presets.cfg — version Android 0.8.88/code35, nom du fichier.
+war_engine/presentation/main.gd — titre et métadonnées d’export V88/code35.
+war_engine/ai/tactical_ai.gd — sélection FrenchHard88 pour la seule France Difficile.
+packs/1870/fr.json — description des priorités Difficile.
+
+5 modules ajoutés, avec UID : french_hard_v88.gd, french_defence_v88.gd, french_corridors_v88.gd, french_posts_v88.gd, french_cavalry_v88.gd.
+Tests/pilotes ajoutés : tests/v43/test_v88_defence.gd, simulate_v88_full.gd, probe_v88_save.gd, test_v88_interception.gd, simulate_v88_pincer.gd, test_v88_woerth_reserve.gd et fixtures/v88_reserve_prefix.json ; UID disponibles. Les tests antérieurs ne sont pas modifiés.
+Preuves : tests/results/v88, mesures de simulations d’IA et validations publiques ; aucun nouvel export personnel publié.
+Documents : README.md, VERSION_V88.md, TESTS_V88.md, COMPARAISON_IA_V88.md, LIRE_MOI_V88.md et ce récapitulatif. Copies dans releases, avec APK/ZIP/manifeste/SHA256.
+Moteur complet, ripostes, coûts, commandement/ravitaillement/isolement/reddition, Normal/Prusse, scénario/carte/effectifs/renforts, Graphisme12 et BD2 conservés.

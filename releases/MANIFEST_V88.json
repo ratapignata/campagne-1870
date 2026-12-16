@@ -1,0 +1,76 @@
+{
+  "version": "0.8.88",
+  "android_code": 35,
+  "source_commit": "697aa6201c61edb896198374d25b2bcdc1f11d74",
+  "base_V87_commit": "cec7e6216a1fdd137a77c479931ac299e4646c5b",
+  "branch": "v88-french-corridors",
+  "Godot": "4.5.1 stable official",
+  "graphics": 12,
+  "intro_BD": 2,
+  "French_AI_incoming_fire_reduction": {
+    "normal": 0.15,
+    "hard": 0.25
+  },
+  "Normal_V75_policy_and_protection_unchanged": true,
+  "native_core_and_Prussian_policies_unchanged": true,
+  "scenario_pack_sha256": "6c26381aaa947eb75651c7560892acae92d32cd6e96231e83f551d8c87571f8a",
+  "source_files_in_archive": 2477,
+  "artifacts": {
+    "1870_V88_Graphisme12_BD2.apk": {
+      "bytes": 89662539,
+      "sha256": "af204bc0c092343f9c385f00ebc2a4d438b85630a8bdee39696668d99010c13d"
+    },
+    "1870_V88_Graphisme12_BD2_Sources.zip": {
+      "bytes": 59162925,
+      "sha256": "2b17fefb71c43abb85c7bbbc74735bf066bb1112a9f3409c9b14de6ea9d46c89"
+    }
+  },
+  "regression": {
+    "suites": 63,
+    "functional_assertions": 8709,
+    "functional_passed": 8709,
+    "functional_failures": 0,
+    "strict_suites_passed": 62,
+    "inherited_UI_audio_warning": true,
+    "UI_functional_passed": 30,
+    "interception_14_and_reserve_74_included": true,
+    "repeated_checks_not_added": true,
+    "audio_shutdown_warning_known_from_prior_runs": true,
+    "frozen_sources_sha256": "342b074fb715a71acab60bf075e42d148a4532acb7c45a8cb5fd7c6f484ffcb7",
+    "digest_encoding": "SHA256 of compact sorted JSON of frozen relative-path/SHA256 map"
+  },
+  "cold_import": {
+    "suites": 12,
+    "functional_assertions": 2905,
+    "functional_passed": 2905,
+    "functional_failures": 0,
+    "strict_suites_passed": 11,
+    "inherited_UI_audio_warning": true,
+    "audio_shutdown_warning_known_from_prior_runs": true,
+    "frozen_runtime_files_matched": 183,
+    "frozen_sources_sha256": "342b074fb715a71acab60bf075e42d148a4532acb7c45a8cb5fd7c6f484ffcb7",
+    "digest_encoding": "SHA256 of compact sorted JSON of frozen relative-path/SHA256 map"
+  },
+  "new_complete_original95unit_20turn_AI_battles_executed": 3,
+  "new_V88_full_AI_battles": 2,
+  "new_V87_full_AI_controls": 1,
+  "archived_V87_full_AI_references": 1,
+  "completed_battles_compared": 4,
+  "seeds": [
+    769233,
+    769234
+  ],
+  "styles": [
+    1,
+    0
+  ],
+  "full_V88_battle_failures": 0,
+  "interception_checks_in_main_regression": 14,
+  "reserve_prefix_checks_in_main_regression": 74,
+  "synthetic_sector_phases_per_policy": 16,
+  "synthetic_sector_counted_as_full_battle": false,
+  "compiled_core_AI_scripts_identical_to_full_battle_runtime": 72,
+  "physical_Android_test": false,
+  "emulator_test": false,
+  "personal_export_published": false
+}
