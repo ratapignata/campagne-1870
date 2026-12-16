@@ -1,0 +1,86 @@
+[
+  {
+    "test": "v43/test_v88_defence",
+    "exit": 0,
+    "passed": true,
+    "seconds": 3.548,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV88 CORRIDORS POSTS AND MOUNTED RESERVE 39/39\n"
+  },
+  {
+    "test": "v43/test_v88_interception",
+    "exit": 0,
+    "passed": true,
+    "seconds": 2.4,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV88 STAGED GUN INTERCEPTION 14/14\n"
+  },
+  {
+    "test": "v43/test_v88_woerth_reserve",
+    "exit": 0,
+    "passed": true,
+    "seconds": 17.172,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV88 WOERTH RELIEF RESERVE 74/74\n"
+  },
+  {
+    "test": "v43/test_v76_normal",
+    "exit": 0,
+    "passed": true,
+    "seconds": 13.247,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV76 NORMAL V75 118/118\n"
+  },
+  {
+    "test": "v43/test_adjacent_reinforcements",
+    "exit": 0,
+    "passed": true,
+    "seconds": 6.1,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV43.1 ADJACENT REINFORCEMENTS 32/32\n"
+  },
+  {
+    "test": "v43_export/test_export",
+    "exit": 0,
+    "passed": true,
+    "seconds": 3.062,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV43 EXPORT 28/28\n"
+  },
+  {
+    "test": "intro_bd/test_resume_direct",
+    "exit": 0,
+    "passed": true,
+    "seconds": 2.214,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nDIRECT RESUME 9/9\n"
+  },
+  {
+    "test": "graphics/test_contract",
+    "exit": 0,
+    "passed": true,
+    "seconds": 1.267,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nGRAPHICS CONTRACT 2433/2433\n"
+  },
+  {
+    "test": "v43/test_ui",
+    "exit": 0,
+    "passed": false,
+    "seconds": 4.164,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV43 UI 30/30\nWARNING: ObjectDB instances leaked at exit (run with --verbose for details).\n     at: cleanup (core/object/object.cpp:2514)\nERROR: 2 resources still in use at exit (run with --verbose for details).\n   at: clear (core/io/resource.cpp:795)\n"
+  },
+  {
+    "test": "v36/test_saves",
+    "exit": 0,
+    "passed": true,
+    "seconds": 1.462,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV36 SAVES 43/43\n"
+  },
+  {
+    "test": "v36/test_los",
+    "exit": 0,
+    "passed": true,
+    "seconds": 0.666,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV36 LOS 40/40\n"
+  },
+  {
+    "test": "v36/test_isolation",
+    "exit": 0,
+    "passed": true,
+    "seconds": 3.512,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV36 ISOLATION 45/45\n"
+  }
+]

@@ -1,0 +1,869 @@
+{
+  "protocol": "One NEW complete V88 chronological original95unit20turn40phase battle compared to the complete V87 battle. Reference archival status is recorded separately. Both official Godot4.5.1 standalone Linux release, native45550FR/95000PR, original positions/arrivals/map, same initial state, seed769234/style0, actual active PrussianHard, sanitized observations, native legality/state/immutability per order. FrenchHard factor0.75 in BOTH versions; unchanged combat, same initial state/seed/style. Only FrenchHard tactical priorities differ. Not a replay of human orders. CPU timings are shared-host measurements, not Android benchmarks.",
+  "completed_original95unit_battles_compared": 2,
+  "new_complete_battles_executed_for_V88": 1,
+  "reference_V87_previously_executed": false,
+  "same_initial_state": true,
+  "same_scenario_pack": true,
+  "physical_Android_test": false,
+  "policies": {
+    "v87": {
+      "seed": 769234,
+      "style": 0,
+      "units": 95,
+      "phases": 40,
+      "finished": true,
+      "native_checks": 4679,
+      "failures": 0,
+      "starting_hash": "b45bc4dfa6c490d8c490403dc633cd425152da0202fe4b1eb57e9f75af32b7d9",
+      "pack_hash": "6c26381aaa947eb75651c7560892acae92d32cd6e96231e83f551d8c87571f8a",
+      "fire_received_factor": 0.75,
+      "French_fire": {
+        "infantry": {
+          "active": 292,
+          "direct_losses": 9466,
+          "responses": 81,
+          "shot_ranges": {
+            "1": 54,
+            "3": 103,
+            "4": 81,
+            "2": 54
+          }
+        },
+        "gun": {
+          "active": 61,
+          "direct_losses": 1654,
+          "responses": 5,
+          "shot_ranges": {
+            "5": 9,
+            "4": 8,
+            "6": 32,
+            "3": 10,
+            "2": 2
+          }
+        },
+        "HQ": {
+          "active": 2,
+          "direct_losses": 25,
+          "responses": 1,
+          "shot_ranges": {
+            "1": 1,
+            "3": 1
+          }
+        },
+        "cavalry": {
+          "active": 0,
+          "direct_losses": 0,
+          "responses": 0,
+          "shot_ranges": {}
+        }
+      },
+      "casualties": [
+        19748,
+        15615
+      ],
+      "prisoners": [
+        2405,
+        147
+      ],
+      "remaining": [
+        23397,
+        79238
+      ],
+      "pending": [
+        0,
+        0
+      ],
+      "arrived": [
+        45,
+        50
+      ],
+      "French_movement_orders": 471,
+      "French_assault_orders": 1,
+      "French_foot_assaults": 1,
+      "French_charges": 0,
+      "French_charges_against_guns": 0,
+      "French_charge_events": [],
+      "French_infantry_entrench_orders": 49,
+      "French_entrench_orders": 71,
+      "French_guns_survived": 5,
+      "French_HQ_survived": 5,
+      "guns": [
+        {
+          "id": "art_fr_Ducrot0",
+          "shots": 14,
+          "shot_turns": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            17,
+            18,
+            20
+          ],
+          "strength": 238,
+          "casualties": 12,
+          "prisoners": 0,
+          "alive": true,
+          "death_turn": null,
+          "first_seen_own_phase": 1,
+          "max_silent_alive_turns": 2
+        },
+        {
+          "id": "art_fr_Pellé0",
+          "shots": 12,
+          "shot_turns": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            17
+          ],
+          "strength": 91,
+          "casualties": 159,
+          "prisoners": 0,
+          "alive": true,
+          "death_turn": null,
+          "first_seen_own_phase": 1,
+          "max_silent_alive_turns": 3
+        },
+        {
+          "id": "art_fr_Raoult0",
+          "shots": 8,
+          "shot_turns": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            10,
+            11,
+            20
+          ],
+          "strength": 250,
+          "casualties": 0,
+          "prisoners": 0,
+          "alive": true,
+          "death_turn": null,
+          "first_seen_own_phase": 3,
+          "max_silent_alive_turns": 8
+        },
+        {
+          "id": "art_fr_Lartigue0",
+          "shots": 2,
+          "shot_turns": [
+            4,
+            5
+          ],
+          "strength": 0,
+          "casualties": 169,
+          "prisoners": 81,
+          "alive": false,
+          "death_turn": 18,
+          "first_seen_own_phase": 3,
+          "max_silent_alive_turns": 12
+        },
+        {
+          "id": "art_fr_Conseil-Dumesnil0",
+          "shots": 14,
+          "shot_turns": [
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            19,
+            20
+          ],
+          "strength": 250,
+          "casualties": 0,
+          "prisoners": 0,
+          "alive": true,
+          "death_turn": null,
+          "first_seen_own_phase": 5,
+          "max_silent_alive_turns": 1
+        },
+        {
+          "id": "reserve_art_00",
+          "shots": 11,
+          "shot_turns": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "strength": 88,
+          "casualties": 162,
+          "prisoners": 0,
+          "alive": true,
+          "death_turn": null,
+          "first_seen_own_phase": 3,
+          "max_silent_alive_turns": 5
+        }
+      ],
+      "captures": [
+        {
+          "kind": "capture",
+          "objective": "niederwald",
+          "side": 1,
+          "turn": 8
+        },
+        {
+          "kind": "capture",
+          "objective": "elsasshausen",
+          "side": 1,
+          "turn": 11
+        },
+        {
+          "kind": "capture",
+          "objective": "froeschwiller",
+          "side": 1,
+          "turn": 16
+        }
+      ],
+      "scores": [
+        15.3183157894737,
+        77.7268935236004
+      ],
+      "score_parts_objectives_duration_losses": [
+        [
+          0.0,
+          12.0,
+          3.3183157894736843
+        ],
+        [
+          60.0,
+          8.0,
+          9.72689352360044
+        ]
+      ],
+      "result": {
+        "level": "major_win",
+        "loss_advantage": 0.320428886706338,
+        "margin": 62.4085777341268,
+        "parts": [
+          [
+            0.0,
+            12.0,
+            3.31831578947368
+          ],
+          [
+            60.0,
+            8.0,
+            9.72689352360044
+          ]
+        ],
+        "reason": "major",
+        "totals": [
+          15.3183157894737,
+          77.7268935236004
+        ],
+        "winner": 1
+      },
+      "final_objectives": {
+        "elsasshausen": 1,
+        "froeschwiller": 1,
+        "niederwald": 1
+      },
+      "French_legal_fire_left_at_phase_end": 0,
+      "French_unused_AP_quarters": 3945,
+      "elapsed_ms": 6854835,
+      "French_choose_median_ms_sharedCPU": 1622.0,
+      "French_choose_max_ms_sharedCPU": 18401,
+      "checkpoints_roundtripped": [
+        1,
+        10,
+        20
+      ]
+    },
+    "v88": {
+      "seed": 769234,
+      "style": 0,
+      "units": 95,
+      "phases": 40,
+      "finished": true,
+      "native_checks": 4747,
+      "failures": 0,
+      "starting_hash": "b45bc4dfa6c490d8c490403dc633cd425152da0202fe4b1eb57e9f75af32b7d9",
+      "pack_hash": "6c26381aaa947eb75651c7560892acae92d32cd6e96231e83f551d8c87571f8a",
+      "fire_received_factor": 0.75,
+      "French_fire": {
+        "infantry": {
+          "active": 296,
+          "direct_losses": 10092,
+          "responses": 75,
+          "shot_ranges": {
+            "1": 61,
+            "3": 123,
+            "4": 64,
+            "2": 48
+          }
+        },
+        "gun": {
+          "active": 67,
+          "direct_losses": 1608,
+          "responses": 6,
+          "shot_ranges": {
+            "5": 18,
+            "4": 10,
+            "6": 28,
+            "3": 6,
+            "2": 4,
+            "1": 1
+          }
+        },
+        "HQ": {
+          "active": 5,
+          "direct_losses": 40,
+          "responses": 1,
+          "shot_ranges": {
+            "1": 1,
+            "3": 4
+          }
+        },
+        "cavalry": {
+          "active": 0,
+          "direct_losses": 0,
+          "responses": 0,
+          "shot_ranges": {}
+        }
+      },
+      "casualties": [
+        18802,
+        16773
+      ],
+      "prisoners": [
+        4484,
+        2766
+      ],
+      "remaining": [
+        22264,
+        75461
+      ],
+      "pending": [
+        0,
+        0
+      ],
+      "arrived": [
+        45,
+        50
+      ],
+      "French_movement_orders": 519,
+      "French_assault_orders": 2,
+      "French_foot_assaults": 2,
+      "French_charges": 0,
+      "French_charges_against_guns": 0,
+      "French_charge_events": [],
+      "French_infantry_entrench_orders": 51,
+      "French_entrench_orders": 77,
+      "French_guns_survived": 5,
+      "French_HQ_survived": 5,
+      "guns": [
+        {
+          "id": "art_fr_Ducrot0",
+          "shots": 14,
+          "shot_turns": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20
+          ],
+          "strength": 135,
+          "casualties": 115,
+          "prisoners": 0,
+          "alive": true,
+          "death_turn": null,
+          "first_seen_own_phase": 1,
+          "max_silent_alive_turns": 2
+        },
+        {
+          "id": "art_fr_Pellé0",
+          "shots": 9,
+          "shot_turns": [
+            3,
+            4,
+            5,
+            6,
+            9,
+            10,
+            11,
+            18,
+            19
+          ],
+          "strength": 89,
+          "casualties": 161,
+          "prisoners": 0,
+          "alive": true,
+          "death_turn": null,
+          "first_seen_own_phase": 1,
+          "max_silent_alive_turns": 6
+        },
+        {
+          "id": "art_fr_Raoult0",
+          "shots": 14,
+          "shot_turns": [
+            3,
+            4,
+            5,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "strength": 228,
+          "casualties": 22,
+          "prisoners": 0,
+          "alive": true,
+          "death_turn": null,
+          "first_seen_own_phase": 3,
+          "max_silent_alive_turns": 3
+        },
+        {
+          "id": "art_fr_Lartigue0",
+          "shots": 4,
+          "shot_turns": [
+            4,
+            5,
+            9,
+            10
+          ],
+          "strength": 0,
+          "casualties": 250,
+          "prisoners": 0,
+          "alive": false,
+          "death_turn": 10,
+          "first_seen_own_phase": 3,
+          "max_silent_alive_turns": 3
+        },
+        {
+          "id": "art_fr_Conseil-Dumesnil0",
+          "shots": 12,
+          "shot_turns": [
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "strength": 250,
+          "casualties": 0,
+          "prisoners": 0,
+          "alive": true,
+          "death_turn": null,
+          "first_seen_own_phase": 5,
+          "max_silent_alive_turns": 3
+        },
+        {
+          "id": "reserve_art_00",
+          "shots": 14,
+          "shot_turns": [
+            4,
+            5,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "strength": 240,
+          "casualties": 10,
+          "prisoners": 0,
+          "alive": true,
+          "death_turn": null,
+          "first_seen_own_phase": 3,
+          "max_silent_alive_turns": 1
+        }
+      ],
+      "captures": [
+        {
+          "kind": "capture",
+          "objective": "niederwald",
+          "side": 1,
+          "turn": 6
+        },
+        {
+          "kind": "capture",
+          "objective": "niederwald",
+          "side": 0,
+          "turn": 8
+        },
+        {
+          "kind": "capture",
+          "objective": "niederwald",
+          "side": 1,
+          "turn": 10
+        },
+        {
+          "kind": "capture",
+          "objective": "elsasshausen",
+          "side": 1,
+          "turn": 13
+        },
+        {
+          "kind": "capture",
+          "objective": "froeschwiller",
+          "side": 1,
+          "turn": 17
+        }
+      ],
+      "scores": [
+        17.2801403508772,
+        77.0577021587999
+      ],
+      "score_parts_objectives_duration_losses": [
+        [
+          0.0,
+          13.166666666666666,
+          4.113473684210526
+        ],
+        [
+          60.0,
+          6.833333333333333,
+          10.22436882546652
+        ]
+      ],
+      "result": {
+        "level": "major_win",
+        "loss_advantage": 0.3055447570628,
+        "margin": 59.7775618079227,
+        "parts": [
+          [
+            0.0,
+            13.1666666666667,
+            4.11347368421053
+          ],
+          [
+            60.0,
+            6.83333333333333,
+            10.2243688254665
+          ]
+        ],
+        "reason": "major",
+        "totals": [
+          17.2801403508772,
+          77.0577021587999
+        ],
+        "winner": 1
+      },
+      "final_objectives": {
+        "elsasshausen": 1,
+        "froeschwiller": 1,
+        "niederwald": 1
+      },
+      "French_legal_fire_left_at_phase_end": 0,
+      "French_unused_AP_quarters": 4128,
+      "elapsed_ms": 6890611,
+      "French_choose_median_ms_sharedCPU": 1199.5,
+      "French_choose_max_ms_sharedCPU": 15536,
+      "checkpoints_roundtripped": [
+        1,
+        10,
+        20
+      ],
+      "French_owned_W_end_phase_records": [
+        {
+          "turn": 1,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_9",
+          "owner": 0,
+          "strength": 2000,
+          "vacant": false
+        },
+        {
+          "turn": 2,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_9",
+          "owner": 0,
+          "strength": 1941,
+          "vacant": false
+        },
+        {
+          "turn": 3,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_9",
+          "owner": 0,
+          "strength": 1690,
+          "vacant": false
+        },
+        {
+          "turn": 4,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_9",
+          "owner": 0,
+          "strength": 1489,
+          "vacant": false
+        },
+        {
+          "turn": 5,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_5",
+          "owner": 0,
+          "strength": 1517,
+          "vacant": false
+        },
+        {
+          "turn": 6,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_5",
+          "owner": 0,
+          "strength": 1339,
+          "vacant": false
+        },
+        {
+          "turn": 7,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_14",
+          "owner": 0,
+          "strength": 2000,
+          "vacant": false
+        },
+        {
+          "turn": 8,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_14",
+          "owner": 0,
+          "strength": 1777,
+          "vacant": false
+        },
+        {
+          "turn": 9,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_14",
+          "owner": 0,
+          "strength": 1602,
+          "vacant": false
+        },
+        {
+          "turn": 10,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_14",
+          "owner": 0,
+          "strength": 1386,
+          "vacant": false
+        },
+        {
+          "turn": 11,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_4",
+          "owner": 0,
+          "strength": 1870,
+          "vacant": false
+        },
+        {
+          "turn": 12,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_4",
+          "owner": 0,
+          "strength": 1618,
+          "vacant": false
+        },
+        {
+          "turn": 13,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_4",
+          "owner": 0,
+          "strength": 1378,
+          "vacant": false
+        }
+      ],
+      "French_owned_W_end_vacancies": [],
+      "French_owned_major_end_phase_records": [
+        {
+          "turn": 1,
+          "native_legal_infantry_candidates": [],
+          "occupant": "art_fr_Pellé0",
+          "owner": 0,
+          "strength": 250,
+          "vacant": false
+        },
+        {
+          "turn": 2,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_3",
+          "owner": 0,
+          "strength": 2000,
+          "vacant": false
+        },
+        {
+          "turn": 3,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_3",
+          "owner": 0,
+          "strength": 2000,
+          "vacant": false
+        },
+        {
+          "turn": 4,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_3",
+          "owner": 0,
+          "strength": 2000,
+          "vacant": false
+        },
+        {
+          "turn": 5,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_3",
+          "owner": 0,
+          "strength": 2000,
+          "vacant": false
+        },
+        {
+          "turn": 6,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_3",
+          "owner": 0,
+          "strength": 2000,
+          "vacant": false
+        },
+        {
+          "turn": 7,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_3",
+          "owner": 0,
+          "strength": 2000,
+          "vacant": false
+        },
+        {
+          "turn": 8,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_3",
+          "owner": 0,
+          "strength": 2000,
+          "vacant": false
+        },
+        {
+          "turn": 9,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_3",
+          "owner": 0,
+          "strength": 2000,
+          "vacant": false
+        },
+        {
+          "turn": 10,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_3",
+          "owner": 0,
+          "strength": 2000,
+          "vacant": false
+        },
+        {
+          "turn": 11,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_3",
+          "owner": 0,
+          "strength": 2000,
+          "vacant": false
+        },
+        {
+          "turn": 12,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_3",
+          "owner": 0,
+          "strength": 2000,
+          "vacant": false
+        },
+        {
+          "turn": 13,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_3",
+          "owner": 0,
+          "strength": 2000,
+          "vacant": false
+        },
+        {
+          "turn": 14,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_3",
+          "owner": 0,
+          "strength": 2000,
+          "vacant": false
+        },
+        {
+          "turn": 15,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_3",
+          "owner": 0,
+          "strength": 2000,
+          "vacant": false
+        },
+        {
+          "turn": 16,
+          "native_legal_infantry_candidates": [],
+          "occupant": "fr_3",
+          "owner": 0,
+          "strength": 1958,
+          "vacant": false
+        },
+        {
+          "turn": 17,
+          "native_legal_infantry_candidates": [],
+          "occupant": "",
+          "owner": 0,
+          "strength": 0,
+          "vacant": true
+        }
+      ]
+    }
+  }
+}
