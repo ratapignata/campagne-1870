@@ -3,11 +3,19 @@ const Defence88=preload("res://war_engine/ai/french_defence_v88.gd")
 const Corridors88=preload("res://war_engine/ai/french_corridors_v88.gd")
 const Posts88=preload("res://war_engine/ai/french_posts_v88.gd")
 const Cavalry88=preload("res://war_engine/ai/french_cavalry_v88.gd")
+const EasternCavalry=preload("res://war_engine/ai/french_cavalry_eastern_edge.gd")
 var source_routes88: Dictionary={}
+var eastern_held: Dictionary={}
 
 func choose(view: Dictionary) -> Dictionary:
- source_routes88={}
+ source_routes88={};eastern_held={}
  return super.choose(view)
+
+func needs_preparation(view: Dictionary) -> bool:
+ if int(view.state.objective_owners.get("niederwald",-1))==0 and "forest" in view.pack.map.tiles:
+  for u in view.state.units:
+   if int(u.side)==0 and not u.done and int(u.ap)>0 and str(view.pack.weapons[u.weapon].get("unit_type",""))=="cavalry":return true
+ return super.needs_preparation(view)
 
 func current_defence(e):
  var d=Defence88.new();d.prepare(e,Support.strict_networks(e,int(e.state.side)));Plan79.prepare(e,d)
@@ -19,6 +27,10 @@ func current_defence(e):
   held_posts_assessed=true
   for n in d.origin_links:
    if e.can_act(n) and not d.alerts88.has(n) and Fields87.keep_position(e,d,n):held_posts[str(e.state.units[n].id)]=true
+ var edge=EasternCavalry.context(e,d)
+ if not edge.is_empty():
+  for n in edge.reserves:
+   if EasternCavalry.holding(e,d,n,edge):eastern_held[str(e.state.units[n].id)]=true
  return d
 
 func progressing(action: Dictionary) -> bool:
@@ -29,6 +41,7 @@ func progressing(action: Dictionary) -> bool:
  return route.field.has(dest) and int(route.field[dest])<int(route.field[route.start])
 
 func offer(action: Dictionary,score: float,assault_target: String=""):
+ if action.kind in ["move","assault","limber"] and eastern_held.has(str(action.get("unit",""))):return
  if assault_target.is_empty() and not progressing(action):return
  super.offer(action,score,assault_target)
 
@@ -38,6 +51,18 @@ func withdrawal(e,d) -> Dictionary:
  return action
 
 func urgent(e,d) -> Dictionary:
+ var edge=EasternCavalry.context(e,d)
+ if edge.is_empty():return ordinary_urgent(e,d)
+ # Safe waiting is intentional. Keep all other units' old priorities, but
+ # do not send these two reserves back to central raids between decisions.
+ var saved={}
+ for n in edge.reserves:
+  if EasternCavalry.holding(e,d,n,edge):saved[n]=e.state.units[n].done;e.state.units[n].done=true
+ var action=ordinary_urgent(e,d)
+ for n in saved:e.state.units[n].done=saved[n]
+ return action
+
+func ordinary_urgent(e,d) -> Dictionary:
  if not e.strict_links():return super.urgent(e,d)
  var action=Woerth85.occupy(e,d)
  if action.is_empty():action=Plan79.headquarters(e,d,true)
@@ -64,7 +89,12 @@ func urgent(e,d) -> Dictionary:
  if action.is_empty():action=Tactics86.major_support(e,d)
  if action.is_empty():action=Positions84.support(e,d)
  if action.is_empty():action=Posts88.fortify(e,d)
- if action.is_empty():action=Tactics86.cavalry(e,d,self)
+ if action.is_empty():
+  var edge=EasternCavalry.context(e,d)
+  if edge.is_empty():action=Tactics86.cavalry(e,d,self)
+  else:
+   action=EasternCavalry.activate(e,d,self,edge,true)
+   if action.is_empty():action=EasternCavalry.other_charges(e,d,self,edge)
  if action.is_empty():action=Tactics86.earthworks(e,d)
  if action.is_empty():action=Plan79.recapture(e,d,self)
  if action.is_empty():action=Tactics86.local_counter(e,d,self)
@@ -72,7 +102,10 @@ func urgent(e,d) -> Dictionary:
  if action.is_empty():action=gun_fire(e,d,true)
  if action.is_empty():action=Corridors88.headquarters(e,d)
  if action.is_empty():action=Posts88.woods(e,d)
- if action.is_empty():action=Cavalry88.stage(e,d)
+ if action.is_empty() and not EasternCavalry.context(e,d).is_empty():action=Nieder.occupy(e,d)
+ if action.is_empty():
+  var edge=EasternCavalry.context(e,d)
+  action=Cavalry88.stage(e,d) if edge.is_empty() else EasternCavalry.activate(e,d,self,edge,false)
  if action.is_empty():action=Corridors88.regroup(e,d)
  # Reuse real, screened firing positions before optional rear/reserve work.
  if action.is_empty():action=Plan79.Fire.relocation(e,d)
