@@ -1,0 +1,58 @@
+{
+  "version": "0.8.88.1",
+  "android_code": 36,
+  "source_commit": "fe4552a1014b4477ece514a7785b700c5cd89091",
+  "base_V88_commit": "a3ab27e1a177e208a1a58d3907afe55ec87a54ad",
+  "branch": "v88-cavalry-eastern-edge",
+  "Godot": "4.5.1 stable official",
+  "graphics": 12,
+  "intro_BD": 2,
+  "Normal_15_percent_unchanged": true,
+  "Hard_25_percent_unchanged": true,
+  "new_full_battle": false,
+  "physical_device_test": false,
+  "emulator_test": false,
+  "regression": {
+    "Godot": "4.5.1 stable official",
+    "suites": 64,
+    "assertions": 8742,
+    "functional_failures": 0,
+    "strict_pass_suites": 63,
+    "strict_failure_suites": [
+      "v43/test_ui"
+    ],
+    "known_UI_exit_diagnostic": "30/30 assertions; ObjectDB instances leaked and 2 resources still in use at exit",
+    "targeted_reserve_assertions": 33,
+    "new_full_battle": false,
+    "physical_Android_test": false,
+    "emulator_test": false
+  },
+  "apk": {
+    "version": "0.8.88.1",
+    "code": 36,
+    "bytes": 89670932,
+    "sha256": "5b5ebafde570b3876caccade7b61a8e0c4b672f5f9b40a22666bb74e4903d737",
+    "signing_certificate_matches_V88": true,
+    "zipalign": true,
+    "CRC_valid": true,
+    "compared_runtime_files_identical": 265,
+    "changed_existing_runtime_files": [
+      "assets/war_engine/ai/french_hard_v88.gdc",
+      "assets/war_engine/presentation/main.gdc"
+    ],
+    "new_cavalry_module_in_APK": true,
+    "physical_device_test": false,
+    "emulator_test": false
+  },
+  "artifacts": {
+    "1870_V88_1_Cavalerie_Graphisme12_BD2_Sources.zip": {
+      "bytes": 59173216,
+      "sha256": "aaabed29e721b7098278d504bf023d2712d8e4777b7b373c98623520ae57a038"
+    },
+    "1870_V88_1_Cavalerie_Graphisme12_BD2.apk": {
+      "bytes": 89670932,
+      "sha256": "5b5ebafde570b3876caccade7b61a8e0c4b672f5f9b40a22666bb74e4903d737"
+    }
+  },
+  "private_export_published": false
+}
