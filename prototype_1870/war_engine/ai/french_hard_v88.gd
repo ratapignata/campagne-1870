@@ -17,8 +17,14 @@ func needs_preparation(view: Dictionary) -> bool:
    if int(u.side)==0 and not u.done and int(u.ap)>0 and str(view.pack.weapons[u.weapon].get("unit_type",""))=="cavalry":return true
  return super.needs_preparation(view)
 
+func create_defence():return Defence88.new()
+func keep_post(e,d,n: int) -> bool:return Fields87.keep_position(e,d,n)
+func prepare_positions(_e,_d) -> Dictionary:return {}
+func optional_order(_e,_d,order: Callable) -> Dictionary:return order.call()
+func fallback_urgent(e,d) -> Dictionary:return super.urgent(e,d)
+
 func current_defence(e):
- var d=Defence88.new();d.prepare(e,Support.strict_networks(e,int(e.state.side)));Plan79.prepare(e,d)
+ var d=create_defence();d.prepare(e,Support.strict_networks(e,int(e.state.side)));Plan79.prepare(e,d)
  source_posts={};source_routes88={}
  for n in d.supply_guards:source_posts[str(e.state.units[n].id)]=int(d.supply_guards[n])
  for n in d.alerts88:
@@ -26,7 +32,7 @@ func current_defence(e):
  if not held_posts_assessed:
   held_posts_assessed=true
   for n in d.origin_links:
-   if e.can_act(n) and not d.alerts88.has(n) and Fields87.keep_position(e,d,n):held_posts[str(e.state.units[n].id)]=true
+   if e.can_act(n) and not d.alerts88.has(n) and keep_post(e,d,n):held_posts[str(e.state.units[n].id)]=true
  var edge=EasternCavalry.context(e,d)
  if not edge.is_empty():
   for n in edge.reserves:
@@ -83,11 +89,12 @@ func ordinary_urgent(e,d) -> Dictionary:
  # travel and establish the major-point reserve while its links still work.
  if action.is_empty():action=gun_fire(e,d)
  if action.is_empty():action=Plan79.Fire.clear_lane(e,d)
- if action.is_empty():action=CurrentSector.cover_battery(e,d)
- if action.is_empty():action=Plan79.battery_buffer(e,d)
- if action.is_empty():action=major_point(e,d)
- if action.is_empty():action=Tactics86.major_support(e,d)
- if action.is_empty():action=Positions84.support(e,d)
+ if action.is_empty():action=prepare_positions(e,d)
+ if action.is_empty():action=optional_order(e,d,CurrentSector.cover_battery.bind(e,d))
+ if action.is_empty():action=optional_order(e,d,Plan79.battery_buffer.bind(e,d))
+ if action.is_empty():action=optional_order(e,d,major_point.bind(e,d))
+ if action.is_empty():action=optional_order(e,d,Tactics86.major_support.bind(e,d))
+ if action.is_empty():action=optional_order(e,d,Positions84.support.bind(e,d))
  if action.is_empty():action=Posts88.fortify(e,d)
  if action.is_empty():
   var edge=EasternCavalry.context(e,d)
@@ -101,14 +108,14 @@ func ordinary_urgent(e,d) -> Dictionary:
  if action.is_empty():action=rifle_fire(e,d)
  if action.is_empty():action=gun_fire(e,d,true)
  if action.is_empty():action=Corridors88.headquarters(e,d)
- if action.is_empty():action=Posts88.woods(e,d)
+ if action.is_empty():action=optional_order(e,d,Posts88.woods.bind(e,d))
  if action.is_empty() and not EasternCavalry.context(e,d).is_empty():action=Nieder.occupy(e,d)
  if action.is_empty():
   var edge=EasternCavalry.context(e,d)
   action=Cavalry88.stage(e,d) if edge.is_empty() else EasternCavalry.activate(e,d,self,edge,false)
- if action.is_empty():action=Corridors88.regroup(e,d)
+ if action.is_empty():action=optional_order(e,d,Corridors88.regroup.bind(e,d))
  # Reuse real, screened firing positions before optional rear/reserve work.
- if action.is_empty():action=Plan79.Fire.relocation(e,d)
+ if action.is_empty():action=optional_order(e,d,Plan79.Fire.relocation.bind(e,d))
  if action.is_empty():action=Batteries83.choose(e,d)
  if action.is_empty():
   action=Tactics86.rifle_lane(e,d)
@@ -116,10 +123,10 @@ func ordinary_urgent(e,d) -> Dictionary:
  if action.is_empty():
   action=RiflePositions.choose(e,d)
   if not action.is_empty():action.v85_rifle_lane=true
- if action.is_empty():action=Reserves83.support(e,d)
- if action.is_empty():action=major_point(e,d)
- if action.is_empty():action=Logistics80.guard(e,d)
- if action.is_empty():action=super.urgent(e,d)
+ if action.is_empty():action=optional_order(e,d,Reserves83.support.bind(e,d))
+ if action.is_empty():action=optional_order(e,d,major_point.bind(e,d))
+ if action.is_empty():action=optional_order(e,d,Logistics80.guard.bind(e,d))
+ if action.is_empty():action=optional_order(e,d,fallback_urgent.bind(e,d))
  if action.has("logistics_target"):return action
  var cover=Plan79.covering_volley(e,d,action)
  return action if cover.is_empty() else cover

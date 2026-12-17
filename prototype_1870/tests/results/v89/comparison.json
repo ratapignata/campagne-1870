@@ -1,0 +1,83 @@
+{
+  "baseline": "V88.1 Hard",
+  "candidate": "V89 Hard",
+  "normal_policy_unchanged": true,
+  "sector_protocol": "Synthetic 21-unit sector, active Prussian flanking waypoints with native combat, eight chronological turns 6\u201313. Explicit fully observed fixture, not the player's replay and not a complete 95-unit battle.",
+  "sector_same_start": true,
+  "baseline_reproduced_with_public_script": true,
+  "sector": {
+    "V88_1": {
+      "French_rifle_shots": 39,
+      "French_cannon_shots": 4,
+      "French_infantry_entrench_orders": 8,
+      "French_infantry_move_orders": 16,
+      "peak_simultaneous_double_cut": 3,
+      "peak_simultaneous_enclosed": 0,
+      "French_losses": 1362,
+      "Prussian_losses": 2046,
+      "French_prisoners": 0,
+      "French_objectives_at_end": 3,
+      "French_infantry_dug_at_end": 3,
+      "checks": 376
+    },
+    "V89": {
+      "French_rifle_shots": 46,
+      "French_cannon_shots": 7,
+      "French_infantry_entrench_orders": 5,
+      "French_infantry_move_orders": 30,
+      "peak_simultaneous_double_cut": 1,
+      "peak_simultaneous_enclosed": 1,
+      "French_losses": 775,
+      "Prussian_losses": 2599,
+      "French_prisoners": 0,
+      "French_objectives_at_end": 3,
+      "French_infantry_dug_at_end": 2,
+      "checks": 352
+    }
+  },
+  "opening_full_original_scenario": {
+    "complete_French_T1_activations": 2,
+    "same_start_and_all_orders": true,
+    "dug_infantry_both": [
+      "fr_2",
+      "fr_6",
+      "fr_7"
+    ],
+    "full_battle": false
+  },
+  "user_save_T13": {
+    "export_version": "0.8.88",
+    "build_code": 35,
+    "full_state_preserved": true,
+    "original_unchanged": true,
+    "remaining_French_activation_completed_both": true,
+    "all_orders_and_survivors_identical": true,
+    "counts_both": {
+      "deploy": 1,
+      "end": 1,
+      "entrench": 3,
+      "fire": 13,
+      "formation": 1,
+      "limber": 3,
+      "move": 28,
+      "rally": 1,
+      "rest": 3
+    },
+    "fires_both": {
+      "cannon": 1,
+      "charge": 0,
+      "rifle": 12
+    },
+    "total_ms": [
+      285414,
+      285878
+    ],
+    "max_decision_ms": [
+      15331,
+      17435
+    ],
+    "not_full_human_replay": true,
+    "private_export_bundled": false
+  },
+  "new_20turn_full_battle": false
+}
