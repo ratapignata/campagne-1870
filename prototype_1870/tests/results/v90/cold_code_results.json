@@ -1,0 +1,37 @@
+[
+  {
+    "test": "v43/test_v90_defence",
+    "exit": 0,
+    "passed": true,
+    "seconds": 6.464,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV90 COHESION MAJOR DEPTH AND RETURN TO FIRE 28/28\n"
+  },
+  {
+    "test": "v43/test_v89_positions",
+    "exit": 0,
+    "passed": true,
+    "seconds": 6.666,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nREAR {\"kind\":\"entrench\",\"unit\":\"fr_9\",\"v89_preparation\":true}\nHELD {\"kind\":\"end\"}\nDIG AND FIRE {\"kind\":\"entrench\",\"unit\":\"fr_9\",\"v89_preparation\":true}\nPREEMPTIVE {\"kind\":\"move\",\"path\":[194,163,133,132,101,130],\"unit\":\"fr_15\",\"v88_escape\":true}\nV89 PREPARED LINES AND EARLY WITHDRAWAL 33/33\n"
+  },
+  {
+    "test": "v43/test_cavalry_eastern_edge",
+    "exit": 0,
+    "passed": true,
+    "seconds": 4.92,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nEASTERN CAVALRY EDGE 33/33\n"
+  },
+  {
+    "test": "v43/test_v76_normal",
+    "exit": 0,
+    "passed": true,
+    "seconds": 15.087,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV76 NORMAL V75 118/118\n"
+  },
+  {
+    "test": "v43/test_ui",
+    "exit": 0,
+    "passed": true,
+    "seconds": 4.346,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV43 UI 30/30\n"
+  }
+]

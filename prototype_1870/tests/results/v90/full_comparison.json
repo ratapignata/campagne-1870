@@ -1,0 +1,567 @@
+{
+  "protocol": "Two complete original95unit20turn40phase battles, fixed seed769233/style1, active actual Hard AIs both sides, FR received-fire factor0.75. Same starting state and scenario. Recovery after Cloud interruption uses validated replay/checksummed native phase checkpoints. Not a human-order replay or Android device benchmark.",
+  "baseline": "V89",
+  "candidate": "V90",
+  "same_starting_state": true,
+  "same_scenario": true,
+  "seed": 769233,
+  "style": 1,
+  "new_full_battles": 2,
+  "results": {
+    "v89": {
+      "version": "0.8.89",
+      "complete": true,
+      "phases": 40,
+      "checks": 6083,
+      "failures": 0,
+      "resume_events": [
+        {
+          "controller_reconstruction": "fresh at completed phase boundary; old relocation plans cannot survive a change of side/turn",
+          "method": "validated native replay of previously recorded AI orders",
+          "native_orders_replayed": 427,
+          "restored_phases": 9
+        }
+      ],
+      "elapsed_completed_phase_ms": 9083997,
+      "casualties_FR_PR": [
+        21700,
+        16679
+      ],
+      "prisoners_FR_PR": [
+        2298,
+        91
+      ],
+      "combat_event_prisoners_FR_PR": [
+        507,
+        91
+      ],
+      "outside_combat_events_prisoners_FR_PR": [
+        1791,
+        0
+      ],
+      "remaining_FR_PR": [
+        21552,
+        78230
+      ],
+      "pending_men_FR_PR": [
+        0,
+        0
+      ],
+      "French_fire": {
+        "infantry": {
+          "active": 244,
+          "direct_losses": 8541
+        },
+        "gun": {
+          "active": 30,
+          "direct_losses": 1429
+        },
+        "hq": {
+          "active": 8,
+          "direct_losses": 34
+        },
+        "cavalry": {
+          "active": 0,
+          "direct_losses": 0
+        }
+      },
+      "French_guns": [
+        {
+          "id": "art_fr_Ducrot0",
+          "name": "Art. Ducrot 1",
+          "active_shots": 6,
+          "direct_losses": 225,
+          "shot_turns": [
+            3,
+            4,
+            5,
+            7,
+            8,
+            9
+          ],
+          "remaining": 104,
+          "cell": [
+            4,
+            6
+          ]
+        },
+        {
+          "id": "art_fr_Pellé0",
+          "name": "Art. Pellé 1",
+          "active_shots": 4,
+          "direct_losses": 115,
+          "shot_turns": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "remaining": 0,
+          "cell": [
+            21,
+            0
+          ]
+        },
+        {
+          "id": "art_fr_Raoult0",
+          "name": "Art. Raoult 1",
+          "active_shots": 5,
+          "direct_losses": 264,
+          "shot_turns": [
+            4,
+            6,
+            7,
+            8,
+            15
+          ],
+          "remaining": 0,
+          "cell": [
+            6,
+            4
+          ]
+        },
+        {
+          "id": "art_fr_Lartigue0",
+          "name": "Art. Lartigue 1",
+          "active_shots": 6,
+          "direct_losses": 294,
+          "shot_turns": [
+            5,
+            10,
+            15,
+            18,
+            19,
+            20
+          ],
+          "remaining": 242,
+          "cell": [
+            3,
+            4
+          ]
+        },
+        {
+          "id": "art_fr_Conseil-Dumesnil0",
+          "name": "Art. Conseil-Dumesnil 1",
+          "active_shots": 5,
+          "direct_losses": 291,
+          "shot_turns": [
+            5,
+            7,
+            8,
+            10,
+            12
+          ],
+          "remaining": 87,
+          "cell": [
+            1,
+            5
+          ]
+        },
+        {
+          "id": "reserve_art_00",
+          "name": "Art. réserve 1",
+          "active_shots": 4,
+          "direct_losses": 240,
+          "shot_turns": [
+            6,
+            7,
+            12,
+            19
+          ],
+          "remaining": 93,
+          "cell": [
+            0,
+            8
+          ]
+        }
+      ],
+      "French_guns_alive": 4,
+      "French_HQ_alive": 5,
+      "French_units_alive": 31,
+      "French_routed_alive": 0,
+      "French_melees": 3,
+      "French_moves": 607,
+      "French_entrench_orders": 73,
+      "peak_French_double_cut": 7,
+      "peak_French_enclosed": 3,
+      "French_legal_fire_unused_phase_unit_occurrences": 0,
+      "duration_control_raw": [
+        51,
+        69
+      ],
+      "control_by_goal": {
+        "froeschwiller": {
+          "points": 3,
+          "held_turns_FR_PR": [
+            11,
+            9
+          ]
+        },
+        "elsasshausen": {
+          "points": 2,
+          "held_turns_FR_PR": [
+            5,
+            15
+          ]
+        },
+        "niederwald": {
+          "points": 1,
+          "held_turns_FR_PR": [
+            8,
+            12
+          ]
+        }
+      },
+      "captures": [
+        {
+          "kind": "capture",
+          "objective": "elsasshausen",
+          "side": 1,
+          "turn": 6
+        },
+        {
+          "kind": "capture",
+          "objective": "niederwald",
+          "side": 1,
+          "turn": 9
+        },
+        {
+          "kind": "capture",
+          "objective": "froeschwiller",
+          "side": 1,
+          "turn": 12
+        }
+      ],
+      "scores_FR_PR": [
+        12.0305263157895,
+        82.0369923161361
+      ],
+      "score_parts_FR_PR": [
+        [
+          0.0,
+          3.5305263157894737,
+          8.5
+        ],
+        [
+          60.0,
+          10.536992316136114,
+          11.5
+        ]
+      ],
+      "score_part_order": [
+        "final_objectives_60",
+        "military_losses_20",
+        "duration_control_20"
+      ],
+      "Prussian_result": "major_win",
+      "new_role_orders": {
+        "v90_group_retreat": 0,
+        "v90_major_depth": 0,
+        "v90_battery_return": 0
+      },
+      "French_choose_timing_ms": {
+        "mean": 3723.404255319149,
+        "max": 26236,
+        "samples": 1175
+      }
+    },
+    "v90": {
+      "version": "0.8.90",
+      "complete": true,
+      "phases": 40,
+      "checks": 5552,
+      "failures": 0,
+      "resume_events": [
+        {
+          "controller_reconstruction": "fresh at completed phase boundary; old relocation plans cannot survive a change of side/turn",
+          "method": "validated native replay of previously recorded AI orders",
+          "native_orders_replayed": 282,
+          "restored_phases": 7
+        }
+      ],
+      "elapsed_completed_phase_ms": 7943308,
+      "casualties_FR_PR": [
+        16073,
+        12940
+      ],
+      "prisoners_FR_PR": [
+        1176,
+        148
+      ],
+      "combat_event_prisoners_FR_PR": [
+        0,
+        0
+      ],
+      "outside_combat_events_prisoners_FR_PR": [
+        1176,
+        148
+      ],
+      "remaining_FR_PR": [
+        28301,
+        81912
+      ],
+      "pending_men_FR_PR": [
+        0,
+        0
+      ],
+      "French_fire": {
+        "infantry": {
+          "active": 216,
+          "direct_losses": 6959
+        },
+        "gun": {
+          "active": 55,
+          "direct_losses": 1860
+        },
+        "hq": {
+          "active": 3,
+          "direct_losses": 31
+        },
+        "cavalry": {
+          "active": 0,
+          "direct_losses": 0
+        }
+      },
+      "French_guns": [
+        {
+          "id": "art_fr_Ducrot0",
+          "name": "Art. Ducrot 1",
+          "active_shots": 12,
+          "direct_losses": 223,
+          "shot_turns": [
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            17
+          ],
+          "remaining": 98,
+          "cell": [
+            1,
+            4
+          ]
+        },
+        {
+          "id": "art_fr_Pellé0",
+          "name": "Art. Pellé 1",
+          "active_shots": 13,
+          "direct_losses": 276,
+          "shot_turns": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            14,
+            18,
+            20
+          ],
+          "remaining": 219,
+          "cell": [
+            5,
+            6
+          ]
+        },
+        {
+          "id": "art_fr_Raoult0",
+          "name": "Art. Raoult 1",
+          "active_shots": 5,
+          "direct_losses": 268,
+          "shot_turns": [
+            4,
+            7,
+            8,
+            9,
+            13
+          ],
+          "remaining": 0,
+          "cell": [
+            12,
+            7
+          ]
+        },
+        {
+          "id": "art_fr_Lartigue0",
+          "name": "Art. Lartigue 1",
+          "active_shots": 4,
+          "direct_losses": 217,
+          "shot_turns": [
+            5,
+            8,
+            9,
+            11
+          ],
+          "remaining": 0,
+          "cell": [
+            13,
+            7
+          ]
+        },
+        {
+          "id": "art_fr_Conseil-Dumesnil0",
+          "name": "Art. Conseil-Dumesnil 1",
+          "active_shots": 12,
+          "direct_losses": 414,
+          "shot_turns": [
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "remaining": 86,
+          "cell": [
+            0,
+            6
+          ]
+        },
+        {
+          "id": "reserve_art_00",
+          "name": "Art. réserve 1",
+          "active_shots": 9,
+          "direct_losses": 462,
+          "shot_turns": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            18
+          ],
+          "remaining": 91,
+          "cell": [
+            4,
+            4
+          ]
+        }
+      ],
+      "French_guns_alive": 4,
+      "French_HQ_alive": 5,
+      "French_units_alive": 33,
+      "French_routed_alive": 0,
+      "French_melees": 2,
+      "French_moves": 565,
+      "French_entrench_orders": 87,
+      "peak_French_double_cut": 2,
+      "peak_French_enclosed": 1,
+      "French_legal_fire_unused_phase_unit_occurrences": 0,
+      "duration_control_raw": [
+        70,
+        50
+      ],
+      "control_by_goal": {
+        "froeschwiller": {
+          "points": 3,
+          "held_turns_FR_PR": [
+            14,
+            6
+          ]
+        },
+        "elsasshausen": {
+          "points": 2,
+          "held_turns_FR_PR": [
+            10,
+            10
+          ]
+        },
+        "niederwald": {
+          "points": 1,
+          "held_turns_FR_PR": [
+            8,
+            12
+          ]
+        }
+      },
+      "captures": [
+        {
+          "kind": "capture",
+          "objective": "niederwald",
+          "side": 1,
+          "turn": 6
+        },
+        {
+          "kind": "capture",
+          "objective": "niederwald",
+          "side": 0,
+          "turn": 7
+        },
+        {
+          "kind": "capture",
+          "objective": "niederwald",
+          "side": 1,
+          "turn": 10
+        },
+        {
+          "kind": "capture",
+          "objective": "elsasshausen",
+          "side": 1,
+          "turn": 11
+        },
+        {
+          "kind": "capture",
+          "objective": "froeschwiller",
+          "side": 1,
+          "turn": 15
+        }
+      ],
+      "scores_FR_PR": [
+        14.4220350877193,
+        75.9069886571533
+      ],
+      "score_parts_FR_PR": [
+        [
+          0.0,
+          2.7553684210526317,
+          11.666666666666666
+        ],
+        [
+          60.0,
+          7.573655323819978,
+          8.333333333333334
+        ]
+      ],
+      "score_part_order": [
+        "final_objectives_60",
+        "military_losses_20",
+        "duration_control_20"
+      ],
+      "Prussian_result": "major_win",
+      "new_role_orders": {
+        "v90_group_retreat": 86,
+        "v90_major_depth": 0,
+        "v90_battery_return": 2
+      },
+      "French_choose_timing_ms": {
+        "mean": 2878.05625,
+        "max": 12180,
+        "samples": 1120
+      }
+    }
+  },
+  "normal_policy_and_15_percent_unchanged": true,
+  "hard_25_percent_unchanged": true,
+  "Android_device_tested": false,
+  "emulator_tested": false
+}
