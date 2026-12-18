@@ -20,6 +20,7 @@ func needs_preparation(view: Dictionary) -> bool:
 func create_defence():return Defence88.new()
 func keep_post(e,d,n: int) -> bool:return Fields87.keep_position(e,d,n)
 func prepare_positions(_e,_d) -> Dictionary:return {}
+func restore_fire(_e,_d) -> Dictionary:return {}
 func optional_order(_e,_d,order: Callable) -> Dictionary:return order.call()
 func fallback_urgent(e,d) -> Dictionary:return super.urgent(e,d)
 
@@ -116,6 +117,7 @@ func ordinary_urgent(e,d) -> Dictionary:
  if action.is_empty():action=optional_order(e,d,Corridors88.regroup.bind(e,d))
  # Reuse real, screened firing positions before optional rear/reserve work.
  if action.is_empty():action=optional_order(e,d,Plan79.Fire.relocation.bind(e,d))
+ if action.is_empty():action=restore_fire(e,d)
  if action.is_empty():action=Batteries83.choose(e,d)
  if action.is_empty():
   action=Tactics86.rifle_lane(e,d)
