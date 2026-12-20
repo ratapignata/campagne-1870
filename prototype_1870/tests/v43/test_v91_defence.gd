@@ -13,6 +13,20 @@ func _initialize():
  for k in range(2):
   a=brain.choose(observed(e));check(a.kind=="fire" and a.unit=="fr_9" and dispatch(e,a) and e.validate(e.state),"two real paid rifle salvos precede the unrelated gun's travel")
  check(e.state.units[0].ap==0 and e.state.units[1].ap==16,"rifle volleys pay all four PA without borrowing another unit's budget")
+ e=small(["fr_9","fr_7","fr_8","fr_14","pru_36","qg_fr_Pellé","fr_12"],[[10,5],[11,5],[13,10],[18,6],[10,9],[9,2],[8,2]])
+ e.state.units[0].entrenched=true;e.state.units[4].strength=1200;e.state.units[4].casualties=1700
+ for c in [[10,5],[10,7],[9,5],[11,6]]:e.pack.map.tiles[e.index(Vector2i(c[0],c[1]))]="forest"
+ brain=bot();a=brain.choose(observed(e));var stage_cost=e.path_cost(a.path,0) if a.has("path") else -1
+ check(a.kind=="move" and a.unit=="fr_9" and dispatch(e,a) and e.state.units[0].ap==16-stage_cost and not e.state.units[0].entrenched,"silent dug spare opens a V85 firing lane instead of being held idle")
+ e.end_side();e.end_side()
+ for n in range(1,e.state.units.size()):
+  if int(e.state.units[n].side)==0:e.state.units[n].done=true
+ brain=bot();var contributed=false;var firing_cell=e.state.units[0].cell.duplicate()
+ for k in range(3):
+  a=brain.choose(observed(e));var native_order=a.kind in ["formation","entrench","fire"] and a.get("unit","")=="fr_9"
+  check(native_order and dispatch(e,a) and e.validate(e.state) and e.state.units[0].cell==firing_cell,"next activation pays native preparation or fire without abandoning the new lane")
+  if a.kind=="fire":contributed=true;break
+ check(contributed,"paid staging produces a real rifle volley on the next activation")
  e=small(["fr_9","fr_7","fr_14","qg_fr_Pellé","pru_36"],[[13,10],[11,5],[18,6],[11,8],[25,18]])
  brain=bot();a=brain.choose(observed(e));check(a.kind=="entrench" and dispatch(e,a) and e.state.units[0].ap==8 and e.state.units[0].cell==[13,10],"Woerth holds and actually digs with the native two PA")
  e=small(["fr_9","pru_36","qg_fr_Pellé","fr_7","fr_10","fr_14"],[[10,3],[10,7],[9,0],[11,5],[13,10],[18,6]])

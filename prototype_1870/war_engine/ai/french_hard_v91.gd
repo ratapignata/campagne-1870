@@ -26,7 +26,7 @@ func current_defence(e):
  source_posts={}
  for n in d.supply_guards:source_posts[str(e.state.units[n].id)]=int(d.supply_guards[n])
  for n in d.origin_links:
-  if e.can_act(n) and Fields87.keep_position(e,d,n):
+  if e.can_act(n) and retained_post(e,d,n):
    protected_posts[str(e.state.units[n].id)]=true
    if e.artillery(n):protected_guns[str(e.state.units[n].id)]=true
  var edge=Eastern.context(e,d)
@@ -136,3 +136,15 @@ func continue_relocation(e) -> Dictionary:
  var d=current_defence(e)
  if not Charges.charge_forecast(e,d,self,n,j).allowed:return {}
  return {"kind":"assault","unit":e.state.units[n].id,"target":e.state.units[j].id}
+
+func retained_post(e,d,n: int) -> bool:
+ if not Fields87.keep_position(e,d,n):return false
+ if e.artillery(n) or not e.objective_at(e.unit_cell(e.state.units[n])).is_empty():return true
+ # A calm covered post prepares for future contact. A near observed enemy
+ # behind a blocked lane must not freeze V85's paid move into useful range.
+ if d.enemy_distance(e,e.unit_cell(e.state.units[n]))>int(e.weapon(n).range):return true
+ var u=e.state.units[n];var ap=int(u.ap);var done=bool(u.done)
+ u.ap=e.max_ap(n);u.done=false
+ var useful=not Plan79.Fire.targets(e,n).is_empty()
+ u.ap=ap;u.done=done
+ return useful
