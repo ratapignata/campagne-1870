@@ -32,8 +32,9 @@ func _initialize():
  # are both payable; prepared-position two-volley coverage remains above.
  e=small(["fr_9","pru_36","qg_fr_Pellé"],[[10,3],[10,6],[9,1]])
  e.pack.map.tiles[e.unit_cell(e.state.units[0])]="forest";brain=bot();action=brain.choose(observed(e))
- check(action.kind=="entrench" and dispatch(e,action) and e.state.units[0].ap==8,"covered regiment pays its requested two-PA preparation")
- action=brain.choose(observed(e));check(action.kind=="fire" and dispatch(e,action) and e.state.units[0].ap==0 and e.state.units[0].entrenched,"remaining native volley is paid without a free entrenchment")
+ var prepared_first=action.kind=="entrench"
+ check(action.kind in ["fire","entrench"] and dispatch(e,action) and e.state.units[0].ap==8 and bool(e.state.units[0].entrenched)==prepared_first,"V85 volley or covered preparation pays its real two PA")
+ action=brain.choose(observed(e));check(action.kind=="fire" and dispatch(e,action) and e.state.units[0].ap==0 and bool(e.state.units[0].entrenched)==prepared_first,"second native volley is paid with no free fieldworks")
  # Proactive HQ shelter is lateral, supplied and escorted rather than row0.
  e=small(["qg_fr_Pellé","fr_8","fr_9","pru_37"],[[10,1],[9,3],[11,3],[10,4]])
  pd=planning(e);p=pd[0];d=pd[1];state=p.state.duplicate(true);occupancy=p.planning_occupants.duplicate(true);action=Plan79.headquarters(p,d)

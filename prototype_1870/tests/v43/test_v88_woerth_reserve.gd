@@ -19,3 +19,7 @@ func _initialize():
   if action.kind=="end":break
  check(moved,"whole-scenario regression reproduces and repairs the missing central reserve")
  print("V88 WOERTH RELIEF RESERVE ",checks-failures,"/",checks);quit(1 if failures else 0)
+
+# Acquired Wœrth/nearby-wood behaviour is exercised through the active router.
+func bot():
+ var a=AI.new();a.profiles=profiles;return a

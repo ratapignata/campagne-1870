@@ -80,3 +80,10 @@ func _initialize():
  e.state.ai_difficulty="medium";check(is_equal_approx(e.french_fire_received_factor(),0.85),"French AI Normal has the authorized fifteen percent reduction")
  e.state.human_side=0;check(e.french_fire_received_factor()==1.0,"French player receives no AI protection")
  print("V86 PREPARED FIRE AND BATTERY CHARGES ",checks-failures,"/",checks);quit(1 if failures else 0)
+
+# Historical policy reference; do not conflate this with the active V91 route.
+func bot():
+ var a=AI.new();a.profiles=profiles
+ a.french_hard_brain=Hard86.new()
+ a.french_hard_brain.profiles=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles_v75.json"))
+ return a

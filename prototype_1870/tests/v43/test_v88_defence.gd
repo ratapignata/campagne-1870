@@ -92,3 +92,10 @@ func _initialize():
  check(is_equal_approx(e.french_fire_received_factor(),0.75),"Hard protection unchanged at twenty-five percent")
  e.state.ai_difficulty="medium";check(is_equal_approx(e.french_fire_received_factor(),0.85),"Normal protection unchanged at fifteen percent")
  print("V88 CORRIDORS POSTS AND MOUNTED RESERVE ",checks-failures,"/",checks);quit(1 if failures else 0)
+
+# Historical policy reference; do not conflate this with the active V91 route.
+func bot():
+ var a=AI.new();a.profiles=profiles
+ a.french_hard_brain=H88.new()
+ a.french_hard_brain.profiles=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles_v75.json"))
+ return a

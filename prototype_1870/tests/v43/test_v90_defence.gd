@@ -65,3 +65,10 @@ func _initialize():
  check(bot().choose(view)==frozen.choose(view) and is_equal_approx(e.french_fire_received_factor(),.85),"Normal remains frozen V75 with fifteen percent protection")
  e.state.ai_difficulty="hard";check(is_equal_approx(e.french_fire_received_factor(),.75),"Hard protection stays twenty-five percent")
  print("V90 COHESION MAJOR DEPTH AND RETURN TO FIRE ",checks-failures,"/",checks);quit(1 if failures else 0)
+
+# Historical policy reference; do not conflate this with the active V91 route.
+func bot():
+ var a=AI.new();a.profiles=profiles
+ a.french_hard_brain=H90.new()
+ a.french_hard_brain.profiles=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles_v75.json"))
+ return a

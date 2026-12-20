@@ -67,3 +67,6 @@ func _initialize():
  check(is_equal_approx(e.french_fire_received_factor(),0.75),"Hard protection remains exactly twenty-five percent")
  e.state.ai_difficulty="medium";check(is_equal_approx(e.french_fire_received_factor(),0.85),"Normal protection remains exactly fifteen percent")
  print("V87 PREPARED POSITIONS AND CANNON STABILITY ",checks-failures,"/",checks);quit(1 if failures else 0)
+
+func bot():
+ var a=AI.new();a.profiles=profiles;return a

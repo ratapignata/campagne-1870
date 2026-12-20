@@ -76,3 +76,10 @@ func _initialize():
  check(is_equal_approx(e.french_fire_received_factor(),.85),"Normal protection stays fifteen percent")
  e.state.ai_difficulty="hard";check(is_equal_approx(e.french_fire_received_factor(),.75),"Hard protection stays twenty-five percent")
  print("V89 PREPARED LINES AND EARLY WITHDRAWAL ",checks-failures,"/",checks);quit(1 if failures else 0)
+
+# Historical policy reference; do not conflate this with the active V91 route.
+func bot():
+ var a=AI.new();a.profiles=profiles
+ a.french_hard_brain=H89.new()
+ a.french_hard_brain.profiles=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles_v75.json"))
+ return a

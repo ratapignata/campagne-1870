@@ -29,8 +29,9 @@ func _initialize():
  action=brain.choose(observed(e));check(action.kind=="fire" and dispatch(e,action) and e.state.units[0].ap==0,"second legal volley is taken rather than optional digging or movement")
  e=small(["fr_9","pru_36","qg_fr_Pellé"],[[10,3],[10,6],[9,1]])
  e.pack.map.tiles[e.unit_cell(e.state.units[0])]="forest";brain=bot();action=brain.choose(observed(e))
- check(action.kind=="entrench" and dispatch(e,action) and e.state.units[0].ap==8,"V86 forest entrenchment pays two PA while preserving a real volley")
- action=brain.choose(observed(e));check(action.kind=="fire" and dispatch(e,action) and e.state.units[0].ap==0 and e.state.units[0].entrenched,"four PA are used on paid preparation and a legal volley")
+ var prepared_first=action.kind=="entrench"
+ check(action.kind in ["fire","entrench"] and dispatch(e,action) and e.state.units[0].ap==8 and bool(e.state.units[0].entrenched)==prepared_first,"V85 volley or covered preparation pays its real two PA")
+ action=brain.choose(observed(e));check(action.kind=="fire" and dispatch(e,action) and e.state.units[0].ap==0 and bool(e.state.units[0].entrenched)==prepared_first,"second native volley is paid with no free fieldworks")
  e=small(["fr_9","pru_36","qg_fr_Pellé"],[[10,3],[10,7],[9,1]]);e.state.units[0].formation="column";brain=bot();action=brain.choose(observed(e))
  check(action.kind=="formation" and dispatch(e,action) and e.state.units[0].ap==12 and e.state.units[0].formation!="column","marching column pays its existing combat-formation change while retaining a real volley")
  action=brain.choose(observed(e));check(action.kind=="fire" and dispatch(e,action) and e.state.units[0].ap==4,"changed formation really fires in the same activation, paying both costs")
