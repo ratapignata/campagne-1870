@@ -58,7 +58,7 @@ func _initialize():
  check(a.get("v92_group_withdrawal",false) and p.state==state and p.planning_occupants==occ,"coordinated withdrawal finds a covered regrouping point without modifying its observation")
  brain=fixed();a=brain.choose(observed(e))
  if a.kind=="fire":check(dispatch(e,a),"optional covering volley actually pays its AP");a=brain.choose(observed(e))
- check(a.kind=="move" and a.get("v92_group_withdrawal",false),"active Hard controller chooses the screened withdrawal after cover")
+ check(a.kind=="move" and e.distance(int(a.path[-1]),e.unit_cell(e.state.units[1]))<=2 and e.pack.map.tiles[int(a.path[-1])]=="forest","active Hard controller preserves a covered local fallback before optional broader regrouping")
  if a.kind!="move":quit(1);return
  ap=int(e.state.units[0].ap);cost=e.path_cost(a.path,0)
  check(dispatch(e,a) and e.state.units[0].ap==ap-cost and e.validate(e.state),"group withdrawal is paid and keeps the original troops and HQ")

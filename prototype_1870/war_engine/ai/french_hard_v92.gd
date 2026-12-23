@@ -61,7 +61,6 @@ func v85_with_acquis(e,d) -> Dictionary:
  var action=Woerth85.occupy(e,d)
  if action.is_empty():action=Plan79.headquarters(e,d,true)
  if action.is_empty():action=Logistics80.counter(e,d,self)
- if action.is_empty():action=Groups92.withdrawal(e,d)
  if action.is_empty():action=Positions84.fallback(e,d)
  if action.is_empty():action=Plan79.Prepared.corridor_escape(e,d)
  if action.is_empty() and Collective.emergency({"state":e.state}):action=Collective.reconnect_battery(e,d)
@@ -71,6 +70,7 @@ func v85_with_acquis(e,d) -> Dictionary:
  if action.is_empty():action=CurrentSector.evacuate_gun(e,d)
  if action.is_empty():action=CurrentSector.rescue(e,d)
  if action.is_empty():action=withdrawal(e,d)
+ if action.is_empty():action=Groups92.withdrawal(e,d)
  if action.is_empty():action=Help92.early_relief(e,d)
  if action.is_empty():action=Positions84.relief(e,d)
  if action.is_empty():action=Relief.choose(e,d)
@@ -99,7 +99,6 @@ func v85_with_acquis(e,d) -> Dictionary:
  if action.is_empty():
   action=Corridors88.headquarters(e,d)
   if not action.is_empty():action.v91_hq_support=true
- if action.is_empty():action=optional_posts(e,Productive92.choose.bind(e,d))
  if action.is_empty():action=optional_posts(e,Batteries83.choose.bind(e,d))
  if action.is_empty():action=Groups92.source_watch(e,d)
  if action.is_empty():action=optional_posts(e,Reserves83.support.bind(e,d))
@@ -117,6 +116,18 @@ func v85_with_acquis(e,d) -> Dictionary:
  if action.is_empty():action=optional_posts(e,Logistics80.guard.bind(e,d))
  if action.is_empty():action=optional_posts(e,Plan79.Fire.relocation.bind(e,d))
  if action.is_empty():action=optional_posts(e,base_urgent.bind(e,d))
+ if action.is_empty():action=late_batteries(e,d)
  if action.has("logistics_target"):return action
  var cover=Plan79.covering_volley(e,d,action)
  return action if cover.is_empty() else cover
+
+# Productive return supplements the existing planner; it must not replace
+# an established V85 position or chase a target on the arrival activation.
+func late_batteries(e,d) -> Dictionary:
+ var saved={}
+ for n in d.origin_links:
+  if e.artillery(n) and int(e.state.turn)<=int(e.state.units[n].get("arrival_turn",1)):
+   saved[n]=e.state.units[n].done;e.state.units[n].done=true
+ var action=optional_posts(e,Productive92.choose.bind(e,d))
+ for n in saved:e.state.units[n].done=saved[n]
+ return action

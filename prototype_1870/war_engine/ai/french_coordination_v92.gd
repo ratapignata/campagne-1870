@@ -15,7 +15,12 @@ static func warned(e,d,n: int) -> bool:
   if e.distance(at,enemy)>4:continue
   count+=1;pressure+=e.attack_power_against(j,n)
   if absi(e.cell(enemy).y-rear)<absi(e.cell(at).y-rear):behind+=1
- return count>=2 and behind>0 and d.safe_exits(e,n,at)<=3 and pressure>=d.holding_power(e,n,-1,at)
+ var defence=d.holding_power(e,n,-1,at)
+ # Match the existing V85 collective estimate: nearby regiments contribute
+ # real native holding power. Occupied friendly exits alone are not a rout.
+ for ally in d.origin_links:
+  if ally!=n and Infantry.infantry(e,ally) and e.state.units[ally].morale!="routed" and e.distance(at,e.unit_cell(e.state.units[ally]))<=2:defence+=d.holding_power(e,ally,-1,e.unit_cell(e.state.units[ally]))
+ return count>=2 and behind>0 and d.safe_exits(e,n,at)<=3 and pressure>=defence
 
 static func alarms(e,d) -> Dictionary:
  var result={}
@@ -48,10 +53,13 @@ static func withdrawal(e,d) -> Dictionary:
   choices.append({"n":n,"priority":int(not u.get("command_ok",true) and not u.get("supply_ok",true))*100+int(u.get("isolation_turns",0))*20-d.safe_exits(e,n,e.unit_cell(u))})
  choices.sort_custom(func(a,b):return a.priority>b.priority if a.priority!=b.priority else a.n<b.n)
  for choice in choices:
-  var n=int(choice.n);var u=e.state.units[n];var start=e.unit_cell(u);var reach=e.reach(n);var ranked=[];var source=e.pack.rules.support.supply_sources[0][0];var entry=e.index(Vector2i(source[0],source[1]));var before=d.encirclement_risk(e,n,start)
+  var n=int(choice.n);var u=e.state.units[n];var start=e.unit_cell(u);var reach=e.reach(n);var ranked=[];var source=e.pack.rules.support.supply_sources[0][0];var entry=e.index(Vector2i(source[0],source[1]));var before=d.encirclement_risk(e,n,start);var anchor=d.anchor(e,n)
   for at in reach.costs:
    if at==start or e.unit_at(at)>=0 or d.enemy_distance(e,at)<=1:continue
    if e.distance(at,entry)>e.distance(start,entry):continue
+   # Preserve V84/V85 local depth while links still work. A real double cut
+   # may use a longer paid escape to a supplied screen.
+   if d.origin_links[n].command_ok and d.origin_links[n].supply_ok and anchor>=0 and e.distance(at,anchor)>3:continue
    var nearby=0;var same_group=0
    for ally in d.origin_links:
     if ally==n or not Infantry.infantry(e,ally) or alerts[ally] or e.distance(at,e.unit_cell(e.state.units[ally]))>2:continue

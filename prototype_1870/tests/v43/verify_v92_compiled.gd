@@ -79,6 +79,25 @@ func _initialize():
  check(held.kind=="end" and ai.french_hard_brain.held_sorties==held_record and int(e.state.units[0].ap)==16 and not e.state.units[0].done,"compiled held decision preserves native AP/done and avoids repeating unchanged policy")
  var old_enemy=ai.french_hard_brain.held_enemy;e.state.units[1].deployed=true;view=e.observation(0,[1,3,4]);before=view.duplicate(true);ai.choose(view)
  check(ai.french_hard_brain.held_enemy!=old_enemy and view==before,"compiled holding memory reopens on changed observed threats")
+ # Supported infantry must not be evaluated as an isolated regiment.
+ ids=["fr_15","fr_14","fr_13","fr_12","qg_fr_Raoult","qg_fr_Pellé","pru_36","pru_37"];cells=[[18,7],[17,6],[18,6],[17,7],[15,3],[16,3],[21,5],[22,6]];pack.units=[];pack.map.tiles.fill("plain")
+ for id in ids:
+  for u in source:
+   if u.id==id:pack.units.append(u.duplicate(true))
+ for k in range(ids.size()):pack.units[k].cell=cells[k];pack.units[k].arrival_turn=1
+ e=Rules.new(pack);e.new_game(1,"hard");e.state.side=0;e.state.seed=918536;e.state.ai_style=1
+ for n in range(e.state.units.size()):
+  e.state.units[n].formation="line"
+  if int(e.state.units[n].side)==0:e.state.units[n].done=n!=0
+ for n in range(4):e.pack.map.tiles[e.unit_cell(e.state.units[n])]="forest"
+ e.refresh_support(false);e.refresh_intel();ai=AI.new();ai.profiles=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles.json"))
+ view=e.observation(0,[6,7]);before=view.duplicate(true);var defend=ai.choose(view);var native_plan=load("res://war_engine/ai/planning_engine.gd").new(view.pack,view.state);var native_def=ai.french_hard_brain.current_defence(native_plan)
+ check(e.validate(e.state) and not native_def.needs_withdrawal(native_plan,0,native_plan.unit_cell(native_plan.state.units[0])) and not ai.french_hard_brain.Groups92.warned(native_plan,native_def,0),"compiled warning counts nearby native defending regiments")
+ check(defend.kind in ["fire","entrench"] and defend.unit=="fr_15" and view==before,"compiled collective line holds and contributes instead of retreating prematurely")
+ var defend_paid=false
+ if defend.kind=="fire":defend_paid=e.fire(0,e.unit_index(defend.target)).status=="ok"
+ elif defend.kind=="entrench":defend_paid=e.entrench(0)
+ check(defend_paid and int(e.state.units[0].ap)==8 and e.state.units[0].cell==[18,7] and e.validate(e.state),"compiled supported defence pays two native PA and retains the forest line")
  var compiled={}
  for folder in ["res://war_engine/ai","res://war_engine/core"]:
   for file in DirAccess.get_files_at(folder):
