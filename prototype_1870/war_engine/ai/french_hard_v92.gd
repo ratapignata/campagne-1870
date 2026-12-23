@@ -5,6 +5,46 @@ const Groups92=preload("res://war_engine/ai/french_coordination_v92.gd")
 const Help92=preload("res://war_engine/ai/french_support_v92.gd")
 const Productive92=preload("res://war_engine/ai/french_batteries_v90.gd")
 func sortie_rules():return Safe92
+# Holding a regiment is a planning choice, not a live done/AP mutation.
+# Reopen it for changed observed threats, native links/exits, an affordable
+# volley, preparations or Wœrth relief. No enemy outside the view is consulted.
+var held_sorties: Dictionary={}
+var held_phase: String=""
+var held_enemy: String=""
+func sortie_context(e,n: int) -> String:
+ var u=e.state.units[n];var at=e.unit_cell(u);var exits=[];var escape=e.retreat_escape(n)
+ for next in e.neighbours(at):
+  if escape.has(next) and e.unit_at(next)<0 and e.step_cost(n,at,next)>=0:exits.append(next)
+ exits.sort()
+ return JSON.stringify([u.cell,u.ap,u.strength,u.morale,u.cohesion,u.get("command_ok",true),u.get("supply_ok",true),u.get("encircled",false),exits])
+func held_targets(e,n: int) -> String:
+ var ids=[]
+ if not e.cavalry(n):
+  for j in Plan79.Fire.targets(e,n):ids.append(str(e.state.units[j].id))
+ ids.sort();return JSON.stringify(ids)
+func declined_sortie(e,n):held_sorties[str(e.state.units[n].id)]={"context":sortie_context(e,n),"targets":held_targets(e,n)}
+func choose(view: Dictionary) -> Dictionary:
+ var phase=str(view.state.turn)+":"+str(view.state.side);var foes=[]
+ for u in view.state.units:
+  if int(u.side)!=int(view.state.side):foes.append(u)
+ var enemy=JSON.stringify(foes)
+ if phase!=held_phase or enemy!=held_enemy:held_sorties={}
+ held_phase=phase;held_enemy=enemy
+ if held_sorties.is_empty():return super.choose(view)
+ var e=Rules.new(view.pack,view.state);var work=view.duplicate(true)
+ for id in held_sorties.keys():
+  var n=e.unit_index(id)
+  if n<0 or not e.can_act(n) or sortie_context(e,n)!=str(held_sorties[id].context):held_sorties.erase(id);continue
+  var reopen=held_targets(e,n)!=str(held_sorties[id].targets)
+  reopen=reopen or e.rally_status(n)=="ok" or e.entrench_status(n)=="ok" and e.pack.map.tiles[e.unit_cell(e.state.units[n])] in ["forest","village"]
+  if not reopen:
+   for goal in e.objective_definitions():
+    if str(goal.id)!="elsasshausen" or e.objective_owner(goal)!=int(e.state.side) or e.unit_at(e.objective_cell(goal))>=0 or e.distance(e.unit_cell(e.state.units[n]),e.objective_cell(goal))>4:continue
+    if e.reach(n).costs.has(e.objective_cell(goal)):reopen=true;break
+  if reopen:held_sorties.erase(id)
+  else:work.state.units[n].done=true
+ return super.choose(work)
+
 func current_defence(e):
  var d=super.current_defence(e)
  protected_posts.merge(Groups92.screens(e,d))

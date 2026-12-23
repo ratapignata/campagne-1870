@@ -2,6 +2,7 @@ extends "res://war_engine/ai/french_hard_v91.gd"
 const Sortie=preload("res://war_engine/ai/french_sortie_safety.gd")
 
 func sortie_rules():return Sortie
+func declined_sortie(_e,_n):pass
 
 func choose(view: Dictionary) -> Dictionary:
  var work=view;var e=null;var d=null;var safety=sortie_rules()
@@ -25,6 +26,7 @@ func choose(view: Dictionary) -> Dictionary:
   if not target.is_empty():return accept(e,{"kind":"fire","unit":action.unit,"target":target})
   if e.entrench_status(n)=="ok" and e.pack.map.tiles[e.unit_cell(e.state.units[n])] in ["forest","village"]:return accept(e,{"kind":"entrench","unit":action.unit})
   if e.rally_status(n)=="ok":return accept(e,{"kind":"rally","unit":action.unit})
+  declined_sortie(e,n)
   # Planning-only exclusion preserves real AP, state and other units' turns.
   work=work.duplicate(true)
   for u in work.state.units:

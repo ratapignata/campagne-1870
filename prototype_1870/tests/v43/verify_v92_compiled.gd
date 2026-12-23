@@ -64,6 +64,21 @@ func _initialize():
  if paid_extract:
   var old_ap=int(e.state.units[0].ap);var cost=e.path_cost(extraction.path,0);paid_extract=e.move(0,extraction.path) in ["moved","capture","discovered"] and int(e.state.units[0].ap)==old_ap-cost and e.validate(e.state)
  check(paid_extract,"compiled cavalry actually escapes subsequent volleys using only its remaining native AP")
+ # Compiled strategic holding: no repeated unsafe sortie or real PA loss.
+ ids=["fr_29","art_pr_Schachtmeyer0","qg_fr_Lartigue","pru_36","pru_37"];cells=[[23,8],[23,9],[19,3],[25,5],[27,9]];pack.units=[];pack.map.tiles.fill("plain")
+ for id in ids:
+  for u in source:
+   if u.id==id:pack.units.append(u.duplicate(true))
+ for k in range(ids.size()):pack.units[k].cell=cells[k];pack.units[k].arrival_turn=1
+ e=Rules.new(pack);e.new_game(1,"hard");e.state.side=0;e.state.seed=918536;e.state.ai_style=1;e.state.units[2].done=true
+ for n in range(e.state.units.size()):e.state.units[n].formation="none" if e.cavalry(n) or e.artillery(n) else "line"
+ e.refresh_support(false);e.refresh_intel();ai=AI.new();ai.profiles=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles.json"))
+ view=e.observation(0,[1,3,4]);before=view.duplicate(true);var held=ai.choose(view)
+ check(held.kind=="end" and ai.french_hard_brain.held_sorties.has("fr_29") and view==before,"compiled controller naturally holds an unsafe sortie without mutating its view")
+ var held_record=ai.french_hard_brain.held_sorties.duplicate(true);held=ai.choose(view)
+ check(held.kind=="end" and ai.french_hard_brain.held_sorties==held_record and int(e.state.units[0].ap)==16 and not e.state.units[0].done,"compiled held decision preserves native AP/done and avoids repeating unchanged policy")
+ var old_enemy=ai.french_hard_brain.held_enemy;e.state.units[1].deployed=true;view=e.observation(0,[1,3,4]);before=view.duplicate(true);ai.choose(view)
+ check(ai.french_hard_brain.held_enemy!=old_enemy and view==before,"compiled holding memory reopens on changed observed threats")
  var compiled={}
  for folder in ["res://war_engine/ai","res://war_engine/core"]:
   for file in DirAccess.get_files_at(folder):
