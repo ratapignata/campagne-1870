@@ -1,0 +1,19 @@
+{
+  "version": "0.8.91.1",
+  "code": 40,
+  "bytes": 89701605,
+  "sha256": "c81c6e965e081b57f665ec64086a88efa2cf49fbdf2315b99afce20ec701bd9e",
+  "same_certificate_as_V91": true,
+  "CRC_valid": true,
+  "zipalign_valid": true,
+  "compiled_AI_and_core_match_native_compiled_smoke": 84,
+  "compiled_smoke_checks": 7,
+  "unchanged_existing_runtime_files": 285,
+  "changed_existing_runtime_files": [
+    "assets/war_engine/presentation/main.gdc",
+    "assets/war_engine/ai/tactical_ai.gdc"
+  ],
+  "new_full_20_turn_battle_run": false,
+  "physical_device_test": false,
+  "emulator_test": false
+}
