@@ -9,7 +9,6 @@ static func local(e,n: int,at: int=-1) -> bool:
  if n<0 or int(e.state.units[n].side)!=0 or e.artillery(n) or e.headquarters(n):return false
  if e.cavalry(n):return true
  if at<0:at=e.unit_cell(e.state.units[n])
- if e.pack.map.tiles[e.unit_cell(e.state.units[n])] in ["forest","village"]:return true
  for goal in e.objective_definitions():
   if str(goal.id)=="niederwald":return e.distance(at,e.objective_cell(goal))<=5
  return false
