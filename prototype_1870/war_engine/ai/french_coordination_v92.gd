@@ -17,14 +17,19 @@ static func warned(e,d,n: int) -> bool:
   if absi(e.cell(enemy).y-rear)<absi(e.cell(at).y-rear):behind+=1
  return count>=2 and behind>0 and d.safe_exits(e,n,at)<=3 and pressure>=d.holding_power(e,n,-1,at)
 
-static func screens(e,d) -> Dictionary:
+static func alarms(e,d) -> Dictionary:
  var result={}
+ for n in d.origin_links:result[n]=warned(e,d,n)
+ return result
+
+static func screens(e,d) -> Dictionary:
+ var result={};var alerts=alarms(e,d)
  for n in d.origin_links:
-  if not warned(e,d,n):continue
+  if not alerts[n]:continue
   var at=e.unit_cell(e.state.units[n]);var best=-1;var value=-INF
   for ally in d.origin_links:
    var u=e.state.units[ally];var pos=e.unit_cell(u)
-   if ally==n or not Infantry.infantry(e,ally) or u.morale!="stable" or warned(e,d,ally):continue
+   if ally==n or not Infantry.infantry(e,ally) or u.morale!="stable" or alerts[ally]:continue
    if not u.get("command_ok",true) or not u.get("supply_ok",true) or e.distance(at,pos)>3:continue
    var score=float(u.strength)*0.01-float(e.distance(at,pos))*10.0
    if u.get("entrenched",false):score+=30.0
@@ -33,9 +38,9 @@ static func screens(e,d) -> Dictionary:
  return result
 
 static func withdrawal(e,d) -> Dictionary:
- var choices=[]
+ var choices=[];var alerts=alarms(e,d)
  for n in d.origin_links:
-  if not e.can_act(n) or not warned(e,d,n):continue
+  if not e.can_act(n) or not alerts[n]:continue
   var u=e.state.units[n];var group=str(u.command_group);var companions=0
   for ally in d.origin_links:
    if ally!=n and Infantry.infantry(e,ally) and str(e.state.units[ally].command_group)==group and e.distance(e.unit_cell(u),e.unit_cell(e.state.units[ally]))<=4:companions+=1
@@ -49,7 +54,7 @@ static func withdrawal(e,d) -> Dictionary:
    if e.distance(at,entry)>e.distance(start,entry):continue
    var nearby=0;var same_group=0
    for ally in d.origin_links:
-    if ally==n or not Infantry.infantry(e,ally) or warned(e,d,ally) or e.distance(at,e.unit_cell(e.state.units[ally]))>2:continue
+    if ally==n or not Infantry.infantry(e,ally) or alerts[ally] or e.distance(at,e.unit_cell(e.state.units[ally]))>2:continue
     nearby+=1
     if str(e.state.units[ally].command_group)==str(u.command_group):same_group+=1
    var covered=e.pack.map.tiles[at] in ["forest","village"]

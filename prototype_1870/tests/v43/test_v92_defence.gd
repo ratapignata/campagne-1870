@@ -50,6 +50,8 @@ func _initialize():
  e=cavalry();t=planning(e);p=t.e;state=p.state.duplicate(true);pack=p.pack.duplicate(true);occ=p.planning_occupants.duplicate()
  Safe92.permits(p,0,{"kind":"assault","unit":"fr_30","target":"art_pr_Gersdorff0"})
  check(p.state==state and p.pack==pack and p.planning_occupants==occ,"success/failure and extraction forecasts restore deployed guns, troops, PA and every occupancy")
+ e=ambush();t=planning(e)
+ check(Safe92.fallback(t.e,0)==Guard.fallback(t.e,0),"ranked native safety forecasts preserve exhaustive fallback choice and tie order")
  e=group_case();t=planning(e);p=t.e;b=t.b;d=t.d;state=p.state.duplicate(true);occ=p.planning_occupants.duplicate()
  check(b.Groups92.warned(p,d,0) and b.Groups92.screens(p,d).has("fr_14"),"closing flank retains a connected regiment of the same formation as a withdrawal screen")
  a=b.Groups92.withdrawal(p,d)

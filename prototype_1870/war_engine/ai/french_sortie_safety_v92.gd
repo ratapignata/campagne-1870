@@ -89,7 +89,7 @@ static func emergency_escape(e,d,n: int,action: Dictionary,pending: Dictionary={
 
 static func fallback(e,n: int) -> Dictionary:
  if not e.can_act(n):return {}
- var old=e.state.units[n].cell.duplicate();var start=e.unit_cell(e.state.units[n]);var reach=e.reach(n);var best={};var value=-INF
+ var old=e.state.units[n].cell.duplicate();var start=e.unit_cell(e.state.units[n]);var reach=e.reach(n);var ranked=[]
  for at in reach.costs:
   if at==start or e.unit_at(at)>=0:continue
   var covered=e.pack.map.tiles[at] in ["forest","village"]
@@ -100,13 +100,20 @@ static func fallback(e,n: int) -> Dictionary:
    for ally in range(e.state.units.size()):
     if ally!=n and e.alive(ally) and int(e.state.units[ally].side)==0 and not e.artillery(ally) and not e.headquarters(ally) and e.distance(at,e.unit_cell(e.state.units[ally]))<=2:screened=true;break
    if not screened:continue
-  var c=e.cell(at);e.set_planning_cell(n,[c.x,c.y]);var r=report(e,n);var safe=viable(r) and position_safe(e,n);e.set_planning_cell(n,old)
-  if not safe:continue
-  var rear=int(e.pack.rules.support.rear_rows[0])
+  var c=e.cell(at);var rear=int(e.pack.rules.support.rear_rows[0])
   if absi(c.y-rear)>absi(e.cell(start).y-rear):continue
+  e.set_planning_cell(n,[c.x,c.y]);var r=report(e,n);e.set_planning_cell(n,old)
+  if not viable(r):continue
   var score=float(r.exits)*10.0-float(reach.costs[at])*8.0+(25.0 if covered else 0.0)
-  if score>value:value=score;best=Sector.move_order(e,n,at,reach);best.v911_safe_withdrawal=true
- return best
+  ranked.append({"at":at,"score":score,"order":ranked.size()})
+ # Same maximum score/tie order as exhaustive selection, but an expensive
+ # enemy-move forecast is unnecessary for candidates below the first safe one.
+ ranked.sort_custom(func(a,b):return a.score>b.score if a.score!=b.score else a.order<b.order)
+ for choice in ranked:
+  var at=int(choice.at);var c=e.cell(at);e.set_planning_cell(n,[c.x,c.y]);var safe=position_safe(e,n);e.set_planning_cell(n,old)
+  if safe:
+   var action=Sector.move_order(e,n,at,reach);action.v911_safe_withdrawal=true;return action
+ return {}
 
 # A forecast of the next native firing budget, from observed units only.
 # No live unit, weapon variance, ammunition or PA is changed.

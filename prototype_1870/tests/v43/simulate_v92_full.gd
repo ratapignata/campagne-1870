@@ -113,7 +113,7 @@ func _initialize():
    var view=e.observation(side);var before=view.duplicate(true);var stamp=Time.get_ticks_msec();var a=french.choose(view) if side==0 else prussian.choose(view);var ms=Time.get_ticks_msec()-stamp;chosen_ms+=ms
    var actor=e.unit_index(str(a.get("unit","")))
    report.actions.append({"turn":turn,"side":side,"action":a,"ms":ms,"cell_before":e.state.units[actor].cell.duplicate() if actor>=0 else [],"terrain_before":str(e.pack.map.tiles[e.unit_cell(e.state.units[actor])]) if actor>=0 else "","AP_before":int(e.state.units[actor].ap) if actor>=0 else -1})
-   if step%20==0:print("FULL95 ",label," T",turn,"/",side," #",step," ",a.kind," ",ms,"ms")
+   if step%5==0 or ms>10000:print("FULL95 ",label," T",turn,"/",side," #",step," ",a.kind," ",ms,"ms")
    check(view==before,"observation immutable")
    if a.kind=="end":
     if side==0:
