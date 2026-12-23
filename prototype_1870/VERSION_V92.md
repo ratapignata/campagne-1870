@@ -1,0 +1,14 @@
+# V92 — défense française coordonnée
+
+Version d’essai indépendante de V91.1 : 0.8.92, code Android 41. Normal reste V75 avec 15 % de réduction des dégâts de tir reçus par l’IA française. Difficile conserve 25 %. Ces protections existantes concernent les tirs d’infanterie et d’artillerie, pas les assauts, captures ou redditions.
+
+1. Sécurité des sorties étendue à toute la cavalerie française et à l’infanterie quittant un terrain couvert. La prévision conserve les issues de succès et d’échec, une batterie qui survit à son recul, les salves payables avec le budget natif observé et un dégagement avec les PA réellement restants. Une charge légale favorable reste possible ; elle n’impose aucune déroute. Après une charge exposée au feu, une extraction payée précède les affectations facultatives.
+2. Repli sous couverture d’un régiment proche, vers une position regroupée reliée au QG et à la source réelle. Les écrans utiles restent disponibles pour tirer. Les approches du ravitaillement sont surveillées dès qu’un ennemi observé les menace ; aucune activation artificielle à un tour fixe. Les anciens replis d’urgence améliorant une situation encore imparfaite sont conservés.
+3. Protection des batteries par une escorte d’infanterie réellement accessible, sans enlever les garnisons d’objectifs ni consommer leur capacité de tir déjà disponible. Un canon productif tire avant le travail facultatif et conserve son emplacement. Une batterie muette peut rechercher un retour vers un poste couvert par l’infanterie, avec au plus six prévisions coûteuses ; attelage, déplacement et mise en batterie restent payés.
+4. Relève anticipée de Wœrth lorsque plusieurs salves observées menacent un défenseur encore stable et qu’un régiment plus frais peut effectivement prendre sa place. L’ordre suivant remplit la place vacante, y compris après sauvegarde. Les réserves de seconde ligne sont envisagées avant les déplacements facultatifs de recherche de tir. Les salves d’infanterie payables depuis une position utile restent prioritaires.
+
+Graphisme 12, BD 2, Chassepot à 4 hexagones, effectifs, renforts, QG Raoult, combat, charge à 2 PA, ripostes, commandement, ravitaillement, isolement, reddition, 20 tours, score 60/20/20 et format de sauvegarde sont conservés. Aucun nouveau bonus, aucune action gratuite, aucun bouton ajouté. Les sources de moteur et les règles n’ont pas été modifiées.
+
+Même identifiant d’application, répertoire utilisateur et certificat de prototype que V91.1. Une partie reprise conserve les actions déjà jouées ; les nouvelles décisions ne peuvent pas annuler un encerclement déjà achevé. Conserver une copie de sauvegarde si l’on veut comparer les versions.
+
+Voir RAPPORT_V92.md et TESTS_V92.md pour les résultats effectivement obtenus, leurs limites et les fichiers modifiés.

@@ -6,7 +6,7 @@ func _initialize():
  data=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/regimental_trial_v43.json"));profiles=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles.json"))
  var e=small(["fr_9","art_fr_Pellé0","pru_36","qg_fr_Pellé"],[[10,3],[20,8],[10,7],[9,0]])
  var brain=bot();var old=Base85.new();old.profiles=profiles;var view=observed(e);var before=view.duplicate(true);var a=brain.choose(view)
- check(brain.french_hard_brain is Base85 and brain.french_hard_brain.get_script()==load("res://war_engine/ai/french_hard_v91_1.gd"),"active French Hard uses the V91 child of V85")
+ check(brain.french_hard_brain is Base85 and brain.french_hard_brain.get_script()==load("res://war_engine/ai/french_hard_v92.gd"),"active French Hard uses the V91 child of V85")
  var planning=Planning.new(view.pack,view.state);var d=brain.french_hard_brain.current_defence(planning)
  check(d is Model85 and d.get_script()==D87,"V85 defence model only adds the productive-battery shelter correction retained in V88")
  check(a==old.choose(view) and a.kind=="fire" and a.unit=="fr_9" and view==before,"unmodified V85 four-hex volley priority and immutable input")
@@ -60,7 +60,7 @@ func _initialize():
  e.state.ai_difficulty="medium";view=observed(e);var frozen=load("res://war_engine/ai/v75_normal_ai.gd").new();frozen.profiles=profiles
  check(bot().choose(view)==frozen.choose(view) and is_equal_approx(e.french_fire_received_factor(),.85),"Normal remains frozen V75 with fifteen percent protection")
  e=Rules.new(data);e.new_game(1,"hard");check(is_equal_approx(e.french_fire_received_factor(),.75) and e.battle_turn_limit()==20 and e.initial_force(1)==95000,"Hard twenty-five percent, twenty turns and German manpower unchanged")
- check(int(ProjectSettings.get_setting("application/config/android_version_code"))==40 and ProjectSettings.get_setting("application/config/version")=="0.8.91.1","export build metadata identifies this V91 revision")
+ check(int(ProjectSettings.get_setting("application/config/android_version_code"))==41 and ProjectSettings.get_setting("application/config/version")=="0.8.92","export build metadata identifies this V91 revision")
  print("V91 V85 BASE AND SELECTED V88 ACQUISITIONS ",checks-failures,"/",checks);quit(1 if failures else 0)
 
 func bot():

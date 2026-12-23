@@ -1,5 +1,5 @@
 extends "res://tests/v43/test_v91_defence.gd"
-const Fixed=preload("res://war_engine/ai/french_hard_v91_1.gd")
+const Fixed=preload("res://war_engine/ai/french_hard_v92.gd")
 const Guard=preload("res://war_engine/ai/french_sortie_safety.gd")
 func fixed():
  var b=AI.new();b.profiles=profiles;return b

@@ -1,22 +1,24 @@
 extends "res://war_engine/ai/french_hard_v91.gd"
 const Sortie=preload("res://war_engine/ai/french_sortie_safety.gd")
 
+func sortie_rules():return Sortie
+
 func choose(view: Dictionary) -> Dictionary:
- var work=view;var e=null;var d=null
+ var work=view;var e=null;var d=null;var safety=sortie_rules()
  for attempt in range(view.state.units.size()+1):
   var action=super.choose(work)
   if action.kind not in ["move","assault","fire","entrench","rest"]:return action
   if e==null:e=Rules.new(view.pack,view.state)
   var n=e.unit_index(str(action.get("unit","")))
-  if not Sortie.local(e,n) and (not action.has("path") or not Sortie.local(e,n,int(action.path[-1]))):return action
-  var threatened=Sortie.local(e,n) and e.pack.map.tiles[e.unit_cell(e.state.units[n])] not in ["forest","village"] and not Sortie.position_safe(e,n)
-  if Sortie.permits(e,n,action,relocation) and (not threatened or action.kind in ["move","assault"]):return action
+  if not safety.local(e,n) and (not action.has("path") or not safety.local(e,n,int(action.path[-1]))):return action
+  var threatened=safety.local(e,n) and e.pack.map.tiles[e.unit_cell(e.state.units[n])] not in ["forest","village"] and not safety.position_safe(e,n)
+  if safety.permits(e,n,action,relocation) and (not threatened or action.kind in ["move","assault"]):return action
   if action.kind=="move":
    if d==null:d=current_defence(e)
-   if Sortie.emergency_escape(e,d,n,action,relocation):action.v911_existing_withdrawal=true;return action
+   if safety.emergency_escape(e,d,n,action,relocation):action.v911_existing_withdrawal=true;return action
   relocation={}
   if threatened:
-   var retreat=Sortie.fallback(e,n)
+   var retreat=safety.fallback(e,n)
    if not retreat.is_empty():return accept(e,retreat)
   if d==null:d=current_defence(e)
   var target=Plan79.Fire.rifle_target(e,d,n,profiles.hard) if not e.cavalry(n) else ""
