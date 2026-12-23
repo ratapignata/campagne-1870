@@ -1,0 +1,57 @@
+{
+  "version": "0.8.91.1",
+  "android_code": 40,
+  "source_commit": "88e4262a173a81489d3e1f464006c9edb60960ae",
+  "base_V91": "abe069acc422baa3a47269b664a852fafb2367de",
+  "branch": "v91-1-niederwald-safety",
+  "Godot": "4.5.1 stable official",
+  "graphics": 12,
+  "intro_BD": 2,
+  "Normal_15_percent_unchanged": true,
+  "Hard_25_percent_unchanged": true,
+  "native_core_and_rules_unchanged": true,
+  "regression": {
+    "suites": 68,
+    "functional_assertions": 8858,
+    "functional_failed_suites": 0,
+    "strict_clean_suites": 68,
+    "warning_suites": [],
+    "new_targeted_assertions": 26,
+    "compiled_native_checks": 7,
+    "new_full_20_turn_battle_run": false,
+    "exact_player_save_reproduced": false,
+    "physical_Android_test": false,
+    "emulator_test": false
+  },
+  "apk": {
+    "version": "0.8.91.1",
+    "code": 40,
+    "bytes": 89701605,
+    "sha256": "c81c6e965e081b57f665ec64086a88efa2cf49fbdf2315b99afce20ec701bd9e",
+    "same_certificate_as_V91": true,
+    "CRC_valid": true,
+    "zipalign_valid": true,
+    "compiled_AI_and_core_match_native_compiled_smoke": 84,
+    "compiled_smoke_checks": 7,
+    "unchanged_existing_runtime_files": 285,
+    "changed_existing_runtime_files": [
+      "assets/war_engine/presentation/main.gdc",
+      "assets/war_engine/ai/tactical_ai.gdc"
+    ],
+    "new_full_20_turn_battle_run": false,
+    "physical_device_test": false,
+    "emulator_test": false
+  },
+  "artifacts": {
+    "1870_V91_1_Graphisme12_BD2.apk": {
+      "bytes": 89701605,
+      "sha256": "c81c6e965e081b57f665ec64086a88efa2cf49fbdf2315b99afce20ec701bd9e"
+    },
+    "1870_V91_1_Graphisme12_BD2_Sources.zip": {
+      "bytes": 59564886,
+      "sha256": "43bca6ddd63d79d2a40ab41bb7daf29bf9dc10d343525c9170f5d6d53f63edca"
+    }
+  },
+  "source_files_in_archive": 2563,
+  "private_export_bundled": false
+}
