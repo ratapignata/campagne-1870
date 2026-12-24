@@ -1,0 +1,21 @@
+# V92 — tests réellement exécutés
+
+Quatre premiers essais ont été volontairement interrompus aux tours 3, 4, 5 et 13 avant validation, pour réduire des prévisions répétées puis corriger une régression tactique de tenue des objectifs. Ils ne comptent pas comme batailles complètes ni comme tests réussis. Les évaluations d’alerte sont maintenant réutilisées dans une même décision et les positions de repli sont examinées dans leur ordre de score ; un contrôle vérifie la même destination que la recherche exhaustive. Le contrôle global concerne la cavalerie ; l’infanterie conserve le périmètre V91.1 autour de Niederwald et les replis coordonnés restent globaux. La nouvelle campagne ci-dessous porte sur ce code final.
+
+Godot 4.5.1 stable officiel. Branche v92-french-defence, base V91.1 préservée. 144 empreintes d’entrées de jeu figées avant compilation et contrôlées après les tests ; moteur et données inchangés.
+
+- **71 suites, 8 914 contrôles fonctionnels réussis**, zéro assertion échouée. Une suite UI historique réussit 30/30 et sort avec0, mais le lanceur strict la marque en échec sur un avertissement ObjectDB/deux ressources encore utilisées à la fermeture. Ce diagnostic est conservé dans les sorties brutes ; aucun correctif de fuite UI n’est revendiqué. Sorties brutes : tests/results/v92/regression_results.json. Le total de certaines anciennes suites dépend du nombre d’ordres effectivement exécutés ; il n’est pas forcé à celui de V91.1.
+- Nouveau test tests/v43/test_v92_defence.gd : **36/36** ; mémorisation/réactivation **12/12** ; maintien collectif et priorité aux postes natifs **8/8**. Couverture hors rayon de Niederwald, salves de Krupp et mise en batterie payée, absence d’extraction gratuite, véritable charge et dégagement restant, restauration complète des prévisions, repli sous écran et ses liaisons, protection des approches de source, escorte avec budget de tir, canon productif immobile, relève anticipée puis rechargement, refus de relève sans remplaçant payable, Normal conservé, brouillard et métadonnées.
+- Les anciens tests V91.1 de sécurité **26/26**, V91 actif **29/29**, replis V43.17 **20/20**, V83 **33/33** et V84 **43/43** passent. Les vérifications de riposte, isolement, QG Raoult, renforts, sauvegardes/export Android, coûts, protections, graphismes et BD sont incluses. Aucun ancien test n’a été contourné pour masquer un repli bloqué.
+- Programme natif compilé : **15/15**. Les **88 scripts compilés de moteur/IA** correspondent à l’APK et à l’inventaire du pilote de bataille complète.
+- **Une nouvelle bataille complète**, du tour 1 au terme du tour 20, 40 phases/95 unités : **4694 contrôles, zéro échec**, état final terminé, tous les ordres réellement payés. Sauvegarde/relecture complète aux tours 1, 10 et 20. Après interruption du cloud, reprise validée au point de contrôle de fin du tour 15 avec le même code compilé ; les phases inachevées ne sont pas comptées deux fois. État de départ et scénario identiques à la référence automatique V91 réellement exécutée auparavant ; la référence n’est pas présentée comme une nouvelle exécution. Voir RAPPORT_V92.md et les fichiers full_v92* et full_comparison.json.
+- APK version 0.8.92/code41 : signature/certificat, identifiant, CRC, alignement, entrées de compilation et correspondance des scripts vérifiés. Graphisme12 et BD2 conservés.
+- **Non effectués :** essai sur téléphone Android, émulateur, nouvelle bataille Normal, séries statistiques multigraines, reproduction exacte de tous les ordres de la partie humaine V91 reprise sous V91.1. L’avertissement historique de fermeture UI est observé et signalé séparément des assertions fonctionnelles réussies ; la ligne brute passed:false n’est pas changée.
+
+Reproduction ciblée :
+
+```sh
+godot --headless --path prototype_1870 --script res://tests/v43/test_v92_defence.gd
+```
+
+Pilote complet fourni : tests/v43/simulate_v92_full.gd, arguments après `--` : `V92 /tmp/full_v92.json 769233 hard 1`. Il écrit des états de contrôle natifs aux fins de phase et peut reprendre un calcul interrompu avec même état initial, scénario et inventaire compilé. Sur les sources .gd, l’inventaire .gdc est vide ; le contrôle de correspondance avec l’APK provient bien de l’export natif compilé exécuté ici. Le test complet peut être long.
