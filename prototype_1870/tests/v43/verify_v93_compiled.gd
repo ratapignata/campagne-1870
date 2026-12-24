@@ -1,6 +1,7 @@
 extends SceneTree
 const AI=preload("res://war_engine/ai/tactical_ai.gd")
 const Rules=preload("res://war_engine/core/engine.gd")
+const Store=preload("res://war_engine/platform/save_store.gd")
 var checks=0
 var failures=0
 var source: Dictionary
@@ -54,6 +55,28 @@ func _initialize():
  check(ProjectSettings.get_setting("application/config/version")=="0.8.93" and int(ProjectSettings.get_setting("application/config/android_version_code"))==42,"compiled V93 metadata")
  check(is_equal_approx(e.french_fire_received_factor(),.75),"compiled Hard protection25%")
  e.state.ai_difficulty="medium";check(is_equal_approx(e.french_fire_received_factor(),.85),"compiled Normal protection15%")
+ # Own recorded T5 case: all three real paid relief stages in compiled code.
+ var args=OS.get_cmdline_user_args();var fixture_path=args[1] if args.size()>1 else "res://tests/v43/fixtures/v93_woerth_t5.json"
+ var native_state=JSON.parse_string(FileAccess.get_file_as_string(fixture_path))
+ if not native_state is Dictionary:printerr("Expected the own recorded V93 T5 fixture as second argument");quit(1);return
+ e=Rules.new(source,native_state);e.normalize();e.refresh_intel()
+ ai=AI.new();ai.profiles=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles.json"))
+ var old=e.unit_index("fr_9");var fresh=e.unit_index("fr_4");var goal=e.index(Vector2i(13,10));var stage=false;var retired=false;var occupied=false;var paid=true;var restored=false
+ for step in range(16):
+  var seen=e.observation(0);var untouched=seen.duplicate(true);var a=ai.choose(seen);var n=e.unit_index(str(a.get("unit","")));var old_ap=int(e.state.units[n].ap) if n>=0 else 0
+  paid=paid and seen==untouched and enact(e,a) and e.validate(e.state)
+  if a.get("v93_relief_stage",false):
+   stage=true;paid=paid and n==fresh and e.state.units[n].ap==old_ap-e.path_cost(a.path,n)
+   var store=Store.new("user://native_v93_relief.json","native93");var copy=Rules.new(source)
+   restored=store.save_game(e) and store.load_game(copy) and JSON.parse_string(JSON.stringify(e.state))==JSON.parse_string(JSON.stringify(copy.state))
+   e=copy;ai=AI.new();ai.profiles=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles.json"))
+  if a.get("v93_coordinated_relief",false):retired=true
+  if a.get("v93_relief_occupy",false) and n==fresh:occupied=true;break
+  if not paid or a.kind=="end":break
+ check(paid,"compiled joint relief keeps the observed input and pays every native order")
+ check(stage and retired and occupied,"compiled reserve clearance, tired retirement and fresh occupation really execute")
+ check(restored,"compiled full save/load recovers the intermediate joint-relief board")
+ check(e.unit_at(goal)==fresh and e.state.units[fresh].strength>e.state.units[old].strength and e.state.units[fresh].command_ok and e.state.units[fresh].supply_ok and not e.state.units[fresh].encircled,"compiled fresh garrison is present with real liaisons and no free men")
  var compiled={}
  for folder in ["res://war_engine/ai","res://war_engine/core"]:
   for file in DirAccess.get_files_at(folder):
@@ -61,3 +84,16 @@ func _initialize():
  var record={"checks":checks,"failures":failures,"compiled_scripts":compiled,"version":ProjectSettings.get_setting("application/config/version")}
  var f=FileAccess.open(OS.get_cmdline_user_args()[0],FileAccess.WRITE);f.store_string(JSON.stringify(record));f.close()
  print("COMPILED V93 ",checks-failures,"/",checks);quit(1 if failures else 0)
+
+func enact(e,a: Dictionary) -> bool:
+ var n=e.unit_index(str(a.get("unit","")))
+ match a.kind:
+  "move":return e.move(n,a.path) in ["moved","capture","discovered"]
+  "fire":return e.fire(n,e.unit_index(a.target)).status=="ok"
+  "assault":return e.assault(n,e.unit_index(a.target)).status=="ok"
+  "formation":return e.change_formation(n,a.formation)
+  "rally":return e.rally(n)
+  "rest":return e.rest(n)
+  "entrench":return e.entrench(n)
+  "deploy","limber":return e.toggle_deployment(n)
+ return false

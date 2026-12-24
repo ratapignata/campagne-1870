@@ -4,6 +4,7 @@ extends "res://war_engine/ai/french_hard_v91.gd"
 const Global93=preload("res://war_engine/ai/french_encirclement_v93.gd")
 const Defence93=preload("res://war_engine/ai/french_defence_v93.gd")
 const Cavalry93=preload("res://war_engine/ai/french_sortie_safety_v92.gd")
+const Relief93=preload("res://war_engine/ai/french_relief_v93.gd")
 
 func current_defence(e):
  var d=Defence93.new();d.prepare(e,Support.strict_networks(e,int(e.state.side)));Plan79.prepare(e,d)
@@ -20,6 +21,13 @@ func current_defence(e):
  return d
 
 func v85_with_acquis(e,d) -> Dictionary:
+ if not e.strict_links():return super.v85_with_acquis(e,d)
+ var occupation=Woerth85.occupy(e,d)
+ if not occupation.is_empty():occupation.v93_relief_occupy=true;return occupation
+ var headquarters_escape=Plan79.headquarters(e,d,true)
+ if not headquarters_escape.is_empty():return headquarters_escape
+ var relief=Relief93.choose(e,d)
+ if not relief.is_empty():return relief
  var extraction=Cavalry93.extract_order(e)
  if not extraction.is_empty():return extraction
  # Preserve V85's covered local second line before the new distant-outpost
@@ -37,7 +45,8 @@ func choose(view: Dictionary) -> Dictionary:
   if action.kind not in ["move","assault"]:return action
   if e==null:e=Rules.new(view.pack,view.state);d=current_defence(e)
   var n=e.unit_index(str(action.get("unit","")))
-  var allowed=Global93.permits(e,d,n,action)
+  var coordinated=action.get("v93_coordinated_relief",false) or action.get("v93_relief_stage",false) or action.get("v93_relief_occupy",false)
+  var allowed=coordinated or Global93.permits(e,d,n,action)
   if allowed and e.cavalry(n):allowed=Cavalry93.permits(e,n,action,relocation)
   if allowed:return action
   if action.kind=="move" and Cavalry93.emergency_escape(e,d,n,action,relocation):action.v911_existing_withdrawal=true;return action
