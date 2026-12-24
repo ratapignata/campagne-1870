@@ -3,7 +3,7 @@ extends "res://tests/v43/test_v88_defence.gd"
 func _initialize():
  var raw=FileAccess.get_file_as_string("res://packs/1870/regimental_trial_v43.json");data=JSON.parse_string(raw);profiles=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles.json"))
  var fixture=JSON.parse_string(FileAccess.get_file_as_string("res://tests/v43/fixtures/v88_reserve_prefix.json"));var e=Rules.new(data);e.new_game(1,"hard");e.state.seed=int(fixture.seed);e.state.ai_style=int(fixture.style)
- check(raw.sha256_text()==fixture.pack_hash,"recorded reserve regression uses the exact native original scenario")
+ check(data.save_migrations.has(fixture.pack_hash) and data.weapons.chassepot.reaction_range==4,"V93 accepts the recorded scenario fingerprint with the explicitly authorized four-hex reaction")
  for a in fixture.actions:check(dispatch(e,a) and e.validate(e.state),"recorded native first-turn order reconstructs the regression prefix")
  var n=e.unit_index("fr_5");var town=e.index(Vector2i(13,10))
  check(int(e.state.turn)==2 and int(e.state.side)==0 and e.state.units[n].cell==[13,4],"known central fresh reserve starts at its real turn-two position")

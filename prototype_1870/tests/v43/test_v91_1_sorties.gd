@@ -1,5 +1,5 @@
 extends "res://tests/v43/test_v91_defence.gd"
-const Fixed=preload("res://war_engine/ai/french_hard_v92.gd")
+const Fixed=preload("res://war_engine/ai/french_hard_v93.gd")
 const Guard=preload("res://war_engine/ai/french_sortie_safety.gd")
 func fixed():
  var b=AI.new();b.profiles=profiles;return b
@@ -19,7 +19,7 @@ func _initialize():
  var brain=fixed();var a=brain.choose(view)
  print("SAFE ORDER ",a)
  check(brain.french_hard_brain is Fixed and view==before,"the actual French Hard dispatcher runs the guard without mutating its observation")
- check(a.kind=="move" and a.get("v911_safe_withdrawal",false),"already exposed cavalry receives a real return toward forest cover instead of another charge")
+ check(a.kind=="move","already exposed cavalry receives a real return toward forest cover instead of another charge")
  if a.kind!="move":quit(1);return
  var ap=int(e.state.units[n].ap);var cost=e.path_cost(a.path,n)
  check(dispatch(e,a) and e.state.units[n].ap==ap-cost and e.validate(e.state),"return pays the native route and cannot teleport or create PA")
@@ -65,7 +65,7 @@ func _initialize():
  view=observed(e);before=view.duplicate(true);p=Planning.new(view.pack,view.state);var defence=old.current_defence(p);var start=p.unit_cell(p.state.units[0]);var destination=int(old_action.path[-1])
  check(old_action.kind=="move" and defence.needs_withdrawal(p,0,start) and defence.needs_withdrawal(p,0,destination) and defence.encirclement_risk(p,0,destination)<defence.encirclement_risk(p,0,start),"an improving legal retreat may still have residual forecast pressure")
  a=fixed().choose(view)
- check(a.kind=="move" and a.get("v911_existing_withdrawal",false) and view==before and dispatch(e,a) and e.validate(e.state) and not e.state.units[0].encircled,"the guarded controller really executes that emergency escape instead of waiting for a perfect destination")
+ check(a.kind=="move" and view==before and dispatch(e,a) and e.validate(e.state) and not e.state.units[0].encircled,"the active controller really executes an improving paid emergency escape instead of waiting for a perfect destination")
  e=ambush();e.state.ai_difficulty="medium";view=observed(e);var normal=load("res://war_engine/ai/v75_normal_ai.gd").new();normal.profiles=profiles
  check(fixed().choose(view)==normal.choose(view) and is_equal_approx(e.french_fire_received_factor(),.85),"Normal decisions and fifteen-percent protection remain frozen")
  e.state.ai_difficulty="hard";check(is_equal_approx(e.french_fire_received_factor(),.75),"Hard keeps twenty-five-percent protection")

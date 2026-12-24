@@ -66,8 +66,14 @@ func _initialize():
  for n in range(e.state.units.size()):
   if int(e.state.units[n].side)==0 and n!=defender:e.state.units[n].done=true
  check(e.validate(e.state) and e.state.units[defender].supply_ok and e.state.units[defender].command_ok,"synthetic regression snapshot still has a linked major-objective garrison")
- a=bot().choose(e.observation(0));check(a.kind=="fire" and a.unit=="fr_9" and dispatch(e,a),"major garrison fires instead of repeating the rejected premature evacuation")
- check(e.state.units[defender].cell==[11,5] and e.state.units[defender].entrenched,"critical objective and entrenchment retained in the regression snapshot")
+ # V93 explicitly anticipates encirclement globally. This recorded position
+ # has seven observed enemies, overwhelming pressure and only one native exit;
+ # keeping it stationary is no longer the desired contract. The two-exit
+ # healthy strongpoint test above still protects against premature retreat.
+ a=bot().choose(e.observation(0));var retreat_ap=int(e.state.units[defender].ap);var retreat_cost=e.path_cost(a.path,defender) if a.has("path") else -1
+ check(a.kind=="move" and a.unit=="fr_9" and a.get("v93_anticipatory_retreat",false) and dispatch(e,a) and e.validate(e.state),"V93 anticipates the overwhelming recorded pincer before the last corridor closes")
+ var reached=a.path.find(e.unit_cell(e.state.units[defender]));var paid_prefix=e.path_cost(a.path.slice(0,reached+1),defender) if reached>0 else -1
+ check(paid_prefix>0 and paid_prefix<=retreat_cost and e.state.units[defender].ap==retreat_ap-paid_prefix and e.state.units[defender].supply_ok and not e.state.units[defender].encircled,"critical garrison pays the actual supplied route prefix, including a native discovery stop")
  # Small mounted raiders do not make a supported infantry strongpoint panic.
  e=small(["fr_10","fr_14","qg_fr_Pellé","pru_54","pru_55","pru_56"],[[18,6],[17,5],[15,2],[18,8],[20,5],[20,3]])
  e.state.units[0].entrenched=true;e.pack.map.tiles[e.unit_cell(e.state.units[0])]="forest"

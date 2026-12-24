@@ -21,7 +21,7 @@ func _initialize():
    var before=int(e.state.units[0].ap);var hit=e.fire(0,1)
    check(hit.status=="ok" and e.state.units[0].ap==before-8,"real four-hex fire uses exactly two PA")
  var e=sample();e.state.side=1
- check(e.reaction_status(0,1)=="range","Chassepot cannot react at four hexes")
+ check(e.reaction_status(0,1)=="ok","V93 explicitly authorizes Chassepot reaction at four hexes")
  e.state.units[1].cell=[10,13];check(e.reaction_status(0,1)=="ok","existing three-hex reaction retained")
  e=sample();e.weapon(0).variance=0.0
  var at_four=e.shot_loss(0,1,RandomNumberGenerator.new());e.state.units[1].cell=[10,13];var at_three=e.shot_loss(0,1,RandomNumberGenerator.new())

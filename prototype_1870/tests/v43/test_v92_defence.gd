@@ -1,6 +1,10 @@
 extends "res://tests/v43/test_v91_1_sorties.gd"
 const H92=preload("res://war_engine/ai/french_hard_v92.gd")
 const Safe92=preload("res://war_engine/ai/french_sortie_safety_v92.gd")
+# Keep this archived V92-specific contract executable independently of the
+# production router; V93's router and outcomes have their own active tests.
+func fixed():
+ var router=AI.new();router.profiles=profiles;router.french_hard_brain=H92.new();router.french_hard_brain.profiles=profiles;return router
 func active(e):
  for u in e.state.units:u.done=false
  e.refresh_support(false);e.refresh_intel();return e
@@ -91,5 +95,5 @@ func _initialize():
  e.state.ai_difficulty="hard";check(is_equal_approx(e.french_fire_received_factor(),.75) and int(e.weapon(1).range)==4,"Hard retains twenty-five percent and Chassepot four-hex range")
  view=e.observation(0,[]);view.state.units=view.state.units.filter(func(u):return int(u.side)==0);view.pack.units=view.state.units.duplicate(true);before=view.duplicate(true);a=fixed().choose(view)
  check(a.kind not in ["fire","assault"] and view==before,"new tactical helpers do not read hidden enemies or mutate authorized information")
- check(ProjectSettings.get_setting("application/config/version")=="0.8.92" and int(ProjectSettings.get_setting("application/config/android_version_code"))==41,"delivery identifies V92/code41")
+ check(ProjectSettings.get_setting("application/config/version")=="0.8.93" and int(ProjectSettings.get_setting("application/config/android_version_code"))==42,"delivery identifies V93/code42; archived V92 policy contract stays executable")
  print("V92 COORDINATED FRENCH DEFENCE ",checks-failures,"/",checks);quit(1 if failures else 0)

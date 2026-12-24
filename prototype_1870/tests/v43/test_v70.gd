@@ -39,5 +39,5 @@ func _initialize():
    check(a==expected and current.relocation==previous.relocation,"Normal reproduces the user-selected V70.4 Hard decision and relocation")
    check(dispatch(e,a) and e.validate(e.state),"normal reference order executes without changing the combat rules")
    if a.kind=="end":break
- check(data.weapons.chassepot.range==4 and data.weapons.chassepot.reaction_range==3 and data.weapons.french_rifled.ap==12 and data.weapons.krupp.ap==8,"weapon ranges, reactions and gun costs preserved")
+ check(data.weapons.chassepot.range==4 and data.weapons.chassepot.reaction_range==4 and data.weapons.french_rifled.ap==12 and data.weapons.krupp.ap==8,"V93 authorized four-hex reaction; active ranges and gun costs preserved")
  print("V70 ARTILLERY/NORMAL ",checks-failures,"/",checks);quit(1 if failures else 0)

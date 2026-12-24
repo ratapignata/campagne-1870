@@ -292,6 +292,20 @@ func set_supply_overlay(source_index: int):
 func refresh_supply_overlay():
 	if supply_overlay_source!=-2:set_supply_overlay(supply_overlay_source)
 
+func artillery_zone_style() -> Dictionary:
+	return {"fill":Color(1.0,0.70,0.16,0.24),"halo":Color(0.06,0.16,0.18,0.94),"edge":Color(1.0,0.83,0.30,1.0),"width":maxf(1.6,1.8*zoom)}
+func draw_artillery_zone(p: Vector2,h: float,z: float):
+	var style=artillery_zone_style();var border=hexagon(p,h-3);border.append(border[0])
+	draw_colored_polygon(hexagon(p,h-3),style.fill)
+	draw_polyline(border,style.halo,style.width+maxf(1.6,1.6*z),true)
+	draw_polyline(border,style.edge,style.width,true)
+	# A small high-contrast reticle distinguishes fire from green move dots.
+	var radius=maxf(3.0,4.0*z)
+	draw_arc(p,radius,0,TAU,16,style.halo,maxf(3.0,3.0*z),true)
+	draw_arc(p,radius,0,TAU,16,style.edge,maxf(1.3,1.4*z),true)
+	for axis in [Vector2.RIGHT,Vector2.DOWN]:
+		draw_line(p-axis*(radius+2*z),p+axis*(radius+2*z),style.halo,maxf(2.4,2.4*z),true)
+		draw_line(p-axis*(radius+2*z),p+axis*(radius+2*z),style.edge,maxf(1.0,z),true)
 func _draw():
 	if engine==null:return
 	draw_rect(Rect2(Vector2.ZERO,size),Color("c4c8aa"))
@@ -334,7 +348,7 @@ func _draw():
 		var outline=polygon.duplicate();outline.append(polygon[0]);draw_polyline(outline,Color(0.25,0.32,0.22,0.28),maxf(0.6,0.75*z),true)
 		if not engine.cell_visible(int(engine.state.human_side),i):draw_colored_polygon(polygon,Color(0.13,0.20,0.20,0.29))
 		if fire_cells.has(i) and engine.artillery(selected) and not busy():
-			draw_colored_polygon(hexagon(p,h-2),Color(1.0,0.96,0.76,0.34))
+			draw_artillery_zone(p,h,z)
 		if reachable.has(i) and (fire_cells.is_empty() or not engine.artillery(selected)):
 			draw_colored_polygon(hexagon(p,h-2),Color(0.15,0.50,0.41,0.19))
 			if engine.known_unit_at(i,int(engine.state.human_side))<0:Graphics2D.movement_marker(self,p,z)
