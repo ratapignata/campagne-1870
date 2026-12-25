@@ -52,7 +52,7 @@ func choose(view: Dictionary) -> Dictionary:
   if action.kind=="move" and Cavalry93.emergency_escape(e,d,n,action,relocation):action.v911_existing_withdrawal=true;return action
   relocation={}
   if e.cavalry(n):
-   var safe=Cavalry93.fallback(e,n)
+   var safe=cavalry_fallback(e,n)
    if not safe.is_empty():return accept(e,safe)
   var escape=Global93.retreat(e,d,n)
   if not escape.is_empty():return accept(e,escape)
@@ -65,3 +65,8 @@ func choose(view: Dictionary) -> Dictionary:
   for u in work.state.units:
    if str(u.id)==str(action.unit):u.done=true
  return {"kind":"end"}
+
+# Default keeps the archived V93 policy unchanged; newer French controllers
+# may retain a cavalry unit that is already safe instead of searching again.
+func cavalry_fallback(e,n: int) -> Dictionary:
+ return Cavalry93.fallback(e,n)

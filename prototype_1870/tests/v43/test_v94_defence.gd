@@ -83,6 +83,7 @@ func _initialize():
  check(Routes94.permits(hp.e,hp.d,0,rearward),"native linked rearward cavalry withdrawal remains possible")
  forward.erase("v911_safe_withdrawal")
  check(Routes94.permits(hp.e,hp.d,0,forward),"ordinary cavalry approach is not rejected by fallback-only progress criteria")
+ check(hp.b.cavalry_fallback(hp.e,0).is_empty() and hp.e.state==saved,"a currently safe cavalry post holds rather than searching a redundant fallback")
  view=observed(e);view.state.units=view.state.units.filter(func(u):return int(u.side)==0);view.pack.units=view.state.units.duplicate(true);before=view.duplicate(true);order=bot().choose(view)
  check(order.kind not in ["fire","assault"] and view==before,"no unseen cannon or infantry is invented by the new planner")
  print("V94 WOODLAND FIRE AND CORRIDORS ",checks-failures,"/",checks);quit(1 if failures else 0)

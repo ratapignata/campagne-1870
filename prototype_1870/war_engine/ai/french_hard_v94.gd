@@ -3,6 +3,10 @@ const Wood94=preload("res://war_engine/ai/french_woodland_v94.gd")
 const Corridor94=preload("res://war_engine/ai/french_corridor_v94.gd")
 var woodland94: Dictionary={}
 
+func cavalry_fallback(e,n: int) -> Dictionary:
+ if Cavalry93.position_safe(e,n) and Cavalry93.fire_safe(e,n):return {}
+ return super.cavalry_fallback(e,n)
+
 func current_defence(e):
  var d=super.current_defence(e);woodland94=Wood94.context(e);return d
 
