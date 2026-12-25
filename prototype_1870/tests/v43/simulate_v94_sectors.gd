@@ -40,7 +40,7 @@ func _initialize():
  data=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/regimental_trial_v43.json"));profiles=JSON.parse_string(FileAccess.get_file_as_string("res://packs/1870/ai_profiles_v75.json"))
  var args=OS.get_cmdline_user_args()
  if args.is_empty():printerr("Expected output audit path");quit(1);return
- var output={"protocol":"Matched V85, V88, V85+V88 and V93 policies. Synthetic 21-unit sector, V93 four-hex Chassepot reaction, native rules and 25% protection, eight chronological turns6–13, visible fixed pincer waypoints and ordinary native fire/melee. Not a complete battle or historical human replay.","policies":{}}
+ var output={"protocol":"Matched V85, V88, V85+V88, V93 and optional V94 policies. Synthetic 21-unit sector, unchanged V93/V94 four-hex Chassepot reaction, native rules and 25% protection, eight chronological turns6–13, visible fixed pincer waypoints and ordinary native fire/melee. Not a complete battle or historical human replay.","policies":{}}
  var tags=["v85","v88","v85_v88","v93"] if args.size()<2 else [args[1]]
  for tag in tags:
   var e=sector();check(int(e.state.turn)==6 and int(e.state.side)==0,"sector starts at the declared turn six");var brain=Base85.new() if tag=="v85" else H88.new() if tag=="v88" else H91.new() if tag=="v85_v88" else Hard94.new() if tag=="v94" else Hard93.new();brain.profiles=profiles

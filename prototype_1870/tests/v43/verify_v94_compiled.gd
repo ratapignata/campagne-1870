@@ -101,12 +101,20 @@ func _initialize():
  if int(e.state.units[0].ap)<int(e.pack.rules.entrenchment.ap):
   e.end_side();e.end_side();e.state.units[1].done=true;e.state.units[2].done=true
  forest_ap=int(e.state.units[0].ap);forest_action=ai.choose(e.observation(0,[3,4]))
+ if forest_action.kind=="formation":
+  check(enact(e,forest_action) and e.state.units[0].formation=="line" and e.state.units[0].ap<forest_ap,"compiled woodland pays its native change from marching column to defensive line")
+  if int(e.state.units[0].ap)<int(e.pack.rules.entrenchment.ap):
+   e.end_side();e.end_side();e.state.units[1].done=true;e.state.units[2].done=true
+  forest_ap=int(e.state.units[0].ap);forest_action=ai.choose(e.observation(0,[3,4]))
  check(forest_action.kind=="entrench" and enact(e,forest_action) and e.state.units[0].ap==forest_ap-int(e.pack.rules.entrenchment.ap) and e.state.units[0].entrenched,"compiled forest position digs on its first affordable activation")
  var compiled={}
  for folder in ["res://war_engine/ai","res://war_engine/core"]:
   for file in DirAccess.get_files_at(folder):
    if file.ends_with(".gdc"):compiled[(folder+"/"+file).trim_prefix("res://")]=FileAccess.get_sha256(folder+"/"+file)
- var record={"checks":checks,"failures":failures,"compiled_scripts":compiled,"version":ProjectSettings.get_setting("application/config/version")}
+ var presentation={}
+ for name in ["main","map_view","artillery_preview"]:
+  var path="war_engine/presentation/"+name+".gdc";presentation[path]=FileAccess.get_sha256("res://"+path)
+ var record={"checks":checks,"failures":failures,"compiled_scripts":compiled,"compiled_presentation":presentation,"version":ProjectSettings.get_setting("application/config/version")}
  var f=FileAccess.open(OS.get_cmdline_user_args()[0],FileAccess.WRITE);f.store_string(JSON.stringify(record));f.close()
  print("COMPILED V94 ",checks-failures,"/",checks);quit(1 if failures else 0)
 
