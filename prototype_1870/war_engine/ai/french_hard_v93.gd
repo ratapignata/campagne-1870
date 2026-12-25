@@ -51,8 +51,13 @@ func choose(view: Dictionary) -> Dictionary:
   if allowed:return action
   if action.kind=="move" and Cavalry93.emergency_escape(e,d,n,action,relocation):action.v911_existing_withdrawal=true;return action
   relocation={}
+  if e.cavalry(n) and hold_rejected_cavalry(e,d,n):
+   work=work.duplicate(true)
+   for held in work.state.units:
+    if str(held.id)==str(action.unit):held.done=true
+   continue
   if e.cavalry(n):
-   var safe=cavalry_fallback(e,n)
+   var safe=Cavalry93.fallback(e,n)
    if not safe.is_empty():return accept(e,safe)
   var escape=Global93.retreat(e,d,n)
   if not escape.is_empty():return accept(e,escape)
@@ -66,7 +71,7 @@ func choose(view: Dictionary) -> Dictionary:
    if str(u.id)==str(action.unit):u.done=true
  return {"kind":"end"}
 
-# Default keeps the archived V93 policy unchanged; newer French controllers
-# may retain a cavalry unit that is already safe instead of searching again.
-func cavalry_fallback(e,n: int) -> Dictionary:
- return Cavalry93.fallback(e,n)
+# Default false preserves the archived V93 policy. Only a newer controller
+# can retain an already safe cavalry post after an unsafe order is declined.
+func hold_rejected_cavalry(_e,_d,_n: int) -> bool:
+ return false

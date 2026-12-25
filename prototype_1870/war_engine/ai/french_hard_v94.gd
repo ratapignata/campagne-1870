@@ -3,9 +3,12 @@ const Wood94=preload("res://war_engine/ai/french_woodland_v94.gd")
 const Corridor94=preload("res://war_engine/ai/french_corridor_v94.gd")
 var woodland94: Dictionary={}
 
-func cavalry_fallback(e,n: int) -> Dictionary:
- if Cavalry93.position_safe(e,n) and Cavalry93.fire_safe(e,n):return {}
- return super.cavalry_fallback(e,n)
+func hold_rejected_cavalry(e,d,n: int) -> bool:
+ if not d.origin_links.has(n) or e.state.units[n].morale!="stable":return false
+ var links=d.origin_links[n]
+ if not links.command_ok or not links.supply_ok or links.encircled:return false
+ var current=Global93.report(e,d,n,e.unit_cell(e.state.units[n]))
+ return not current.danger and current.exits>=2 and Cavalry93.fire_safe(e,n)
 
 func current_defence(e):
  var d=super.current_defence(e);woodland94=Wood94.context(e);return d

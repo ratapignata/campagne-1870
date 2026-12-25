@@ -16,4 +16,4 @@ Les mesures finales, captures et limites figurent dans RAPPORT_V94.md et TESTS_V
 
 La validation a révélé une oscillation de repli de cavalerie : les déplacements de repli doivent désormais améliorer des critères ordonnés de liaison, exposition et profondeur. Les charges favorables ne sont pas filtrées par ce contrôle. Aucun état de sauvegarde supplémentaire.
 
-La recherche de repli inutile d’un cavalier déjà sûr est supprimée en V94. V93 expose un point d’extension dont le comportement par défaut reste exactement son ancien appel de repli ; seul V94 conserve le poste lorsque les vérifications natives de position et de feu le jugent sûr. Les charges favorables et les extractions d’urgence restent actives.
+La recherche de repli inutile d’un cavalier déjà sûr est supprimée en V94. V93 expose un point d’extension désactivé par défaut, qui laisse son ancien comportement inchangé ; seul V94 conserve un poste stable encore lié, avec plusieurs issues, sans alerte du modèle global existant ni exposition au feu jugée excessive. La copie de planification passe alors aux autres unités. Les charges favorables et les extractions d’urgence restent actives.
