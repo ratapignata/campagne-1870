@@ -7,6 +7,7 @@ const HistoricalIntro=preload("res://war_engine/presentation/historical_intro.gd
 const HudDetails=preload("res://war_engine/presentation/hud_details.gd")
 const GraphicsSkin=preload("res://war_engine/presentation/graphics2d_skin.gd")
 const MapView=preload("res://war_engine/presentation/map_view.gd")
+const ArtilleryPreview=preload("res://war_engine/presentation/artillery_preview.gd")
 const BODY=preload("res://assets/fonts/DejaVuSans.ttf")
 const TITLE=preload("res://assets/fonts/DejaVuSerif-Bold.ttf")
 const FLAGS=[preload("res://assets/flag_fr.svg"),preload("res://assets/flag_de.svg")]
@@ -322,6 +323,7 @@ func refresh(message: String=""):
 	map.selected=selected;map.target=target;map.route=route;map.full_route=full_route
 	map.reachable=engine.reach(selected).costs if selected>=0 else {}
 	map.fire_cells=engine.artillery_fire_cells(selected) if human_turn() and selected>=0 and int(engine.state.units[selected].side)==int(engine.state.human_side) else {}
+	map.potential_fire_cells=ArtilleryPreview.after_deployment(engine,selected) if human_turn() and selected>=0 and int(engine.state.units[selected].side)==int(engine.state.human_side) else {}
 	map.refresh_supply_overlay()
 	map.queue_redraw()
 	turn_label.text=t("playing_camp")%camp(int(engine.state.side))+" · "+t("you" if human_turn() else "ai")
@@ -378,7 +380,7 @@ func refresh(message: String=""):
 	if engine.cavalry(selected):context_detail.text=t("hint_cavalry")%ap_text(engine.assault_cost(selected))
 	if engine.artillery(selected):
 		context_label.text=t("deployed" if engine.state.units[selected].deployed else "limbered")
-		context_detail.text=t("hint_artillery_clear") if not map.fire_cells.is_empty() else t("hint_artillery")
+		context_detail.text=t("hint_artillery_potential") if not map.potential_fire_cells.is_empty() else t("hint_artillery_clear") if not map.fire_cells.is_empty() else t("hint_artillery")
 	if not route.is_empty():
 		context_label.text=t("route_cost_short")%ap_text(engine.path_cost(route,selected))
 		context_detail.text=t("route_remaining")%ap_text(int(engine.state.units[selected].ap)-engine.path_cost(route,selected))+"\n"+(t("route_limit") if full_route.size()>route.size() else t("route_confirm"))
@@ -661,7 +663,7 @@ func export_current_save():
 	# A menu pauses command dispatch. Capture once, before the external picker opens.
 	var snapshot=saver.export_snapshot(engine,{"version":ProjectSettings.get_setting("application/config/version",""),"build_code":int(ProjectSettings.get_setting("application/config/android_version_code",35)),"french_fire_received_factor":engine.french_fire_received_factor(),"created_utc":Time.get_datetime_string_from_system(true),"objectives":engine.objective_definitions().duplicate(true),"ai_relocation":ai.relocation.duplicate(true) if ai_thread==null else {},"ai_pending":ai_pending.duplicate(true) if ai_thread==null else {},"ai_worker_busy":ai_thread!=null})
 	if snapshot.is_empty():show_export_notice(false);return
-	var filename="1870_V93_T%02d_%s.json"%[int(engine.state.turn),Time.get_datetime_string_from_system(true).replace(":","-")]
+	var filename="1870_V94_T%02d_%s.json"%[int(engine.state.turn),Time.get_datetime_string_from_system(true).replace(":","-")]
 	export_in_progress=true
 	if DisplayServer.has_feature(DisplayServer.FEATURE_NATIVE_DIALOG_FILE):
 		var error=DisplayServer.file_dialog_show("Exporter la sauvegarde",OS.get_system_dir(OS.SYSTEM_DIR_DOWNLOADS),filename,false,DisplayServer.FILE_DIALOG_MODE_SAVE_FILE,PackedStringArray(["*.json"]),complete_save_export.bind(snapshot))
@@ -878,7 +880,7 @@ func resume_scenario():
 func show_camp_choice():
 	var box=modal_base(874,660);logo(box,48,8,778,100)
 	label(box,t("scenario_title"),40,120,794,36,28,GOLD,true).horizontal_alignment=HORIZONTAL_ALIGNMENT_CENTER
-	label(box,"V93 · Frœschwiller-Wœrth",40,180,794,48,30,GOLD,true).horizontal_alignment=HORIZONTAL_ALIGNMENT_CENTER
+	label(box,"V94 · Frœschwiller-Wœrth",40,180,794,48,30,GOLD,true).horizontal_alignment=HORIZONTAL_ALIGNMENT_CENTER
 	label(box,"95 000 Allemands · 50 unités · 20 tours · variante B expérimentale",40,245,794,38,18).horizontal_alignment=HORIZONTAL_ALIGNMENT_CENTER
 	label(box,t("difficulty_title"),40,291,794,30,22,GOLD).horizontal_alignment=HORIZONTAL_ALIGNMENT_CENTER
 	var levels=["medium","hard"]

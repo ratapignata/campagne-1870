@@ -26,6 +26,7 @@ var route: Array=[]
 var full_route: Array=[]
 var reachable: Dictionary={}
 var fire_cells: Dictionary={}
+var potential_fire_cells: Dictionary={}
 var zoom: float=1.18
 var focus=Vector2(765,580)
 var font=preload("res://assets/fonts/DejaVuSans.ttf")
@@ -294,11 +295,13 @@ func refresh_supply_overlay():
 
 func artillery_zone_style() -> Dictionary:
 	return {"fill":Color(1.0,0.70,0.16,0.24),"halo":Color(0.06,0.16,0.18,0.94),"edge":Color(1.0,0.83,0.30,1.0),"width":maxf(1.6,1.8*zoom)}
-func draw_artillery_zone(p: Vector2,h: float,z: float):
+func draw_artillery_zone(p: Vector2,h: float,z: float,potential: bool=false):
 	var style=artillery_zone_style();var border=hexagon(p,h-3);border.append(border[0])
+	if potential:style.fill.a=0.13
 	draw_colored_polygon(hexagon(p,h-3),style.fill)
 	draw_polyline(border,style.halo,style.width+maxf(1.6,1.6*z),true)
 	draw_polyline(border,style.edge,style.width,true)
+	if potential:return
 	# A small high-contrast reticle distinguishes fire from green move dots.
 	var radius=maxf(3.0,4.0*z)
 	draw_arc(p,radius,0,TAU,16,style.halo,maxf(3.0,3.0*z),true)
@@ -347,9 +350,10 @@ func _draw():
 			draw_colored_polygon(polygon,fill)
 		var outline=polygon.duplicate();outline.append(polygon[0]);draw_polyline(outline,Color(0.25,0.32,0.22,0.28),maxf(0.6,0.75*z),true)
 		if not engine.cell_visible(int(engine.state.human_side),i):draw_colored_polygon(polygon,Color(0.13,0.20,0.20,0.29))
-		if fire_cells.has(i) and engine.artillery(selected) and not busy():
-			draw_artillery_zone(p,h,z)
-		if reachable.has(i) and (fire_cells.is_empty() or not engine.artillery(selected)):
+		if engine.artillery(selected) and not busy():
+			if fire_cells.has(i):draw_artillery_zone(p,h,z)
+			elif potential_fire_cells.has(i):draw_artillery_zone(p,h,z,true)
+		if reachable.has(i) and (not potential_fire_cells.is_empty() or fire_cells.is_empty() or not engine.artillery(selected)):
 			draw_colored_polygon(hexagon(p,h-2),Color(0.15,0.50,0.41,0.19))
 			if engine.known_unit_at(i,int(engine.state.human_side))<0:Graphics2D.movement_marker(self,p,z)
 	# River boundaries are public map information. One permanent road bridge; no repairs.
