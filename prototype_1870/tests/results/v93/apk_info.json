@@ -1,0 +1,23 @@
+{
+  "version": "0.8.93",
+  "code": 42,
+  "bytes": 89744047,
+  "sha256": "8e42a2689df1d69722c73ee91307181dd97784f1d4179a28afd37f756f08269f",
+  "same_certificate_as_V92": true,
+  "CRC_valid": true,
+  "zipalign_valid": true,
+  "compiled_AI_and_core_match_native_compiled_smoke": 92,
+  "compiled_smoke_checks": 43,
+  "unchanged_existing_runtime_files": 294,
+  "changed_existing_runtime_files": [
+    "assets/packs/1870/fr.json",
+    "assets/packs/1870/regimental_trial_v43.json",
+    "assets/war_engine/ai/tactical_ai.gdc",
+    "assets/war_engine/presentation/main.gdc",
+    "assets/war_engine/presentation/map_view.gdc"
+  ],
+  "only_scenario_changes": "Chassepot reaction_range3->4 and explicit V92 save fingerprint migration",
+  "new_full_20_turn_battle_run": true,
+  "physical_device_test": false,
+  "emulator_test": false
+}

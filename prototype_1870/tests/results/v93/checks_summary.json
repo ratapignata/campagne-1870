@@ -1,0 +1,25 @@
+{
+  "suites": 75,
+  "functional_assertions": 9005,
+  "functional_failed_suites": 0,
+  "strict_passed_suites": 75,
+  "strict_failed_suites": [],
+  "new_targeted_checks": {
+    "global_defence": 30,
+    "reactions": 34,
+    "artillery_UI": 13,
+    "coordinated_relief": 20
+  },
+  "cold_suites": 6,
+  "cold_assertions": 2539,
+  "compiled_checks": 43,
+  "compiled_AI_core_scripts": 92,
+  "full_battles_newly_completed": 2,
+  "full_battle_checks": {
+    "control": 4922,
+    "v93": 5166
+  },
+  "full_battle_failed_checks": 0,
+  "physical_device_test": false,
+  "emulator_test": false
+}

@@ -1,0 +1,15 @@
+{
+  "game_inputs": 148,
+  "control_differences": [
+    "export_presets.cfg",
+    "war_engine/ai/tactical_ai.gd",
+    "war_engine/ai/french_hard_v93.gd",
+    "war_engine/ai/french_relief_v93.gd"
+  ],
+  "export_difference": "private native simulation preset instead of Android export preset",
+  "active_gameplay_difference": "French Hard routing to unchanged french_hard_v91 = V85 with selected V88 acquisitions",
+  "inactive_control_resources": "old french_hard_v93.gd not called by H91; new french_relief_v93 absent and never used by control",
+  "same_scenario_and_four_hex_reaction": true,
+  "same_Normal_and_Hard_protection": true,
+  "source_commit": "a0fb89f"
+}

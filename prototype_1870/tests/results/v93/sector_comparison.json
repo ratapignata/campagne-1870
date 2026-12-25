@@ -1,0 +1,55 @@
+{
+  "protocol": "Matched 21-unit synthetic pincer sector, chronological turns6-13. V85, V88 and V85+selectedV88 baselines were executed in an earlier experiment with the same V93 scenario/rules/seed/initial state; their policy sources are unchanged. Only the final V93 candidate result is used. Earlier V93 candidate results discarded. Same Chassepot reaction4 and Hard protection25%. Not the full 95-unit battle or human replay.",
+  "same_initial_state": true,
+  "initial_hash": "bd386d9b6e2775a25ef932ba478455b694552ab6caa8fb56bc6c4b74e03a3976",
+  "policies": {
+    "v85": {
+      "complete": true,
+      "phases": 16,
+      "French_combat_losses": 1331,
+      "French_prisoners": 0,
+      "Prussian_combat_losses": 2804,
+      "French_active_fire": 69,
+      "French_cannon_fire": 6,
+      "peak_double_cut_infantry": 3,
+      "peak_enclosed_infantry": 0,
+      "peak_dug_infantry": 3
+    },
+    "v88": {
+      "complete": true,
+      "phases": 16,
+      "French_combat_losses": 1362,
+      "French_prisoners": 0,
+      "Prussian_combat_losses": 2046,
+      "French_active_fire": 43,
+      "French_cannon_fire": 4,
+      "peak_double_cut_infantry": 3,
+      "peak_enclosed_infantry": 0,
+      "peak_dug_infantry": 5
+    },
+    "v85_v88": {
+      "complete": true,
+      "phases": 16,
+      "French_combat_losses": 1379,
+      "French_prisoners": 0,
+      "Prussian_combat_losses": 2151,
+      "French_active_fire": 44,
+      "French_cannon_fire": 4,
+      "peak_double_cut_infantry": 3,
+      "peak_enclosed_infantry": 0,
+      "peak_dug_infantry": 5
+    },
+    "v93": {
+      "complete": true,
+      "phases": 16,
+      "French_combat_losses": 1358,
+      "French_prisoners": 0,
+      "Prussian_combat_losses": 2825,
+      "French_active_fire": 79,
+      "French_cannon_fire": 6,
+      "peak_double_cut_infantry": 1,
+      "peak_enclosed_infantry": 0,
+      "peak_dug_infantry": 6
+    }
+  }
+}
