@@ -97,4 +97,24 @@ static func permits(e,d,n: int,a: Dictionary) -> bool:
  var u=e.state.units[n];var links=Wood.fresh_links(e,n,int(a.path[-1]))
  if not u.get("encircled",false) and links.encircled:return false
  if (u.get("command_ok",true) or u.get("supply_ok",true)) and not links.command_ok and not links.supply_ok:return false
+ if e.cavalry(n) and a.get("v911_safe_withdrawal",false):
+  var before=withdrawal_rank(e,d,n,e.unit_cell(u),d.origin_links[n])
+  var after=withdrawal_rank(e,d,n,int(a.path[-1]),links)
+  for k in range(before.size()):
+   if absf(float(after[k])-float(before[k]))>0.001:return float(after[k])>float(before[k])
+  return false
  return true
+
+# A fallback must improve the same ordered criteria on an unchanged board.
+# Otherwise two equally safe road hexes can consume the whole activation by
+# alternation. Charges and ordinary offensive moves do not use this filter.
+static func withdrawal_rank(e,d,n: int,at: int,links: Dictionary) -> Array:
+ var unit=e.state.units[n];var old=unit.cell.duplicate();var occupancy=e.planning_occupants.duplicate();var cell=e.cell(at)
+ e.set_planning_cell(n,[cell.x,cell.y]);var incoming=0.0
+ for j in d.threats:
+  if e.cavalry(j) or e.headquarters(j) or e.state.units[j].morale=="routed":continue
+  if e.distance(e.unit_cell(e.state.units[j]),at)>int(e.weapon(j).range):continue
+  if e.line_status(e.unit_cell(e.state.units[j]),at)=="ok":incoming+=Fire.expected_loss(e,j,n)
+ e.set_planning_cell(n,old);e.planning_occupants=occupancy
+ var risk=Wood.Global.report(e,d,n,at);var rear=int(e.pack.rules.support.rear_rows[0])
+ return [int(links.supply_ok),int(links.command_ok),int(not links.encircled),-incoming,-absi(cell.y-rear),risk.projected,risk.exits]

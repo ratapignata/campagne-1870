@@ -72,6 +72,17 @@ func _initialize():
  e.state.ai_difficulty="medium";view=observed(e);var normal=load("res://war_engine/ai/v75_normal_ai.gd").new();normal.profiles=profiles
  check(bot().choose(view)==normal.choose(view) and is_equal_approx(e.french_fire_received_factor(),.85),"Normal keeps the exact V75 decisions and fifteen-percent protection")
  e.state.ai_difficulty="hard";check(is_equal_approx(e.french_fire_received_factor(),.75),"Hard retains twenty-five-percent protection")
+ var horse=small(["fr_26","qg_fr_Raoult","pru_36"],[[15,4],[12,3],[25,18]]);var hp=plan94(horse);var start=horse.unit_cell(horse.state.units[0]);var adjacent=horse.index(Vector2i(14,4));var saved=hp.e.state.duplicate(true);var occupation=hp.e.planning_occupants.duplicate()
+ var forward={"kind":"move","unit":"fr_26","path":[start,adjacent],"v911_safe_withdrawal":true};var outward=Routes94.permits(hp.e,hp.d,0,forward)
+ var x=hp.e.cell(adjacent);hp.e.set_planning_cell(0,[x.x,x.y]);hp.d=hp.b.current_defence(hp.e)
+ var reverse={"kind":"move","unit":"fr_26","path":[adjacent,start],"v911_safe_withdrawal":true};var inward=Routes94.permits(hp.e,hp.d,0,reverse)
+ check(not(outward and inward),"same-board cavalry fallback cannot accept both halves of a paid oscillation")
+ hp.e.set_planning_cell(0,[15,4]);hp.e.planning_occupants=occupation;hp.d=hp.b.current_defence(hp.e)
+ check(hp.e.state==saved and hp.e.planning_occupants==occupation,"cavalry progress forecast restores unit state and occupancy")
+ var rearward={"kind":"move","unit":"fr_26","path":[start,horse.index(Vector2i(15,3))],"v911_safe_withdrawal":true}
+ check(Routes94.permits(hp.e,hp.d,0,rearward),"native linked rearward cavalry withdrawal remains possible")
+ forward.erase("v911_safe_withdrawal")
+ check(Routes94.permits(hp.e,hp.d,0,forward),"ordinary cavalry approach is not rejected by fallback-only progress criteria")
  view=observed(e);view.state.units=view.state.units.filter(func(u):return int(u.side)==0);view.pack.units=view.state.units.duplicate(true);before=view.duplicate(true);order=bot().choose(view)
  check(order.kind not in ["fire","assault"] and view==before,"no unseen cannon or infantry is invented by the new planner")
  print("V94 WOODLAND FIRE AND CORRIDORS ",checks-failures,"/",checks);quit(1 if failures else 0)

@@ -125,6 +125,7 @@ func _initialize():
   var side=int(e.state.side);var turn=int(e.state.turn);var start=e.state.events.size();var orders={};var phase_clock=Time.get_ticks_msec();var end=false;var start_guns=guns(e) if side==0 else [];var end_guns=[];var end_town={};var start_town=town(e) if side==0 else {};var end_major={};var start_major=town(e,"froeschwiller") if side==0 else {};var chosen_ms=0;var used={};var inactive_with_fire=[];var infantry_dug_before_end=0
   for step in range(600):
    var view=e.observation(side);var before=view.duplicate(true);var stamp=Time.get_ticks_msec();var a=french.choose(view) if side==0 else prussian.choose(view);var ms=Time.get_ticks_msec()-stamp;chosen_ms+=ms
+   var progress=FileAccess.open(out+".progress.log",FileAccess.READ_WRITE if FileAccess.file_exists(out+".progress.log") else FileAccess.WRITE);progress.seek_end();progress.store_line("T"+str(turn)+"/"+str(side)+" #"+str(step)+" "+JSON.stringify(a)+" "+str(ms)+"ms");progress.close()
    var actor=e.unit_index(str(a.get("unit","")))
    report.actions.append({"turn":turn,"side":side,"action":a,"ms":ms,"cell_before":e.state.units[actor].cell.duplicate() if actor>=0 else [],"terrain_before":str(e.pack.map.tiles[e.unit_cell(e.state.units[actor])]) if actor>=0 else "","AP_before":int(e.state.units[actor].ap) if actor>=0 else -1})
    if step%5==0 or ms>10000:print("FULL95 ",label," T",turn,"/",side," #",step," ",a.kind," ",ms,"ms")

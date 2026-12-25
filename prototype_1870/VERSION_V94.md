@@ -13,3 +13,5 @@ Quand un canon est attelé, les points blancs des déplacements sont visibles en
 Normal : politique V75 et protection 15 % inchangées. Difficile : protection 25 %. Graphisme 12, BD 2, Chassepot actif/riposte 4, canons français 6/Krupp 8, charges 2 PA, réactions, isolement, effectifs/renforts, QG Raoult, 20 tours, score 60/20/20, terrain et sauvegardes conservés. Le scénario JSON reste identique octet par octet à V93 : aucune migration ni modification du format n’est nécessaire.
 
 Les mesures finales, captures et limites figurent dans RAPPORT_V94.md et TESTS_V94.md à la livraison. Aucun essai physique Android n’est revendiqué.
+
+La validation a révélé une oscillation de repli de cavalerie : les déplacements de repli doivent désormais améliorer des critères ordonnés de liaison, exposition et profondeur. Les charges favorables ne sont pas filtrées par ce contrôle. Aucun état de sauvegarde supplémentaire.
