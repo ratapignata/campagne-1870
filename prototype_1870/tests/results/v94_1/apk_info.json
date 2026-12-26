@@ -1,0 +1,21 @@
+{
+  "version": "0.8.94.1",
+  "code": 44,
+  "bytes": 89761179,
+  "sha256": "7316db395ee0517147c65ab08769916631281b8317ea003b9dc5a1392728fcbe",
+  "same_certificate_as_V94": true,
+  "CRC_valid": true,
+  "zipalign_valid": true,
+  "unchanged_compiled_AI_and_core": 95,
+  "changed_existing_runtime_files": [
+    "assets/packs/1870/fr.json",
+    "assets/war_engine/presentation/main.gdc",
+    "assets/war_engine/presentation/map_view.gdc"
+  ],
+  "unchanged_existing_runtime_files": 312,
+  "Normal15_and_Hard25_unchanged": true,
+  "Graphisme12_BD2_assets_unchanged": true,
+  "new_full_20_turn_battle_run": false,
+  "physical_device_test": false,
+  "emulator_test": false
+}

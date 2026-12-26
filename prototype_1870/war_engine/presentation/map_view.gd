@@ -351,8 +351,7 @@ func _draw():
 		var outline=polygon.duplicate();outline.append(polygon[0]);draw_polyline(outline,Color(0.25,0.32,0.22,0.28),maxf(0.6,0.75*z),true)
 		if not engine.cell_visible(int(engine.state.human_side),i):draw_colored_polygon(polygon,Color(0.13,0.20,0.20,0.29))
 		if engine.artillery(selected) and not busy():
-			if fire_cells.has(i):draw_artillery_zone(p,h,z)
-			elif potential_fire_cells.has(i):draw_artillery_zone(p,h,z,true)
+			if potential_fire_cells.has(i):draw_artillery_zone(p,h,z,true)
 		if reachable.has(i) and (not potential_fire_cells.is_empty() or fire_cells.is_empty() or not engine.artillery(selected)):
 			draw_colored_polygon(hexagon(p,h-2),Color(0.15,0.50,0.41,0.19))
 			if engine.known_unit_at(i,int(engine.state.human_side))<0:Graphics2D.movement_marker(self,p,z)
