@@ -1,0 +1,6 @@
+{
+  "parent_V93_before_sha256": "17be4f3ff3c523ea00b750a3434285a1d73d58c1c7aa8cf695290327131712ff",
+  "parent_V93_after_sha256": "d8e59795010ac84f32972373a4853f657b6a85fe585c145fcb6c457744e10da0",
+  "default_legacy_semantics_unchanged": true,
+  "exact_source_change": "Insert an optional virtual hold check after declining an unsafe move. Default false executes the unchanged original V93 fallback code; only V94 excludes a safe stable cavalry post in the planning copy. No other V93 source change."
+}

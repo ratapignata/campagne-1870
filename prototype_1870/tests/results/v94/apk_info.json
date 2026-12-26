@@ -1,0 +1,26 @@
+{
+  "version": "0.8.94",
+  "code": 43,
+  "bytes": 89761179,
+  "sha256": "d141078230dd3c291a4aaf0062a3c25bf18760fdc912e8dff183bce6fc1e1c94",
+  "same_certificate_as_V93": true,
+  "CRC_valid": true,
+  "zipalign_valid": true,
+  "compiled_AI_and_core_match_native_compiled_smoke": 95,
+  "compiled_presentation_match_native_smoke": 3,
+  "compiled_smoke_checks": 50,
+  "unchanged_existing_runtime_files": 302,
+  "changed_existing_runtime_files": [
+    "assets/packs/1870/fr.json",
+    "assets/war_engine/ai/french_hard_v93.gdc",
+    "assets/war_engine/ai/tactical_ai.gdc",
+    "assets/war_engine/presentation/main.gdc",
+    "assets/war_engine/presentation/map_view.gdc"
+  ],
+  "scenario_and_native_core_identical_to_V93": true,
+  "Normal15_and_Hard25_unchanged": true,
+  "Graphisme12_BD2_assets_unchanged": true,
+  "new_full_20_turn_battle_run": true,
+  "physical_device_test": false,
+  "emulator_test": false
+}

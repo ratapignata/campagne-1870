@@ -1,0 +1,658 @@
+{
+  "checks": 73,
+  "complete": true,
+  "failures": 0,
+  "moves_fr26": 0,
+  "orders": [
+    {
+      "AP_after": 6,
+      "AP_before": 16,
+      "action": {
+        "kind": "move",
+        "path": [
+          141,
+          111,
+          110,
+          79,
+          108,
+          107
+        ],
+        "unit": "qg_fr_Lartigue"
+      },
+      "cell_after": [
+        17,
+        3
+      ],
+      "cell_before": [
+        21,
+        4
+      ]
+    },
+    {
+      "AP_after": 6,
+      "AP_before": 16,
+      "action": {
+        "kind": "move",
+        "path": [
+          232,
+          201,
+          230
+        ],
+        "unit": "fr_19"
+      },
+      "cell_after": [
+        20,
+        7
+      ],
+      "cell_before": [
+        22,
+        7
+      ]
+    },
+    {
+      "AP_after": 4,
+      "AP_before": 16,
+      "action": {
+        "kind": "fire",
+        "target": "pru_52",
+        "unit": "art_fr_Ducrot0"
+      },
+      "cell_after": [
+        11,
+        8
+      ],
+      "cell_before": [
+        11,
+        8
+      ]
+    },
+    {
+      "AP_after": 4,
+      "AP_before": 16,
+      "action": {
+        "kind": "fire",
+        "target": "pru_36",
+        "unit": "art_fr_Pell\u00e90"
+      },
+      "cell_after": [
+        13,
+        9
+      ],
+      "cell_before": [
+        13,
+        9
+      ]
+    },
+    {
+      "AP_after": 12,
+      "AP_before": 16,
+      "action": {
+        "formation": "line",
+        "kind": "formation",
+        "unit": "fr_12",
+        "v94_wood_prepare": true
+      },
+      "cell_after": [
+        18,
+        8
+      ],
+      "cell_before": [
+        18,
+        8
+      ]
+    },
+    {
+      "AP_after": 4,
+      "AP_before": 12,
+      "action": {
+        "kind": "entrench",
+        "unit": "fr_12",
+        "v94_wood_fortify": true
+      },
+      "cell_after": [
+        18,
+        8
+      ],
+      "cell_before": [
+        18,
+        8
+      ]
+    },
+    {
+      "AP_after": 8,
+      "AP_before": 16,
+      "action": {
+        "kind": "entrench",
+        "unit": "fr_14",
+        "v94_wood_fortify": true
+      },
+      "cell_after": [
+        18,
+        7
+      ],
+      "cell_before": [
+        18,
+        7
+      ]
+    },
+    {
+      "AP_after": 8,
+      "AP_before": 16,
+      "action": {
+        "kind": "entrench",
+        "unit": "fr_17",
+        "v94_wood_fortify": true
+      },
+      "cell_after": [
+        20,
+        6
+      ],
+      "cell_before": [
+        20,
+        6
+      ]
+    },
+    {
+      "AP_after": 12,
+      "AP_before": 16,
+      "action": {
+        "formation": "line",
+        "kind": "formation",
+        "unit": "fr_18",
+        "v94_wood_prepare": true
+      },
+      "cell_after": [
+        19,
+        6
+      ],
+      "cell_before": [
+        19,
+        6
+      ]
+    },
+    {
+      "AP_after": 4,
+      "AP_before": 12,
+      "action": {
+        "kind": "entrench",
+        "unit": "fr_18",
+        "v94_wood_fortify": true
+      },
+      "cell_after": [
+        19,
+        6
+      ],
+      "cell_before": [
+        19,
+        6
+      ]
+    },
+    {
+      "AP_after": 8,
+      "AP_before": 16,
+      "action": {
+        "kind": "fire",
+        "target": "pru_39",
+        "unit": "fr_9"
+      },
+      "cell_after": [
+        13,
+        10
+      ],
+      "cell_before": [
+        13,
+        10
+      ]
+    },
+    {
+      "AP_after": 0,
+      "AP_before": 8,
+      "action": {
+        "kind": "fire",
+        "target": "pru_39",
+        "unit": "fr_9"
+      },
+      "cell_after": [
+        13,
+        10
+      ],
+      "cell_before": [
+        13,
+        10
+      ]
+    },
+    {
+      "AP_after": 8,
+      "AP_before": 16,
+      "action": {
+        "kind": "fire",
+        "target": "pru_36",
+        "unit": "fr_1"
+      },
+      "cell_after": [
+        14,
+        10
+      ],
+      "cell_before": [
+        14,
+        10
+      ]
+    },
+    {
+      "AP_after": 0,
+      "AP_before": 8,
+      "action": {
+        "kind": "fire",
+        "target": "pru_36",
+        "unit": "fr_1"
+      },
+      "cell_after": [
+        14,
+        10
+      ],
+      "cell_before": [
+        14,
+        10
+      ]
+    },
+    {
+      "AP_after": 8,
+      "AP_before": 16,
+      "action": {
+        "kind": "fire",
+        "target": "pru_52",
+        "unit": "fr_5"
+      },
+      "cell_after": [
+        12,
+        8
+      ],
+      "cell_before": [
+        12,
+        8
+      ]
+    },
+    {
+      "AP_after": 0,
+      "AP_before": 8,
+      "action": {
+        "kind": "fire",
+        "target": "pru_52",
+        "unit": "fr_5"
+      },
+      "cell_after": [
+        12,
+        8
+      ],
+      "cell_before": [
+        12,
+        8
+      ]
+    },
+    {
+      "AP_after": 0,
+      "AP_before": 8,
+      "action": {
+        "kind": "fire",
+        "target": "pru_56",
+        "unit": "fr_17"
+      },
+      "cell_after": [
+        20,
+        6
+      ],
+      "cell_before": [
+        20,
+        6
+      ]
+    },
+    {
+      "AP_after": 12,
+      "AP_before": 16,
+      "action": {
+        "kind": "deploy",
+        "unit": "art_fr_Lartigue0"
+      },
+      "cell_after": [
+        22,
+        8
+      ],
+      "cell_before": [
+        22,
+        8
+      ]
+    },
+    {
+      "AP_after": 0,
+      "AP_before": 12,
+      "action": {
+        "kind": "fire",
+        "target": "pru_53",
+        "unit": "art_fr_Lartigue0"
+      },
+      "cell_after": [
+        22,
+        8
+      ],
+      "cell_before": [
+        22,
+        8
+      ]
+    },
+    {
+      "AP_after": 6,
+      "AP_before": 16,
+      "action": {
+        "kind": "move",
+        "path": [
+          222,
+          223,
+          253,
+          282
+        ],
+        "unit": "reserve_art_00"
+      },
+      "cell_after": [
+        12,
+        9
+      ],
+      "cell_before": [
+        12,
+        7
+      ]
+    },
+    {
+      "AP_after": 2,
+      "AP_before": 6,
+      "action": {
+        "kind": "deploy",
+        "unit": "reserve_art_00"
+      },
+      "cell_after": [
+        12,
+        9
+      ],
+      "cell_before": [
+        12,
+        9
+      ]
+    },
+    {
+      "AP_after": 12,
+      "AP_before": 16,
+      "action": {
+        "kind": "limber",
+        "path": [
+          195,
+          226
+        ],
+        "unit": "art_fr_Raoult0"
+      },
+      "cell_after": [
+        15,
+        6
+      ],
+      "cell_before": [
+        15,
+        6
+      ]
+    },
+    {
+      "AP_after": 8,
+      "AP_before": 12,
+      "action": {
+        "kind": "move",
+        "path": [
+          195,
+          226
+        ],
+        "unit": "art_fr_Raoult0"
+      },
+      "cell_after": [
+        16,
+        7
+      ],
+      "cell_before": [
+        15,
+        6
+      ]
+    },
+    {
+      "AP_after": 4,
+      "AP_before": 8,
+      "action": {
+        "kind": "deploy",
+        "unit": "art_fr_Raoult0"
+      },
+      "cell_after": [
+        16,
+        7
+      ],
+      "cell_before": [
+        16,
+        7
+      ]
+    },
+    {
+      "AP_after": 4,
+      "AP_before": 16,
+      "action": {
+        "kind": "move",
+        "path": [
+          221,
+          251,
+          281
+        ],
+        "unit": "fr_4"
+      },
+      "cell_after": [
+        11,
+        9
+      ],
+      "cell_before": [
+        11,
+        7
+      ]
+    },
+    {
+      "AP_after": 12,
+      "AP_before": 16,
+      "action": {
+        "formation": "line",
+        "kind": "formation",
+        "unit": "fr_16"
+      },
+      "cell_after": [
+        28,
+        10
+      ],
+      "cell_before": [
+        28,
+        10
+      ]
+    },
+    {
+      "AP_after": 8,
+      "AP_before": 16,
+      "action": {
+        "kind": "entrench",
+        "unit": "qg_fr_Raoult"
+      },
+      "cell_after": [
+        15,
+        3
+      ],
+      "cell_before": [
+        15,
+        3
+      ]
+    },
+    {
+      "AP_after": 0,
+      "AP_before": 12,
+      "action": {
+        "kind": "move",
+        "path": [
+          328,
+          297,
+          296,
+          265,
+          264,
+          233,
+          232
+        ],
+        "unit": "fr_16"
+      },
+      "cell_after": [
+        22,
+        7
+      ],
+      "cell_before": [
+        28,
+        10
+      ]
+    },
+    {
+      "AP_after": 8,
+      "AP_before": 16,
+      "action": {
+        "kind": "move",
+        "path": [
+          192,
+          162,
+          132,
+          101,
+          130,
+          99,
+          128,
+          97,
+          96
+        ],
+        "unit": "fr_31"
+      },
+      "cell_after": [
+        6,
+        3
+      ],
+      "cell_before": [
+        12,
+        6
+      ]
+    },
+    {
+      "AP_after": 0,
+      "AP_before": 8,
+      "action": {
+        "kind": "move",
+        "path": [
+          105,
+          75
+        ],
+        "unit": "qg_fr_Raoult"
+      },
+      "cell_after": [
+        15,
+        2
+      ],
+      "cell_before": [
+        15,
+        3
+      ]
+    },
+    {
+      "AP_after": 0,
+      "AP_before": 8,
+      "action": {
+        "kind": "move",
+        "path": [
+          96,
+          97,
+          128,
+          99,
+          130,
+          101,
+          132,
+          162,
+          192
+        ],
+        "unit": "fr_31"
+      },
+      "cell_after": [
+        12,
+        6
+      ],
+      "cell_before": [
+        6,
+        3
+      ]
+    },
+    {
+      "AP_after": 4,
+      "AP_before": 4,
+      "action": {
+        "kind": "rest",
+        "unit": "fr_4"
+      },
+      "cell_after": [
+        11,
+        9
+      ],
+      "cell_before": [
+        11,
+        9
+      ]
+    },
+    {
+      "AP_after": 4,
+      "AP_before": 4,
+      "action": {
+        "kind": "rest",
+        "unit": "art_fr_Raoult0"
+      },
+      "cell_after": [
+        16,
+        7
+      ],
+      "cell_before": [
+        16,
+        7
+      ]
+    },
+    {
+      "AP_after": 0,
+      "AP_before": 6,
+      "action": {
+        "kind": "move",
+        "path": [
+          107,
+          108,
+          79,
+          110
+        ],
+        "unit": "qg_fr_Lartigue"
+      },
+      "cell_after": [
+        20,
+        3
+      ],
+      "cell_before": [
+        17,
+        3
+      ]
+    },
+    {
+      "AP_after": -1,
+      "AP_before": -1,
+      "action": {
+        "kind": "end"
+      },
+      "cell_after": [],
+      "cell_before": []
+    }
+  ],
+  "protocol": "Single French T4 phase replay from the own interrupted V94 chronological run, all95 units and native costs. Not a complete battle or human-game replay.",
+  "reversals_fr26": 0,
+  "seconds": 523.057,
+  "execution_mode": "Godot4.5.1 official source GDScript run, not Android or compiled-app timing",
+  "source_commit": "13a9d6a"
+}

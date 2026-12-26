@@ -1,0 +1,2278 @@
+{
+  "protocol": "One new complete original95unit20turn40phase V94 battle, compared with the already completed full V93 reference from its own validation. Both actual Hard AIs active, same original scenario, starting state, seed769233/style1, native rules, four-hex Chassepot reaction and French received-fire factor0.75. No replay of human orders and no Android performance benchmark.",
+  "baseline": "V93 previously completed native compiled full run (not the human V93 saved game)",
+  "candidate": "V94 new full run",
+  "same_starting_state": true,
+  "same_scenario": true,
+  "all_common_compiled_AI_core_identical_except_dispatcher_and_transparent_V93_hook": true,
+  "seed": 769233,
+  "style": 1,
+  "new_full_battles": 1,
+  "previously_executed_reference_full_battles": 1,
+  "results": {
+    "v93": {
+      "version": "0.8.93",
+      "complete": true,
+      "phases": 40,
+      "checks": 5166,
+      "failures": 0,
+      "resume_events": [
+        {
+          "controller_reconstruction": "fresh at completed phase boundary; old relocation plans cannot survive a change of side/turn",
+          "method": "native checkpoint",
+          "native_orders_replayed": 0,
+          "restored_phases": 11
+        }
+      ],
+      "elapsed_completed_phase_ms": 10285730,
+      "casualties_FR_PR": [
+        17523,
+        16038
+      ],
+      "prisoners_FR_PR": [
+        0,
+        0
+      ],
+      "combat_event_prisoners_FR_PR": [
+        0,
+        0
+      ],
+      "outside_combat_events_prisoners_FR_PR": [
+        0,
+        0
+      ],
+      "remaining_FR_PR": [
+        28027,
+        78962
+      ],
+      "pending_men_FR_PR": [
+        0,
+        0
+      ],
+      "French_fire": {
+        "infantry": {
+          "active": 258,
+          "direct_losses": 8827
+        },
+        "gun": {
+          "active": 52,
+          "direct_losses": 2548
+        },
+        "hq": {
+          "active": 0,
+          "direct_losses": 0
+        },
+        "cavalry": {
+          "active": 0,
+          "direct_losses": 0
+        }
+      },
+      "French_guns": [
+        {
+          "id": "art_fr_Ducrot0",
+          "name": "Art. Ducrot 1",
+          "active_shots": 13,
+          "direct_losses": 844,
+          "shot_turns": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18
+          ],
+          "remaining": 102,
+          "cell": [
+            7,
+            9
+          ]
+        },
+        {
+          "id": "art_fr_Pellé0",
+          "name": "Art. Pellé 1",
+          "active_shots": 5,
+          "direct_losses": 298,
+          "shot_turns": [
+            4,
+            5,
+            8,
+            9,
+            10
+          ],
+          "remaining": 148,
+          "cell": [
+            13,
+            0
+          ]
+        },
+        {
+          "id": "art_fr_Raoult0",
+          "name": "Art. Raoult 1",
+          "active_shots": 8,
+          "direct_losses": 363,
+          "shot_turns": [
+            5,
+            6,
+            7,
+            8,
+            10,
+            14,
+            15,
+            19
+          ],
+          "remaining": 189,
+          "cell": [
+            6,
+            8
+          ]
+        },
+        {
+          "id": "art_fr_Lartigue0",
+          "name": "Art. Lartigue 1",
+          "active_shots": 0,
+          "direct_losses": 0,
+          "shot_turns": [],
+          "remaining": 147,
+          "cell": [
+            11,
+            0
+          ]
+        },
+        {
+          "id": "art_fr_Conseil-Dumesnil0",
+          "name": "Art. Conseil-Dumesnil 1",
+          "active_shots": 15,
+          "direct_losses": 599,
+          "shot_turns": [
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "remaining": 250,
+          "cell": [
+            7,
+            10
+          ]
+        },
+        {
+          "id": "reserve_art_00",
+          "name": "Art. réserve 1",
+          "active_shots": 11,
+          "direct_losses": 444,
+          "shot_turns": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            14,
+            15,
+            20
+          ],
+          "remaining": 104,
+          "cell": [
+            8,
+            10
+          ]
+        }
+      ],
+      "French_guns_alive": 6,
+      "French_HQ_alive": 5,
+      "French_units_alive": 39,
+      "French_routed_alive": 1,
+      "French_melees": 1,
+      "French_moves": 641,
+      "French_entrench_orders": 91,
+      "peak_French_double_cut": 3,
+      "peak_French_enclosed": 3,
+      "French_legal_fire_unused_phase_unit_occurrences": 0,
+      "duration_control_raw": [
+        89,
+        31
+      ],
+      "control_by_goal": {
+        "froeschwiller": {
+          "points": 3,
+          "held_turns_FR_PR": [
+            18,
+            2
+          ]
+        },
+        "elsasshausen": {
+          "points": 2,
+          "held_turns_FR_PR": [
+            14,
+            6
+          ]
+        },
+        "niederwald": {
+          "points": 1,
+          "held_turns_FR_PR": [
+            7,
+            13
+          ]
+        }
+      },
+      "captures": [
+        {
+          "kind": "capture",
+          "objective": "niederwald",
+          "side": 1,
+          "turn": 8
+        },
+        {
+          "kind": "capture",
+          "objective": "elsasshausen",
+          "side": 1,
+          "turn": 15
+        },
+        {
+          "kind": "capture",
+          "objective": "froeschwiller",
+          "side": 1,
+          "turn": 19
+        }
+      ],
+      "scores_FR_PR": [
+        18.2097543859649,
+        72.8606293450421
+      ],
+      "score_parts_FR_PR": [
+        [
+          0.0,
+          3.3764210526315788,
+          14.833333333333334
+        ],
+        [
+          60.0,
+          7.693962678375412,
+          5.166666666666667
+        ]
+      ],
+      "score_part_order": [
+        "final_objectives_60",
+        "military_losses_20",
+        "duration_control_20"
+      ],
+      "Prussian_result": "major_win",
+      "new_role_orders": {
+        "v91_fortify": 21,
+        "v91_woods": 1,
+        "v91_hq_support": 0,
+        "eastern_cavalry_post": 3,
+        "eastern_cavalry_interception": 0,
+        "v93_anticipatory_retreat": 55,
+        "v92_cavalry_extract": 0,
+        "v94_wood_cover": 0,
+        "v94_wood_fortify": 0,
+        "v94_wood_prepare": 0,
+        "v94_group_hq": 0,
+        "v94_corridor_fire": 0,
+        "v94_corridor_counter": 0,
+        "v94_supply_guard": 0
+      },
+      "French_choose_timing_ms": {
+        "mean": 4257.129584352078,
+        "max": 41248,
+        "samples": 1227
+      }
+    },
+    "v94": {
+      "version": "0.8.94",
+      "complete": true,
+      "phases": 40,
+      "checks": 4764,
+      "failures": 0,
+      "resume_events": [
+        {
+          "controller_reconstruction": "fresh at completed phase boundary; old relocation plans cannot survive a change of side/turn",
+          "method": "native checkpoint",
+          "native_orders_replayed": 0,
+          "restored_phases": 32
+        }
+      ],
+      "elapsed_completed_phase_ms": 12480398,
+      "casualties_FR_PR": [
+        19814,
+        14895
+      ],
+      "prisoners_FR_PR": [
+        1882,
+        194
+      ],
+      "combat_event_prisoners_FR_PR": [
+        1882,
+        194
+      ],
+      "outside_combat_events_prisoners_FR_PR": [
+        0,
+        0
+      ],
+      "remaining_FR_PR": [
+        23854,
+        79911
+      ],
+      "pending_men_FR_PR": [
+        0,
+        0
+      ],
+      "French_fire": {
+        "infantry": {
+          "active": 257,
+          "direct_losses": 7804
+        },
+        "gun": {
+          "active": 43,
+          "direct_losses": 1477
+        },
+        "hq": {
+          "active": 0,
+          "direct_losses": 0
+        },
+        "cavalry": {
+          "active": 0,
+          "direct_losses": 0
+        }
+      },
+      "French_guns": [
+        {
+          "id": "art_fr_Ducrot0",
+          "name": "Art. Ducrot 1",
+          "active_shots": 9,
+          "direct_losses": 490,
+          "shot_turns": [
+            4,
+            5,
+            6,
+            12,
+            13,
+            14,
+            15,
+            16,
+            20
+          ],
+          "remaining": 120,
+          "cell": [
+            4,
+            4
+          ]
+        },
+        {
+          "id": "art_fr_Pellé0",
+          "name": "Art. Pellé 1",
+          "active_shots": 4,
+          "direct_losses": 260,
+          "shot_turns": [
+            4,
+            5,
+            8,
+            9
+          ],
+          "remaining": 110,
+          "cell": [
+            16,
+            0
+          ]
+        },
+        {
+          "id": "art_fr_Raoult0",
+          "name": "Art. Raoult 1",
+          "active_shots": 4,
+          "direct_losses": 182,
+          "shot_turns": [
+            3,
+            5,
+            8,
+            10
+          ],
+          "remaining": 0,
+          "cell": [
+            15,
+            0
+          ]
+        },
+        {
+          "id": "art_fr_Lartigue0",
+          "name": "Art. Lartigue 1",
+          "active_shots": 8,
+          "direct_losses": 62,
+          "shot_turns": [
+            9,
+            11,
+            13,
+            14,
+            15,
+            16,
+            19,
+            20
+          ],
+          "remaining": 88,
+          "cell": [
+            28,
+            5
+          ]
+        },
+        {
+          "id": "art_fr_Conseil-Dumesnil0",
+          "name": "Art. Conseil-Dumesnil 1",
+          "active_shots": 14,
+          "direct_losses": 403,
+          "shot_turns": [
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            20
+          ],
+          "remaining": 89,
+          "cell": [
+            7,
+            10
+          ]
+        },
+        {
+          "id": "reserve_art_00",
+          "name": "Art. réserve 1",
+          "active_shots": 4,
+          "direct_losses": 80,
+          "shot_turns": [
+            4,
+            5,
+            6,
+            15
+          ],
+          "remaining": 120,
+          "cell": [
+            2,
+            5
+          ]
+        }
+      ],
+      "French_guns_alive": 5,
+      "French_HQ_alive": 5,
+      "French_units_alive": 33,
+      "French_routed_alive": 3,
+      "French_melees": 2,
+      "French_moves": 478,
+      "French_entrench_orders": 90,
+      "peak_French_double_cut": 6,
+      "peak_French_enclosed": 3,
+      "French_legal_fire_unused_phase_unit_occurrences": 0,
+      "duration_control_raw": [
+        70,
+        50
+      ],
+      "control_by_goal": {
+        "froeschwiller": {
+          "points": 3,
+          "held_turns_FR_PR": [
+            14,
+            6
+          ]
+        },
+        "elsasshausen": {
+          "points": 2,
+          "held_turns_FR_PR": [
+            10,
+            10
+          ]
+        },
+        "niederwald": {
+          "points": 1,
+          "held_turns_FR_PR": [
+            8,
+            12
+          ]
+        }
+      },
+      "captures": [
+        {
+          "kind": "capture",
+          "objective": "niederwald",
+          "side": 1,
+          "turn": 8
+        },
+        {
+          "kind": "capture",
+          "objective": "niederwald",
+          "side": 0,
+          "turn": 10
+        },
+        {
+          "kind": "capture",
+          "objective": "elsasshausen",
+          "side": 1,
+          "turn": 11
+        },
+        {
+          "kind": "capture",
+          "objective": "niederwald",
+          "side": 1,
+          "turn": 11
+        },
+        {
+          "kind": "capture",
+          "objective": "froeschwiller",
+          "side": 1,
+          "turn": 15
+        }
+      ],
+      "scores_FR_PR": [
+        14.843298245614,
+        77.8595682400293
+      ],
+      "score_parts_FR_PR": [
+        [
+          0.0,
+          3.1766315789473683,
+          11.666666666666666
+        ],
+        [
+          60.0,
+          9.526234906695938,
+          8.333333333333334
+        ]
+      ],
+      "score_part_order": [
+        "final_objectives_60",
+        "military_losses_20",
+        "duration_control_20"
+      ],
+      "Prussian_result": "major_win",
+      "new_role_orders": {
+        "v91_fortify": 5,
+        "v91_woods": 0,
+        "v91_hq_support": 0,
+        "eastern_cavalry_post": 7,
+        "eastern_cavalry_interception": 0,
+        "v93_anticipatory_retreat": 57,
+        "v92_cavalry_extract": 0,
+        "v94_wood_cover": 15,
+        "v94_wood_fortify": 11,
+        "v94_wood_prepare": 7,
+        "v94_group_hq": 8,
+        "v94_corridor_fire": 0,
+        "v94_corridor_counter": 0,
+        "v94_supply_guard": 2
+      },
+      "French_choose_timing_ms": {
+        "mean": 7382.972328244275,
+        "max": 164132,
+        "samples": 1048
+      },
+      "Niederwald_phase_observations": [
+        {
+          "turn": 1,
+          "infantry_inside": 1,
+          "entrenched_inside": 0,
+          "masked_from_observed_guns_inside": 1,
+          "enclosed_inside": 0,
+          "supplied_inside": 1,
+          "commanded_inside": 1,
+          "units": [
+            {
+              "cell": [
+                17,
+                5
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_10",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            }
+          ]
+        },
+        {
+          "turn": 2,
+          "infantry_inside": 2,
+          "entrenched_inside": 1,
+          "masked_from_observed_guns_inside": 2,
+          "enclosed_inside": 0,
+          "supplied_inside": 2,
+          "commanded_inside": 2,
+          "units": [
+            {
+              "cell": [
+                17,
+                4
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_8",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 1400,
+              "supply": true
+            },
+            {
+              "cell": [
+                17,
+                5
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_10",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            }
+          ]
+        },
+        {
+          "turn": 3,
+          "infantry_inside": 7,
+          "entrenched_inside": 3,
+          "masked_from_observed_guns_inside": 7,
+          "enclosed_inside": 0,
+          "supplied_inside": 7,
+          "commanded_inside": 7,
+          "units": [
+            {
+              "cell": [
+                17,
+                4
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_8",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 1400,
+              "supply": true
+            },
+            {
+              "cell": [
+                17,
+                5
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_10",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                18,
+                8
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_12",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                18,
+                7
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_14",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                18,
+                5
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_15",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                28,
+                10
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_16",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 24,
+              "strength": 700,
+              "supply": true
+            },
+            {
+              "cell": [
+                20,
+                6
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_17",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                19,
+                6
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_18",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                22,
+                7
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_19",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            }
+          ]
+        },
+        {
+          "turn": 4,
+          "infantry_inside": 8,
+          "entrenched_inside": 7,
+          "masked_from_observed_guns_inside": 8,
+          "enclosed_inside": 0,
+          "supplied_inside": 8,
+          "commanded_inside": 8,
+          "units": [
+            {
+              "cell": [
+                17,
+                4
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_8",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 1400,
+              "supply": true
+            },
+            {
+              "cell": [
+                17,
+                5
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_10",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                18,
+                8
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_12",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                18,
+                7
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_14",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                18,
+                5
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_15",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                28,
+                10
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_16",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 24,
+              "strength": 700,
+              "supply": true
+            },
+            {
+              "cell": [
+                20,
+                6
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_17",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                19,
+                6
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_18",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                20,
+                7
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_19",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            }
+          ]
+        },
+        {
+          "turn": 5,
+          "infantry_inside": 7,
+          "entrenched_inside": 5,
+          "masked_from_observed_guns_inside": 7,
+          "enclosed_inside": 0,
+          "supplied_inside": 7,
+          "commanded_inside": 7,
+          "units": [
+            {
+              "cell": [
+                17,
+                4
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_8",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 1400,
+              "supply": true
+            },
+            {
+              "cell": [
+                17,
+                5
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_10",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                18,
+                8
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_12",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                18,
+                7
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_14",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                15,
+                6
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_15",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                29,
+                9
+              ],
+              "command": false,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_16",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 700,
+              "supply": true
+            },
+            {
+              "cell": [
+                19,
+                6
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_17",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                19,
+                8
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_18",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                20,
+                7
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_19",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            }
+          ]
+        },
+        {
+          "turn": 6,
+          "infantry_inside": 6,
+          "entrenched_inside": 0,
+          "masked_from_observed_guns_inside": 5,
+          "enclosed_inside": 0,
+          "supplied_inside": 6,
+          "commanded_inside": 6,
+          "units": [
+            {
+              "cell": [
+                18,
+                7
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_12",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                18,
+                5
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_14",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                17,
+                4
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_15",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                29,
+                7
+              ],
+              "command": false,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_16",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 700,
+              "supply": true
+            },
+            {
+              "cell": [
+                18,
+                8
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_17",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 16,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                19,
+                6
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_18",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                20,
+                8
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_19",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 1937,
+              "supply": true
+            }
+          ]
+        },
+        {
+          "turn": 7,
+          "infantry_inside": 3,
+          "entrenched_inside": 1,
+          "masked_from_observed_guns_inside": 2,
+          "enclosed_inside": 0,
+          "supplied_inside": 3,
+          "commanded_inside": 3,
+          "units": [
+            {
+              "cell": [
+                17,
+                4
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_15",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                27,
+                8
+              ],
+              "command": false,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_16",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 700,
+              "supply": true
+            },
+            {
+              "cell": [
+                14,
+                7
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_17",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                18,
+                6
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_18",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 1936,
+              "supply": true
+            },
+            {
+              "cell": [
+                19,
+                9
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_19",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 76,
+              "strength": 1510,
+              "supply": true
+            }
+          ]
+        },
+        {
+          "turn": 8,
+          "infantry_inside": 2,
+          "entrenched_inside": 1,
+          "masked_from_observed_guns_inside": 2,
+          "enclosed_inside": 1,
+          "supplied_inside": 1,
+          "commanded_inside": 1,
+          "units": [
+            {
+              "cell": [
+                17,
+                4
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_15",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                27,
+                7
+              ],
+              "command": false,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_16",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 596,
+              "supply": true
+            },
+            {
+              "cell": [
+                13,
+                7
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_17",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                16,
+                7
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_18",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 1936,
+              "supply": true
+            },
+            {
+              "cell": [
+                19,
+                8
+              ],
+              "command": false,
+              "encircled": true,
+              "entrenched": false,
+              "id": "fr_19",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 1510,
+              "supply": false
+            }
+          ]
+        },
+        {
+          "turn": 9,
+          "infantry_inside": 4,
+          "entrenched_inside": 3,
+          "masked_from_observed_guns_inside": 4,
+          "enclosed_inside": 1,
+          "supplied_inside": 3,
+          "commanded_inside": 3,
+          "units": [
+            {
+              "cell": [
+                17,
+                5
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_11",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 700,
+              "supply": true
+            },
+            {
+              "cell": [
+                18,
+                4
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_14",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 1938,
+              "supply": true
+            },
+            {
+              "cell": [
+                17,
+                4
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_15",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                27,
+                7
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_16",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 546,
+              "supply": true
+            },
+            {
+              "cell": [
+                13,
+                7
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_17",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                16,
+                6
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_18",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 1909,
+              "supply": true
+            },
+            {
+              "cell": [
+                19,
+                8
+              ],
+              "command": false,
+              "encircled": true,
+              "entrenched": false,
+              "id": "fr_19",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 1429,
+              "supply": false
+            }
+          ]
+        },
+        {
+          "turn": 10,
+          "infantry_inside": 3,
+          "entrenched_inside": 2,
+          "masked_from_observed_guns_inside": 3,
+          "enclosed_inside": 0,
+          "supplied_inside": 3,
+          "commanded_inside": 3,
+          "units": [
+            {
+              "cell": [
+                18,
+                6
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_11",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 643,
+              "supply": true
+            },
+            {
+              "cell": [
+                18,
+                4
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_14",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 1938,
+              "supply": true
+            },
+            {
+              "cell": [
+                17,
+                4
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_15",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                26,
+                4
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_16",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 225,
+              "supply": true
+            },
+            {
+              "cell": [
+                11,
+                6
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_17",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                14,
+                5
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_18",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 1577,
+              "supply": true
+            },
+            {
+              "cell": [
+                17,
+                8
+              ],
+              "command": false,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_19",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 59,
+              "strength": 1157,
+              "supply": true
+            }
+          ]
+        },
+        {
+          "turn": 11,
+          "infantry_inside": 3,
+          "entrenched_inside": 2,
+          "masked_from_observed_guns_inside": 3,
+          "enclosed_inside": 0,
+          "supplied_inside": 3,
+          "commanded_inside": 3,
+          "units": [
+            {
+              "cell": [
+                18,
+                5
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_11",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 643,
+              "supply": true
+            },
+            {
+              "cell": [
+                18,
+                4
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_14",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 1938,
+              "supply": true
+            },
+            {
+              "cell": [
+                17,
+                4
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_15",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                26,
+                4
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_16",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 225,
+              "supply": true
+            },
+            {
+              "cell": [
+                11,
+                6
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_17",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                14,
+                5
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_18",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 1552,
+              "supply": true
+            }
+          ]
+        },
+        {
+          "turn": 12,
+          "infantry_inside": 0,
+          "entrenched_inside": 0,
+          "masked_from_observed_guns_inside": 0,
+          "enclosed_inside": 0,
+          "supplied_inside": 0,
+          "commanded_inside": 0,
+          "units": [
+            {
+              "cell": [
+                14,
+                3
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_15",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                25,
+                0
+              ],
+              "command": false,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_16",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 136,
+              "supply": false
+            },
+            {
+              "cell": [
+                11,
+                6
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_17",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                14,
+                5
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_18",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 1533,
+              "supply": true
+            }
+          ]
+        },
+        {
+          "turn": 13,
+          "infantry_inside": 1,
+          "entrenched_inside": 0,
+          "masked_from_observed_guns_inside": 1,
+          "enclosed_inside": 1,
+          "supplied_inside": 0,
+          "commanded_inside": 0,
+          "units": [
+            {
+              "cell": [
+                18,
+                5
+              ],
+              "command": false,
+              "encircled": true,
+              "entrenched": false,
+              "id": "fr_13",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": false
+            },
+            {
+              "cell": [
+                14,
+                1
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_15",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                24,
+                1
+              ],
+              "command": false,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_16",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 97,
+              "supply": true
+            },
+            {
+              "cell": [
+                11,
+                6
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_17",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 33,
+              "strength": 1964,
+              "supply": true
+            },
+            {
+              "cell": [
+                9,
+                3
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_18",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 1533,
+              "supply": true
+            }
+          ]
+        },
+        {
+          "turn": 14,
+          "infantry_inside": 1,
+          "entrenched_inside": 0,
+          "masked_from_observed_guns_inside": 1,
+          "enclosed_inside": 0,
+          "supplied_inside": 0,
+          "commanded_inside": 0,
+          "units": [
+            {
+              "cell": [
+                19,
+                4
+              ],
+              "command": false,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_13",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 1864,
+              "supply": false
+            },
+            {
+              "cell": [
+                14,
+                1
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_15",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                23,
+                0
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_16",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 53,
+              "supply": true
+            },
+            {
+              "cell": [
+                9,
+                7
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_17",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 44,
+              "strength": 1825,
+              "supply": true
+            },
+            {
+              "cell": [
+                11,
+                3
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_18",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 1533,
+              "supply": true
+            }
+          ]
+        },
+        {
+          "turn": 15,
+          "infantry_inside": 1,
+          "entrenched_inside": 0,
+          "masked_from_observed_guns_inside": 1,
+          "enclosed_inside": 0,
+          "supplied_inside": 0,
+          "commanded_inside": 0,
+          "units": [
+            {
+              "cell": [
+                20,
+                5
+              ],
+              "command": false,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_13",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 1584,
+              "supply": false
+            },
+            {
+              "cell": [
+                14,
+                1
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_15",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                23,
+                2
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_16",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 53,
+              "supply": true
+            },
+            {
+              "cell": [
+                9,
+                6
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_17",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 68,
+              "strength": 1671,
+              "supply": true
+            },
+            {
+              "cell": [
+                11,
+                3
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_18",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 1514,
+              "supply": true
+            }
+          ]
+        },
+        {
+          "turn": 16,
+          "infantry_inside": 1,
+          "entrenched_inside": 0,
+          "masked_from_observed_guns_inside": 1,
+          "enclosed_inside": 0,
+          "supplied_inside": 1,
+          "commanded_inside": 0,
+          "units": [
+            {
+              "cell": [
+                20,
+                5
+              ],
+              "command": false,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_13",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 1584,
+              "supply": true
+            },
+            {
+              "cell": [
+                14,
+                1
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_15",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 2000,
+              "supply": true
+            },
+            {
+              "cell": [
+                7,
+                6
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_17",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 1529,
+              "supply": true
+            },
+            {
+              "cell": [
+                9,
+                2
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_18",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 1318,
+              "supply": true
+            }
+          ]
+        },
+        {
+          "turn": 17,
+          "infantry_inside": 1,
+          "entrenched_inside": 0,
+          "masked_from_observed_guns_inside": 1,
+          "enclosed_inside": 0,
+          "supplied_inside": 0,
+          "commanded_inside": 0,
+          "units": [
+            {
+              "cell": [
+                20,
+                5
+              ],
+              "command": false,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_13",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 1477,
+              "supply": false
+            },
+            {
+              "cell": [
+                14,
+                1
+              ],
+              "command": false,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_15",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 1988,
+              "supply": false
+            },
+            {
+              "cell": [
+                6,
+                7
+              ],
+              "command": false,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_17",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 44,
+              "strength": 1479,
+              "supply": true
+            },
+            {
+              "cell": [
+                7,
+                1
+              ],
+              "command": false,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_18",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 1293,
+              "supply": true
+            }
+          ]
+        },
+        {
+          "turn": 18,
+          "infantry_inside": 1,
+          "entrenched_inside": 0,
+          "masked_from_observed_guns_inside": 1,
+          "enclosed_inside": 0,
+          "supplied_inside": 0,
+          "commanded_inside": 0,
+          "units": [
+            {
+              "cell": [
+                20,
+                5
+              ],
+              "command": false,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_13",
+              "in_Niederwald_wood": true,
+              "observed_gun_potential_loss": 0,
+              "strength": 1369,
+              "supply": false
+            },
+            {
+              "cell": [
+                14,
+                1
+              ],
+              "command": false,
+              "encircled": true,
+              "entrenched": true,
+              "id": "fr_15",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 1965,
+              "supply": false
+            },
+            {
+              "cell": [
+                7,
+                6
+              ],
+              "command": false,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_17",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 25,
+              "strength": 1440,
+              "supply": true
+            },
+            {
+              "cell": [
+                5,
+                4
+              ],
+              "command": false,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_18",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 1293,
+              "supply": true
+            }
+          ]
+        },
+        {
+          "turn": 19,
+          "infantry_inside": 0,
+          "entrenched_inside": 0,
+          "masked_from_observed_guns_inside": 0,
+          "enclosed_inside": 0,
+          "supplied_inside": 0,
+          "commanded_inside": 0,
+          "units": [
+            {
+              "cell": [
+                15,
+                2
+              ],
+              "command": false,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_15",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 1965,
+              "supply": false
+            },
+            {
+              "cell": [
+                6,
+                3
+              ],
+              "command": false,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_17",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 1121,
+              "supply": true
+            },
+            {
+              "cell": [
+                5,
+                1
+              ],
+              "command": false,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_18",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 1293,
+              "supply": true
+            }
+          ]
+        },
+        {
+          "turn": 20,
+          "infantry_inside": 0,
+          "entrenched_inside": 0,
+          "masked_from_observed_guns_inside": 0,
+          "enclosed_inside": 0,
+          "supplied_inside": 0,
+          "commanded_inside": 0,
+          "units": [
+            {
+              "cell": [
+                15,
+                0
+              ],
+              "command": false,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_15",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 1945,
+              "supply": false
+            },
+            {
+              "cell": [
+                6,
+                3
+              ],
+              "command": false,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_17",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 1077,
+              "supply": true
+            },
+            {
+              "cell": [
+                5,
+                0
+              ],
+              "command": false,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_18",
+              "in_Niederwald_wood": false,
+              "observed_gun_potential_loss": 0,
+              "strength": 1293,
+              "supply": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "normal_policy_and_15_percent_unchanged": true,
+  "hard_25_percent_unchanged": true,
+  "Android_device_tested": false,
+  "emulator_tested": false
+}

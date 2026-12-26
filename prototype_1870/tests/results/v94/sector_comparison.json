@@ -1,0 +1,154 @@
+{
+  "protocol": "One new final V94 synthetic21unitsector8turns6–13, same starting state and fixed active Prussian pincer as previously executed V85/V88/V85+V88/V93 sector references. Not a full battle or human replay. Native costs, visibility and French25percent protection. V94 source-run; archived references source-run.",
+  "new_sector_checks": 348,
+  "new_sector_failures": 0,
+  "policies": {
+    "v85": {
+      "phases": 16,
+      "starting_hash": "bd386d9b6e2775a25ef932ba478455b694552ab6caa8fb56bc6c4b74e03a3976",
+      "complete": true,
+      "French_orders": {
+        "fire": 69,
+        "entrench": 7,
+        "move": 34,
+        "end": 8,
+        "limber": 2,
+        "deploy": 2,
+        "rest": 5
+      },
+      "French_active_cannon": 6,
+      "French_active_HQ": 3,
+      "French_active_rifle": 60,
+      "casualties_FR_PR": [
+        1331,
+        2804
+      ],
+      "prisoners_FR_PR": [
+        0,
+        0
+      ],
+      "peak_double_cut": 3,
+      "peak_enclosed": 0,
+      "maximum_entrenched_infantry": 3,
+      "French_surrenders": []
+    },
+    "v85_v88": {
+      "phases": 16,
+      "starting_hash": "bd386d9b6e2775a25ef932ba478455b694552ab6caa8fb56bc6c4b74e03a3976",
+      "complete": true,
+      "French_orders": {
+        "fire": 44,
+        "entrench": 13,
+        "move": 46,
+        "end": 8,
+        "limber": 4,
+        "deploy": 4,
+        "rest": 8,
+        "formation": 2
+      },
+      "French_active_cannon": 4,
+      "French_active_HQ": 1,
+      "French_active_rifle": 39,
+      "casualties_FR_PR": [
+        1379,
+        2151
+      ],
+      "prisoners_FR_PR": [
+        0,
+        5574
+      ],
+      "peak_double_cut": 3,
+      "peak_enclosed": 0,
+      "maximum_entrenched_infantry": 5,
+      "French_surrenders": []
+    },
+    "v88": {
+      "phases": 16,
+      "starting_hash": "bd386d9b6e2775a25ef932ba478455b694552ab6caa8fb56bc6c4b74e03a3976",
+      "complete": true,
+      "French_orders": {
+        "fire": 43,
+        "entrench": 13,
+        "move": 45,
+        "end": 8,
+        "limber": 4,
+        "deploy": 4,
+        "rest": 8,
+        "formation": 2
+      },
+      "French_active_cannon": 4,
+      "French_active_HQ": 1,
+      "French_active_rifle": 38,
+      "casualties_FR_PR": [
+        1362,
+        2046
+      ],
+      "prisoners_FR_PR": [
+        0,
+        5574
+      ],
+      "peak_double_cut": 3,
+      "peak_enclosed": 0,
+      "maximum_entrenched_infantry": 5,
+      "French_surrenders": []
+    },
+    "v93": {
+      "phases": 16,
+      "starting_hash": "bd386d9b6e2775a25ef932ba478455b694552ab6caa8fb56bc6c4b74e03a3976",
+      "complete": true,
+      "French_orders": {
+        "fire": 79,
+        "entrench": 10,
+        "move": 32,
+        "end": 8,
+        "limber": 2,
+        "deploy": 2,
+        "rest": 4
+      },
+      "French_active_cannon": 6,
+      "French_active_HQ": 15,
+      "French_active_rifle": 58,
+      "casualties_FR_PR": [
+        1358,
+        2825
+      ],
+      "prisoners_FR_PR": [
+        0,
+        0
+      ],
+      "peak_double_cut": 1,
+      "peak_enclosed": 0,
+      "maximum_entrenched_infantry": 6,
+      "French_surrenders": []
+    },
+    "v94": {
+      "phases": 16,
+      "starting_hash": "bd386d9b6e2775a25ef932ba478455b694552ab6caa8fb56bc6c4b74e03a3976",
+      "complete": true,
+      "French_orders": {
+        "move": 43,
+        "fire": 59,
+        "entrench": 12,
+        "end": 8,
+        "limber": 1,
+        "deploy": 1,
+        "rest": 2
+      },
+      "French_active_cannon": 7,
+      "French_active_HQ": 4,
+      "French_active_rifle": 48,
+      "casualties_FR_PR": [
+        1274,
+        2915
+      ],
+      "prisoners_FR_PR": [
+        0,
+        0
+      ],
+      "peak_double_cut": 3,
+      "peak_enclosed": 0,
+      "maximum_entrenched_infantry": 5,
+      "French_surrenders": []
+    }
+  }
+}

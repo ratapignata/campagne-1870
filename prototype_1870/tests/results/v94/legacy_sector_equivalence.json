@@ -1,0 +1,12 @@
+{
+  "baseline": "previously completed V93 sector reference from published V93",
+  "new_execution": "current source V93 with default-false extension hook",
+  "same_starting_state": true,
+  "same_all_native_orders": true,
+  "same_all_phase_metrics": true,
+  "same_complete_final_state": true,
+  "phases": 16,
+  "native_action_and_observation_checks": 376,
+  "failures": 0,
+  "scope": "21unit8turn synthetic sector; exact code difference separately verified; not a new complete battle"
+}
