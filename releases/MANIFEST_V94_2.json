@@ -1,0 +1,59 @@
+{
+  "version": "0.8.94.2",
+  "source_commit": "cb1f3c9fc45a7ac692f0606b77f28b59bfb1a8c4",
+  "base_V94_1": "ef96c6b8df4a6ca71861e7b97a09dbaf7da397ff",
+  "source_files": 2724,
+  "apk": {
+    "version": "0.8.94.2",
+    "code": 45,
+    "bytes": 89769737,
+    "sha256": "65b051ec2c69b74358235b26b44c77501a026de0728e0ed1de9f91dd0fe3d5d5",
+    "same_certificate_as_V94_1": true,
+    "CRC_valid": true,
+    "zipalign_valid": true,
+    "compiled_AI_core_matches_native_test": 97,
+    "compiled_native_checks": 58,
+    "changed_existing_runtime_files": [
+      "assets/war_engine/ai/french_hard_v94.gdc",
+      "assets/war_engine/ai/tactical_ai.gdc",
+      "assets/war_engine/presentation/main.gdc"
+    ],
+    "unchanged_existing_runtime_files": 312,
+    "Normal15_and_Hard25_unchanged": true,
+    "Graphisme12_BD2_assets_unchanged": true,
+    "new_full_20_turn_battle_run": false,
+    "physical_device_test": false,
+    "emulator_test": false
+  },
+  "tests": {
+    "suites": 79,
+    "functional_assertions": 9103,
+    "functional_failed_suites": 0,
+    "initial_strict_passed_suites": 78,
+    "initial_strict_failed_suites": [
+      "v43/test_ui"
+    ],
+    "isolated_UI_repeat": "30/30, clean exit without warning",
+    "old_V94_1_UI_control": "30/30, same ObjectDB and two resources shutdown warning",
+    "cold_suites": 6,
+    "cold_assertions": 2543,
+    "targeted_local_checks": 34,
+    "matched_arrival_checks": 38,
+    "matched_active_pincer_checks": 697,
+    "compiled_checks": 58,
+    "compiled_AI_core_matching_APK": 97,
+    "new_complete_95_unit_20_turn_battle": false,
+    "physical_device_test": false,
+    "emulator_test": false
+  },
+  "artifacts": {
+    "1870_V94_2_Graphisme12_BD2.apk": {
+      "bytes": 89769737,
+      "sha256": "65b051ec2c69b74358235b26b44c77501a026de0728e0ed1de9f91dd0fe3d5d5"
+    },
+    "1870_V94_2_Graphisme12_BD2_Sources.zip": {
+      "bytes": 64033025,
+      "sha256": "8f06227aaff963a7187578ed44975a165cbe72dc3b3601b61fa57d870369a27d"
+    }
+  }
+}
