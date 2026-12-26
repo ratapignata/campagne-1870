@@ -95,5 +95,5 @@ func _initialize():
  e.state.ai_difficulty="hard";check(is_equal_approx(e.french_fire_received_factor(),.75) and int(e.weapon(1).range)==4,"Hard retains twenty-five percent and Chassepot four-hex range")
  view=e.observation(0,[]);view.state.units=view.state.units.filter(func(u):return int(u.side)==0);view.pack.units=view.state.units.duplicate(true);before=view.duplicate(true);a=fixed().choose(view)
  check(a.kind not in ["fire","assault"] and view==before,"new tactical helpers do not read hidden enemies or mutate authorized information")
- check(ProjectSettings.get_setting("application/config/version")=="0.8.94" and int(ProjectSettings.get_setting("application/config/android_version_code"))==43,"delivery identifies V94/code43; archived V92 policy contract stays executable")
+ check(ProjectSettings.get_setting("application/config/version")=="0.8.94.2" and int(ProjectSettings.get_setting("application/config/android_version_code"))==45,"delivery identifies V94.2/code45; archived V92 policy contract stays executable")
  print("V92 COORDINATED FRENCH DEFENCE ",checks-failures,"/",checks);quit(1 if failures else 0)

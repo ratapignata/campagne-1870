@@ -1,0 +1,44 @@
+[
+  {
+    "test": "v43/test_v942_niederwald",
+    "exit": 0,
+    "passed": true,
+    "seconds": 6.07,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nENTRY { \"kind\": \"move\", \"unit\": \"fr_16\", \"path\": [202, 171, 170], &\"v942_eastern_wood\": true }\nFOLLOW [{ \"kind\": \"formation\", \"unit\": \"fr_16\", \"formation\": \"line\", \"v94_wood_prepare\": true }, { \"kind\": \"end\" }, { \"kind\": \"entrench\", \"unit\": \"fr_16\", \"v94_wood_fortify\": true }, { \"kind\": \"end\" }]\nV94.2 NIEDERWALD EASTERN INFANTRY 34/34\n"
+  },
+  {
+    "test": "v43/test_v94_defence",
+    "exit": 0,
+    "passed": true,
+    "seconds": 5.072,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV94 WOODLAND FIRE AND CORRIDORS 36/36\n"
+  },
+  {
+    "test": "v43/test_v941_artillery_display",
+    "exit": 0,
+    "passed": true,
+    "seconds": 3.437,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV94.1 ARTILLERY DISPLAY 15/15\n"
+  },
+  {
+    "test": "v43/test_v94_artillery_preview",
+    "exit": 0,
+    "passed": true,
+    "seconds": 3.276,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nV94 ARTILLERY DEPLOYMENT PREVIEW 16/16\n"
+  },
+  {
+    "test": "graphics/test_contract",
+    "exit": 0,
+    "passed": true,
+    "seconds": 1.875,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nGRAPHICS CONTRACT 2433/2433\n"
+  },
+  {
+    "test": "intro_bd/test_resume_direct",
+    "exit": 0,
+    "passed": true,
+    "seconds": 3.085,
+    "output": "Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org\n\nDIRECT RESUME 9/9\n"
+  }
+]

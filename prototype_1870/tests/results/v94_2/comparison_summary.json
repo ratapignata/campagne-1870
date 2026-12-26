@@ -1,0 +1,434 @@
+{
+  "protocol_opening": "Three native French activations T3-T5 in a controlled thirteen-unit sector, original map and four Lartigue infantry arrival positions, all unrelated units held; distant Prussians stationary. Not a complete battle, not the screenshot replay.",
+  "opening_checks": 38,
+  "opening_failures": 0,
+  "opening": {
+    "v94_1": {
+      "starting_hash": "3159d61fd098405c583de8c616bdcb47cf03071de887f4500096ae1184a2728e",
+      "phases": [
+        {
+          "dug_inside": 0,
+          "enclosed": 0,
+          "inside": 2,
+          "turn": 3,
+          "units": [
+            {
+              "ap": 1,
+              "cell": [
+                19,
+                7
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_16",
+              "inside": true,
+              "supply": true
+            },
+            {
+              "ap": 6,
+              "cell": [
+                20,
+                6
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_17",
+              "inside": true,
+              "supply": true
+            },
+            {
+              "ap": 1,
+              "cell": [
+                16,
+                4
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_18",
+              "inside": false,
+              "supply": true
+            },
+            {
+              "ap": 4,
+              "cell": [
+                22,
+                7
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_19",
+              "inside": false,
+              "supply": true
+            }
+          ]
+        },
+        {
+          "dug_inside": 2,
+          "enclosed": 0,
+          "inside": 3,
+          "turn": 4,
+          "units": [
+            {
+              "ap": 4,
+              "cell": [
+                19,
+                7
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_16",
+              "inside": true,
+              "supply": true
+            },
+            {
+              "ap": 8,
+              "cell": [
+                20,
+                6
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_17",
+              "inside": true,
+              "supply": true
+            },
+            {
+              "ap": 6,
+              "cell": [
+                17,
+                4
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_18",
+              "inside": true,
+              "supply": true
+            },
+            {
+              "ap": 16,
+              "cell": [
+                22,
+                7
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_19",
+              "inside": false,
+              "supply": true
+            }
+          ]
+        },
+        {
+          "dug_inside": 3,
+          "enclosed": 0,
+          "inside": 3,
+          "turn": 5,
+          "units": [
+            {
+              "ap": 16,
+              "cell": [
+                19,
+                7
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_16",
+              "inside": true,
+              "supply": true
+            },
+            {
+              "ap": 16,
+              "cell": [
+                20,
+                6
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_17",
+              "inside": true,
+              "supply": true
+            },
+            {
+              "ap": 8,
+              "cell": [
+                17,
+                4
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_18",
+              "inside": true,
+              "supply": true
+            },
+            {
+              "ap": 16,
+              "cell": [
+                22,
+                7
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_19",
+              "inside": false,
+              "supply": true
+            }
+          ]
+        }
+      ]
+    },
+    "v94_2": {
+      "starting_hash": "3159d61fd098405c583de8c616bdcb47cf03071de887f4500096ae1184a2728e",
+      "phases": [
+        {
+          "dug_inside": 0,
+          "enclosed": 0,
+          "inside": 4,
+          "turn": 3,
+          "units": [
+            {
+              "ap": 3,
+              "cell": [
+                20,
+                5
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_16",
+              "inside": true,
+              "supply": true
+            },
+            {
+              "ap": 6,
+              "cell": [
+                20,
+                6
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_17",
+              "inside": true,
+              "supply": true
+            },
+            {
+              "ap": 0,
+              "cell": [
+                19,
+                4
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_18",
+              "inside": true,
+              "supply": true
+            },
+            {
+              "ap": 4,
+              "cell": [
+                20,
+                7
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": false,
+              "id": "fr_19",
+              "inside": true,
+              "supply": true
+            }
+          ]
+        },
+        {
+          "dug_inside": 4,
+          "enclosed": 0,
+          "inside": 4,
+          "turn": 4,
+          "units": [
+            {
+              "ap": 8,
+              "cell": [
+                20,
+                5
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_16",
+              "inside": true,
+              "supply": true
+            },
+            {
+              "ap": 8,
+              "cell": [
+                20,
+                6
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_17",
+              "inside": true,
+              "supply": true
+            },
+            {
+              "ap": 8,
+              "cell": [
+                19,
+                4
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_18",
+              "inside": true,
+              "supply": true
+            },
+            {
+              "ap": 8,
+              "cell": [
+                20,
+                7
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_19",
+              "inside": true,
+              "supply": true
+            }
+          ]
+        },
+        {
+          "dug_inside": 4,
+          "enclosed": 0,
+          "inside": 4,
+          "turn": 5,
+          "units": [
+            {
+              "ap": 16,
+              "cell": [
+                20,
+                5
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_16",
+              "inside": true,
+              "supply": true
+            },
+            {
+              "ap": 16,
+              "cell": [
+                20,
+                6
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_17",
+              "inside": true,
+              "supply": true
+            },
+            {
+              "ap": 16,
+              "cell": [
+                19,
+                4
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_18",
+              "inside": true,
+              "supply": true
+            },
+            {
+              "ap": 16,
+              "cell": [
+                20,
+                7
+              ],
+              "command": true,
+              "encircled": false,
+              "entrenched": true,
+              "id": "fr_19",
+              "inside": true,
+              "supply": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "protocol_sector": "Matched V94.1 and V94.2 decision policies. Synthetic 21-unit sector, unchanged V93/V94 four-hex Chassepot reaction, native rules and 25% protection, eight chronological sector turns6–13, visible fixed pincer waypoints and ordinary native fire/melee. Not a complete battle or historical human replay.",
+  "sector_checks": 697,
+  "sector_failures": 0,
+  "sector": {
+    "v94": {
+      "starting_hash": "bd386d9b6e2775a25ef932ba478455b694552ab6caa8fb56bc6c4b74e03a3976",
+      "complete": true,
+      "phases": 16,
+      "French_orders": {
+        "move": 43,
+        "fire": 59,
+        "entrench": 12,
+        "end": 8,
+        "limber": 1,
+        "deploy": 1,
+        "rest": 2
+      },
+      "French_active_cannon": 7,
+      "French_active_rifle": 48,
+      "casualties_FR_PR": [
+        1274,
+        2915
+      ],
+      "prisoners_FR_PR": [
+        0,
+        0
+      ],
+      "peak_double_cut": 3,
+      "peak_enclosed": 0
+    },
+    "v942": {
+      "starting_hash": "bd386d9b6e2775a25ef932ba478455b694552ab6caa8fb56bc6c4b74e03a3976",
+      "complete": true,
+      "phases": 16,
+      "French_orders": {
+        "move": 43,
+        "fire": 59,
+        "entrench": 12,
+        "end": 8,
+        "limber": 1,
+        "deploy": 1,
+        "rest": 2
+      },
+      "French_active_cannon": 7,
+      "French_active_rifle": 48,
+      "casualties_FR_PR": [
+        1274,
+        2915
+      ],
+      "prisoners_FR_PR": [
+        0,
+        0
+      ],
+      "peak_double_cut": 3,
+      "peak_enclosed": 0
+    }
+  }
+}

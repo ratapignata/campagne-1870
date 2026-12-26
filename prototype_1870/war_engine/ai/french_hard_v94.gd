@@ -42,7 +42,7 @@ func v85_with_acquis(e,d) -> Dictionary:
  action=Positions84.fallback(e,d)
  if not action.is_empty():return action
  # Prefer a linked covered step inside the forest before a general retreat.
- action=Wood94.reposition(e,d,woodland94)
+ action=woodland_reposition(e,d)
  if not action.is_empty():return action
  action=urgent_retreat(e,d)
  if not action.is_empty():return action
@@ -94,7 +94,7 @@ func choose(view: Dictionary) -> Dictionary:
   var coordinated=action.get("v93_coordinated_relief",false) or action.get("v93_relief_stage",false) or action.get("v93_relief_occupy",false)
   if coordinated or Corridor94.permits(e,d,n,action) and Wood94.permits(e,d,n,action,woodland94):return action
   relocation={}
-  var cover=Wood94.reposition(e,d,woodland94,n)
+  var cover=woodland_reposition(e,d,n)
   if not cover.is_empty():return accept(e,cover)
   var target=Plan79.Fire.rifle_target(e,d,n,profiles.hard) if n>=0 and not e.cavalry(n) else ""
   if not target.is_empty():return accept(e,{"kind":"fire","unit":action.unit,"target":target})
@@ -104,3 +104,7 @@ func choose(view: Dictionary) -> Dictionary:
   for u in work.state.units:
    if str(u.id)==str(action.unit):u.done=true
  return {"kind":"end"}
+
+# Extension point for the local V94.2 approach; V94 retains its old policy.
+func woodland_reposition(e,d,only: int=-1) -> Dictionary:
+ return Wood94.reposition(e,d,woodland94,only)

@@ -1,0 +1,21 @@
+{
+  "suites": 79,
+  "functional_assertions": 9103,
+  "functional_failed_suites": 0,
+  "initial_strict_passed_suites": 78,
+  "initial_strict_failed_suites": [
+    "v43/test_ui"
+  ],
+  "isolated_UI_repeat": "30/30, clean exit without warning",
+  "old_V94_1_UI_control": "30/30, same ObjectDB and two resources shutdown warning",
+  "cold_suites": 6,
+  "cold_assertions": 2543,
+  "targeted_local_checks": 34,
+  "matched_arrival_checks": 38,
+  "matched_active_pincer_checks": 697,
+  "compiled_checks": 58,
+  "compiled_AI_core_matching_APK": 97,
+  "new_complete_95_unit_20_turn_battle": false,
+  "physical_device_test": false,
+  "emulator_test": false
+}
