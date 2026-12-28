@@ -1,0 +1,24 @@
+{
+  "version": "0.8.95",
+  "code": 46,
+  "bytes": 89774187,
+  "sha256": "b56d4d32ea5d150fcc202716a3ef48bed6ddf88ac0646711d173324bb2b50f1b",
+  "same_certificate_as_V94_2": true,
+  "CRC_valid": true,
+  "zipalign_valid": true,
+  "compiled_AI_core_matches_native_test": 99,
+  "compiled_native_checks": 63,
+  "changed_existing_runtime_files": [
+    "assets/war_engine/ai/french_hard_v94.gdc",
+    "assets/war_engine/ai/tactical_ai.gdc",
+    "assets/war_engine/presentation/main.gdc"
+  ],
+  "unchanged_existing_runtime_files": 316,
+  "Normal15_and_Hard25_unchanged": true,
+  "Graphisme12_BD2_assets_unchanged": true,
+  "new_full_20_turn_battle_run": true,
+  "physical_device_test": false,
+  "emulator_test": false,
+  "full_battle_checks": 4768,
+  "full_battle_failures": 0
+}

@@ -38,3 +38,13 @@ Ces protections ne garantissent pas la survie d’une batterie contre une menace
 - Tests et programmes de validation V95, rapports et résultats.
 
 Le format de sauvegarde et le scénario sont inchangés. Les anciennes parties restent chargeables ; le nouveau contrôleur prend ses décisions sur la position effectivement reprise, sans réécrire les tours déjà joués. Les versions antérieures et la branche principale sont préservées.
+
+## Résultats de livraison
+
+Une nouvelle bataille complète de 95 unités et 20 tours, avec les deux véritables IA Difficile actives, est terminée : **4 768 contrôles sans échec**. Reprise native vérifiée après la coupure cloud à la fin du tour 6, sur les mêmes sources et le même binaire.
+
+Dans cet essai, la France effectue **283 salves d’infanterie et 60 canonnades**, contre 257 et 43 pour la référence complète V94 déjà exécutée. Les pertes prussiennes au combat passent de 14 895 à 16 506 ; les prisonniers français de 1 882 à 260. Frœschwiller tombe au tour 17 au lieu de 15 et Wœrth au tour 12 au lieu de 11. Les trois objectifs sont néanmoins perdus à la fin ; quatre batteries françaises survivent contre cinq, et Niederwald n’est pas repris après sa chute au tour 8. La référence V94 précède l’ajout local de Niederwald en V94.2 : ce test unique ne prouve pas une supériorité dans toutes les parties humaines.
+
+**9 136 assertions fonctionnelles réussies dans 80 suites**. Le test UI conserve son avertissement ObjectDB/deux ressources à la fermeture, reproduit sur V94.2 ; classement strict 79/80. Vérifications supplémentaires du programme natif compilé, du secteur comparatif et de l’import sans caches détaillées dans `TESTS_V95.md`.
+
+APK signé et vérifié ; aucun essai physique Android ni émulateur. Les temps de calcul cloud et les limites sont documentés sans les présenter comme des performances sur téléphone.

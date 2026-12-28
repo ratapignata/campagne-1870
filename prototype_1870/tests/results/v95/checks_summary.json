@@ -1,0 +1,20 @@
+{
+  "suites": 80,
+  "functional_assertions": 9136,
+  "functional_failed_suites": 0,
+  "strict_passed_suites": 79,
+  "strict_failed_suites": [
+    "v43/test_ui"
+  ],
+  "cold_suites": 7,
+  "cold_assertions": 2574,
+  "compiled_checks": 63,
+  "compiled_AI_core_match_APK": 99,
+  "targeted_fire_checks": 31,
+  "paired_pincer_checks": 703,
+  "new_complete_full_battles": 1,
+  "full_battle_checks": 4768,
+  "full_battle_failures": 0,
+  "physical_device_test": false,
+  "emulator_test": false
+}
