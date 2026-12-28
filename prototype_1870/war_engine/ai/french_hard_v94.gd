@@ -69,6 +69,8 @@ func v85_with_acquis(e,d) -> Dictionary:
  if not action.is_empty():return action
  action=optional_posts(e,Positions84.support.bind(e,d))
  if not action.is_empty():return action
+ action=stationed_fire(e,d)
+ if not action.is_empty():return action
  action=Wood94.fortify(e,d,woodland94)
  if not action.is_empty():return action
  action=Plan79.recapture(e,d,self)
@@ -108,3 +110,7 @@ func choose(view: Dictionary) -> Dictionary:
 # Extension point for the local V94.2 approach; V94 retains its old policy.
 func woodland_reposition(e,d,only: int=-1) -> Dictionary:
  return Wood94.reposition(e,d,woodland94,only)
+
+# Archived policies retain their existing priority order; V95 opts in.
+func stationed_fire(_e,_d) -> Dictionary:
+ return {}
